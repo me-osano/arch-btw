@@ -1,0 +1,13 @@
+2026-02-20 23:29:51.693 [error] #1: https://main.vscode-cdn.net/extensions/marketplace.json - error GET net::ERR_CERT_COMMON_NAME_INVALID
+2026-02-20 23:29:53.775 [error] #2: https://mobile.events.data.microsoft.com/OneCollector/1.0?cors=true&content-type=application/x-json-stream - error POST net::ERR_CERT_COMMON_NAME_INVALID
+2026-02-20 23:29:55.437 [error] #3: https://mobile.events.data.microsoft.com/OneCollector/1.0?cors=true&content-type=application/x-json-stream - error POST net::ERR_CERT_COMMON_NAME_INVALID
+2026-02-20 23:29:58.047 [error] #4: https://mobile.events.data.microsoft.com/OneCollector/1.0?cors=true&content-type=application/x-json-stream - error POST net::ERR_CERT_COMMON_NAME_INVALID
+2026-02-20 23:29:59.139 [error] #5: https://mobile.events.data.microsoft.com/OneCollector/1.0?cors=true&content-type=application/x-json-stream - error POST net::ERR_CERT_COMMON_NAME_INVALID
+2026-02-20 23:30:12.826 [error] #6: https://mobile.events.data.microsoft.com/OneCollector/1.0?cors=true&content-type=application/x-json-stream - error POST net::ERR_CERT_COMMON_NAME_INVALID
+2026-02-20 23:30:15.896 [error] #7: https://mobile.events.data.microsoft.com/OneCollector/1.0?cors=true&content-type=application/x-json-stream - error POST net::ERR_CERT_COMMON_NAME_INVALID
+2026-02-20 23:30:49.649 [error] #8: https://mobile.events.data.microsoft.com/OneCollector/1.0?cors=true&content-type=application/x-json-stream - error POST net::ERR_CERT_COMMON_NAME_INVALID
+2026-02-20 23:30:52.695 [error] #9: https://mobile.events.data.microsoft.com/OneCollector/1.0?cors=true&content-type=application/x-json-stream - error POST net::ERR_CERT_COMMON_NAME_INVALID
+2026-02-20 23:30:53.698 [error] #10: https://mobile.events.data.microsoft.com/OneCollector/1.0?cors=true&content-type=application/x-json-stream - error POST net::ERR_CERT_COMMON_NAME_INVALID
+2026-02-20 23:30:56.533 [error] #11: https://mobile.events.data.microsoft.com/OneCollector/1.0?cors=true&content-type=application/x-json-stream - error POST net::ERR_CERT_COMMON_NAME_INVALID
+2026-02-20 23:35:15.907 [error] #12: https://main.vscode-cdn.net/extensions/marketplace.json - error GET net::ERR_CERT_COMMON_NAME_INVALID
+2026-02-20 23:40:16.347 [error] #13: https://main.vscode-cdn.net/extensions/marketplace.json - error GET net::ERR_CERT_COMMON_NAME_INVALID

@@ -1,0 +1,98 @@
+1771266230578	Sync.SyncScheduler	DEBUG	Next sync in 600000 ms. (why=schedule)
+1771266465409	Sync.SyncScheduler	DEBUG	Network link status changed to "changed". Offline?: false
+1771266469473	Sync.SyncScheduler	DEBUG	Network link status changed to "changed". Offline?: false
+1771266470507	Sync.SyncScheduler	DEBUG	Network link status changed to "changed". Offline?: false
+1771266500567	Sync.SyncScheduler	DEBUG	Network link status changed to "changed". Offline?: false
+1771266550811	Sync.Service	DEBUG	User-Agent: Firefox/147.0.3 (Linux x86_64) FxSync/1.149.0.20260210080434.desktop
+1771266550811	Sync.Service	INFO	Starting sync at 2026-02-16 21:29:10 in browser session Q9EuC51AWB6Y
+1771266550811	Sync.SyncScheduler	DEBUG	Clearing sync triggers and the global score.
+1771266550814	Sync.Status	INFO	Resetting Status.
+1771266550815	Sync.Status	DEBUG	Status.service: success.status_ok => success.status_ok
+1771266550816	FirefoxAccounts	DEBUG	FxAccountsProfileClient: Requested profile
+1771266550816	FirefoxAccounts	DEBUG	getOAuthToken enter
+1771266550817	FirefoxAccounts	TRACE	getCachedToken returning cached token
+1771266550817	FirefoxAccounts	DEBUG	getOAuthToken returning a cached token
+1771266550818	Services.Common.RESTRequest	DEBUG	GET request to https://profile.accounts.firefox.com/v1/profile
+1771266551946	Sync.Resource	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/273673113/info/collections
+1771266551947	Sync.Service	DEBUG	Fetching server configuration: https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/273673113/info/configuration
+1771266552304	Services.Common.RESTRequest	DEBUG	GET https://profile.accounts.firefox.com/v1/profile 304
+1771266552304	Sync.Resource	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/273673113/info/configuration
+1771266552305	Sync.Service	DEBUG	Fetching global metadata record
+1771266552305	Sync.Service	DEBUG	Weave Version: 1.149.0 Local Storage: 5 Remote Storage: 5
+1771266552305	Sync.Service	DEBUG	Fetching and verifying -- or generating -- symmetric keys.
+1771266552305	Sync.Service	INFO	Testing info/collections: {"tabs":1771266219.87,"history":1771266224.09,"meta":1756637654.14,"addons":1771111509.99,"prefs":1771111509.21,"forms":1771263591.71,"clients":1771262981.19,"bookmarks":1771111475.79,"crypto":1756603654.81,"passwords":1765103339.84,"extension-storage":1763840258.1}
+1771266552305	Sync.CollectionKeyManager	INFO	Testing for updateNeeded. Last modified: 1756603654.81
+1771266552305	Sync.Synchronizer	DEBUG	Refreshing client list.
+1771266552305	Sync.Engine.Clients	DEBUG	Resetting clients last sync time
+1771266552306	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1771266552724	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/273673113/storage/clients?full=1&limit=1000
+1771266552737	Sync.Engine.Clients	INFO	Records: 0 applied, 0 successfully, 0 failed to apply, 0 newly failed to apply, 20 reconciled.
+1771266552737	Sync.Engine.Clients	DEBUG	Refreshing the known stale clients list
+1771266552737	FirefoxAccounts	TRACE	Getting command keys: https://identity.mozilla.com/cmd/open-uri
+1771266552737	FirefoxAccounts	TRACE	Getting command keys: https://identity.mozilla.com/cmd/close-uri/v1
+1771266552737	Sync.Engine.Clients	INFO	Hiding stale client HcXwAO5JL0me - in known stale clients list
+1771266552737	Sync.Engine.Clients	INFO	Hiding stale client 8Izx3PL2E2UX - in known stale clients list
+1771266552737	Sync.Engine.Clients	INFO	Hiding stale client PFNtYdAyacan - in known stale clients list
+1771266552737	Sync.Engine.Clients	INFO	Hiding stale client PFNtYdAyacan with age 5648497.680000067
+1771266552737	Sync.Engine.Clients	INFO	Hiding stale client 2tpvP7p4eNC- - in known stale clients list
+1771266552737	Sync.Engine.Clients	INFO	Hiding stale client 2tpvP7p4eNC- with age 6389332.369999886
+1771266552737	Sync.Engine.Clients	INFO	Hiding stale client 3b6Vw6IKOy9m - in known stale clients list
+1771266552737	Sync.Engine.Clients	INFO	Hiding stale client 3b6Vw6IKOy9m with age 6389332.369999886
+1771266552737	Sync.Engine.Clients	INFO	Hiding stale client 5hBPUwJmGvLJ - in known stale clients list
+1771266552737	Sync.Engine.Clients	INFO	Hiding stale client 7QRZiTy_g-aX - in known stale clients list
+1771266552737	Sync.Engine.Clients	INFO	Hiding stale client 7QRZiTy_g-aX with age 6389332.369999886
+1771266552737	Sync.Engine.Clients	INFO	Hiding stale client 9VoPayn1ywgY - in known stale clients list
+1771266552737	Sync.Engine.Clients	INFO	Hiding stale client 9VoPayn1ywgY with age 6389332.369999886
+1771266552737	Sync.Engine.Clients	INFO	Hiding stale client CpAULlvjECiI - in known stale clients list
+1771266552737	Sync.Engine.Clients	INFO	Hiding stale client CpAULlvjECiI with age 6389332.369999886
+1771266552738	Sync.Engine.Clients	INFO	Hiding stale client DyHZnlzNH9HT - in known stale clients list
+1771266552738	Sync.Engine.Clients	INFO	Hiding stale client Wu6jArBBom3m - in known stale clients list
+1771266552738	Sync.Engine.Clients	INFO	Hiding stale client Wu6jArBBom3m with age 6389332.369999886
+1771266552738	Sync.Engine.Clients	INFO	Hiding stale client Z35UpBJWSdqW - in known stale clients list
+1771266552738	Sync.Engine.Clients	INFO	Hiding stale client eCcnK-GlVSiX - in known stale clients list
+1771266552738	Sync.Engine.Clients	INFO	Hiding stale client eCcnK-GlVSiX with age 6389332.369999886
+1771266552738	Sync.Engine.Clients	INFO	Hiding stale client hR9brlEET25o - in known stale clients list
+1771266552738	Sync.Engine.Clients	INFO	Hiding stale client hR9brlEET25o with age 6389332.369999886
+1771266552738	Sync.Engine.Clients	INFO	Hiding stale client n9GKUmfT-Ulh - in known stale clients list
+1771266552738	Sync.Engine.Clients	INFO	Hiding stale client n9GKUmfT-Ulh with age 6389332.369999886
+1771266552738	Sync.Engine.Clients	INFO	Hiding stale client upwCnSYthzoa - in known stale clients list
+1771266552738	Sync.Engine.Clients	INFO	Uploading 0 outgoing records
+1771266552738	Sync.Synchronizer	INFO	Updating enabled engines: 4 clients.
+1771266552739	Sync.Synchronizer	INFO	Syncing all enabled engines.
+1771266552740	Sync.Engine.Prefs	INFO	Records: 0 applied, 0 successfully, 0 failed to apply, 0 newly failed to apply, 0 reconciled.
+1771266552740	Sync.Engine.Prefs	INFO	Uploading 0 outgoing records
+1771266552775	Sync.Engine.Passwords	INFO	Records: 0 applied, 0 successfully, 0 failed to apply, 0 newly failed to apply, 0 reconciled.
+1771266552775	Sync.Engine.Passwords	INFO	Uploading 0 outgoing records
+1771266552781	Sync.Engine.Tabs	INFO	update_local_state has 10 tab entries
+1771266552781	FirefoxAccounts	TRACE	Getting command keys: https://identity.mozilla.com/cmd/open-uri
+1771266552781	FirefoxAccounts	TRACE	Getting command keys: https://identity.mozilla.com/cmd/close-uri/v1
+1771266552786	Sync.Engine.Tabs	INFO	Records: 0 applied, 0 successfully, 0 failed to apply, 0 newly failed to apply, 0 reconciled.
+1771266552787	Sync.Engine.Tabs	INFO	prepare_local_tabs_for_upload found 10 tabs
+1771266552787	Sync.Engine.Tabs	INFO	Uploading 1 outgoing records
+1771266552789	Sync.Engine.Tabs	INFO	Posting 1 records of 3243 bytes with batch=true
+1771266552789	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1771266552790	Sync.Collection	DEBUG	POST Length: 3243
+1771266552977	FirefoxAccounts	DEBUG	CommandQueue shutdown is flushing the queue with a timer=false
+1771266553057	Sync.Collection	WARN	POST request to https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/273673113/storage/tabs?batch=true&commit=true failed: [Exception... "The connection was established, but no data was ever received"  nsresult: "0x804b0014 (NS_ERROR_NET_RESET)"  location: "<unknown>"  data: no] No traceback available
+1771266553058	Sync.Status	DEBUG	Status.sync: success.sync => error.login.reason.network
+1771266553058	Sync.Status	DEBUG	Status.service: success.status_ok => error.sync.failed
+1771266553058	Sync.Status	DEBUG	Status for engine tabs: error.engine.reason.unknown_fail
+1771266553058	Sync.Status	DEBUG	Status.service: error.sync.failed => error.sync.failed_partial
+1771266553058	Sync.ErrorHandler	DEBUG	tabs failed: [Exception... "The connection was established, but no data was ever received"  nsresult: "0x804b0014 (NS_ERROR_NET_RESET)"  location: "<unknown>"  data: no] No traceback available
+1771266553059	Sync.Engine.Bookmarks.BookmarkSyncUtils	DEBUG	pushChanges: Processed change records: {"weak":0,"skipped":0,"updated":0}
+1771266553059	Sync.Status	DEBUG	Status for engine bookmarks: error.engine.reason.unknown_fail
+1771266553059	Sync.Status	DEBUG	Status.service: error.sync.failed_partial => error.sync.failed_partial
+1771266553059	Sync.ErrorHandler	DEBUG	bookmarks was interrupted due to the application shutting down
+1771266553060	Sync.Synchronizer	INFO	bookmarks was interrupted by shutdown; no other engines will sync
+1771266553060	Sync.Synchronizer	INFO	Aborting sync for failure in bookmarks
+1771266553060	Sync.Doctor	INFO	Skipping check of prefs - disabled via preferences
+1771266553060	Sync.Doctor	INFO	Skipping check of passwords - disabled via preferences
+1771266553060	Sync.Doctor	INFO	Skipping check of tabs - disabled via preferences
+1771266553060	Sync.Doctor	INFO	Skipping validation: no engines qualify
+1771266553060	Sync.Synchronizer	INFO	Sync completed at 2026-02-16 21:29:13 after 2.25 secs.
+1771266553061	Sync.Declined	DEBUG	Handling remote declined: []
+1771266553061	Sync.Declined	DEBUG	Handling local declined: []
+1771266553061	Sync.Declined	DEBUG	Declined changed? false
+1771266553061	Sync.Service	INFO	No change to declined engines. Not reuploading meta/global.
+1771266553061	Sync.ErrorHandler	ERROR	Some engines did not sync correctly.
+1771266553062	Sync.SyncScheduler	DEBUG	Next sync in 600000 ms. (why=schedule)

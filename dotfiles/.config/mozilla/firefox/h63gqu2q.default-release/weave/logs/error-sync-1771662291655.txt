@@ -1,0 +1,38 @@
+1771661409144	Sync.LogManager	DEBUG	Flushing file log
+1771661409146	Sync.LogManager	DEBUG	Log cleanup threshold time: 1770797409146
+1771661409149	Sync.LogManager	DEBUG	Done deleting files.
+1771662288222	Sync.Service	DEBUG	User-Agent: Firefox/147.0.3 (Linux x86_64) FxSync/1.149.0.20260210080434.desktop
+1771662288222	Sync.Service	INFO	Starting sync at 2026-02-21 11:24:48 in browser session NEuUBQQioQGv
+1771662288223	Sync.SyncScheduler	DEBUG	Clearing sync triggers and the global score.
+1771662288228	Sync.Status	INFO	Resetting Status.
+1771662288228	Sync.Status	DEBUG	Status.service: success.status_ok => success.status_ok
+1771662288228	FirefoxAccounts	DEBUG	FxAccountsProfileClient: Requested profile
+1771662288228	FirefoxAccounts	DEBUG	getOAuthToken enter
+1771662288228	FirefoxAccounts	TRACE	getCachedToken returning cached token
+1771662288228	FirefoxAccounts	DEBUG	getOAuthToken returning a cached token
+1771662288229	Services.Common.RESTRequest	DEBUG	GET request to https://profile.accounts.firefox.com/v1/profile
+1771662288230	Sync.SyncAuthManager	INFO	Getting sync key
+1771662288230	FirefoxAccounts	DEBUG	getOAuthToken enter
+1771662288230	FirefoxAccounts	TRACE	getCachedToken returning cached token
+1771662288230	FirefoxAccounts	DEBUG	getOAuthToken returning a cached token
+1771662288230	Sync.SyncAuthManager	INFO	Getting a sync token from: https://token.services.mozilla.com/1.0/sync/1.5
+1771662288230	Sync.SyncAuthManager	DEBUG	Getting a token using OAuth
+1771662288231	Services.Common.TokenServerClient	DEBUG	Beginning OAuth token exchange: https://token.services.mozilla.com/1.0/sync/1.5
+1771662288231	Services.Common.RESTRequest	DEBUG	GET request to https://token.services.mozilla.com/1.0/sync/1.5
+1771662288864	Services.Common.RESTRequest	DEBUG	GET https://profile.accounts.firefox.com/v1/profile 304
+1771662291540	FirefoxAccounts	DEBUG	CommandQueue shutdown is flushing the queue with a timer=false
+1771662291633	Services.Common.RESTRequest	DEBUG	GET https://token.services.mozilla.com/1.0/sync/1.5 failed: 2147500036 - NS_ERROR_ABORT
+1771662291634	Sync.SyncAuthManager	ERROR	Non-authentication error in _fetchTokenForUser: TokenServerClientNetworkError({"error":{}})(resource://services-common/tokenserverclient.sys.mjs:28:36) JS Stack trace: TokenServerClientNetworkError@tokenserverclient.sys.mjs:51:16
+_tokenServerExchangeRequest@tokenserverclient.sys.mjs:235:13
+1771662291634	Sync.Status	DEBUG	Status.login: success.login => error.login.reason.network
+1771662291634	Sync.Status	DEBUG	Status.service: success.status_ok => error.login.failed
+1771662291635	FirefoxAccounts	TRACE	Getting command keys: https://identity.mozilla.com/cmd/open-uri
+1771662291635	Sync.SyncAuthManager	ERROR	Failed to fetch a token for authentication: TokenServerClientNetworkError({"error":{}})(resource://services-common/tokenserverclient.sys.mjs:28:36) JS Stack trace: TokenServerClientNetworkError@tokenserverclient.sys.mjs:51:16
+_tokenServerExchangeRequest@tokenserverclient.sys.mjs:235:13
+1771662291636	Sync.Resource	WARN	GET request to https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/273673113/info/collections failed: [Exception... "Component is not available"  nsresult: "0x80040111 (NS_ERROR_NOT_AVAILABLE)"  location: "JS frame :: resource://services-sync/resource.sys.mjs :: _doRequest :: line 172"  data: no] Stack trace: _doRequest()@resource://services-sync/resource.sys.mjs:172
+1771662291636	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1771662291636	Sync.ErrorHandler	ERROR	Sync encountered an error: [Exception... "Component is not available"  nsresult: "0x80040111 (NS_ERROR_NOT_AVAILABLE)"  location: "JS frame :: resource://services-sync/resource.sys.mjs :: _doRequest :: line 172"  data: no] Stack trace: _doRequest()@resource://services-sync/resource.sys.mjs:172
+1771662291638	Sync.SyncScheduler	DEBUG	Next sync in 600000 ms. (why=reschedule)
+1771662291639	Sync.Telemetry	INFO	Early submission of sync telemetry due to changed IDs/NodeType
+1771662291645	Sync.Service	DEBUG	Exception calling anonymous function: [Exception... "Component is not available"  nsresult: "0x80040111 (NS_ERROR_NOT_AVAILABLE)"  location: "JS frame :: resource://services-sync/resource.sys.mjs :: _doRequest :: line 172"  data: no] Stack trace: _doRequest()@resource://services-sync/resource.sys.mjs:172
+1771662291645	FirefoxAccounts	TRACE	Getting command keys: https://identity.mozilla.com/cmd/close-uri/v1

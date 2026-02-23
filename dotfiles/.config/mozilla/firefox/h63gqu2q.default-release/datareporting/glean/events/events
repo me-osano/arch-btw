@@ -1,0 +1,21 @@
+{"timestamp":532743,"category":"session_restore","name":"backup_can_be_loaded_session_file","extra":{"path_key":"clean","can_load":"true","loadfail_reason":"N/A","glean_timestamp":"1771756186425"}}
+{"timestamp":532743,"category":"session_restore","name":"backup_can_be_loaded_session_file","extra":{"glean_timestamp":"1771756186425","path_key":"clean","loadfail_reason":"N/A","can_load":"true"}}
+{"timestamp":532746,"category":"session_restore","name":"shutdown_success_session_startup","extra":{"shutdown_reason":"N/A","shutdown_ok":"false","glean_timestamp":"1771756186428"}}
+{"timestamp":533517,"category":"webcompatreporting","name":"reason_dropdown","extra":{"setting":"required","glean_timestamp":"1771756187199"}}
+{"timestamp":534022,"category":"nimbus_events","name":"startup_database_consistency","extra":{"db_active_count":"0","glean_timestamp":"1771756187704","total_store_count":"0","store_active_count":"0","total_db_count":"0","primary":"jsonfile","trigger":"startup"}}
+{"timestamp":534202,"category":"doh","name":"state_rollback","extra":{"glean_timestamp":"1771756187883","value":"null"}}
+{"timestamp":534339,"category":"nimbus_events","name":"is_ready","extra":{"glean_timestamp":"1771756188021"}}
+{"timestamp":534399,"category":"containers","name":"container_profile_loaded","extra":{"containers":"4","glean_timestamp":"1771756188081"}}
+{"timestamp":534494,"category":"upgrade_dialog","name":"trigger_reason","extra":{"value":"not-major","glean_timestamp":"1771756188176"}}
+{"timestamp":535954,"category":"nimbus_events","name":"database_write","extra":{"success":"true","glean_timestamp":"1771756189635"}}
+{"timestamp":548277,"category":"media.playback","name":"first_frame_loaded","extra":{"buffering_time":"0","metadata_loaded_time":"6201","decoder_name":"ffmpeg video decoder (RDD remote)","is_hardware_decoding":"true","first_frame_loaded_time":"6488","playback_type":"Non-MSE playback","video_codec":"video/avc","resolution":"AV,576<h<=720","glean_timestamp":"1771756204372","total_waiting_data_time":"0","is_hdr":"false"}}
+{"timestamp":575452,"category":"uptake.remotecontent.result","name":"uptake_normandy","extra":{"glean_timestamp":"1771756229134","value":"success","source":"normandy/action/BranchedAddonStudyAction"}}
+{"timestamp":575452,"category":"uptake.remotecontent.result","name":"uptake_normandy","extra":{"glean_timestamp":"1771756229134","value":"success","source":"normandy/action/PreferenceExperimentAction"}}
+{"timestamp":575455,"category":"uptake.remotecontent.result","name":"uptake_normandy","extra":{"glean_timestamp":"1771756229137","value":"success","source":"normandy/action/AddonRollbackAction"}}
+{"timestamp":575455,"category":"uptake.remotecontent.result","name":"uptake_normandy","extra":{"source":"normandy/action/AddonRolloutAction","value":"success","glean_timestamp":"1771756229137"}}
+{"timestamp":575455,"category":"uptake.remotecontent.result","name":"uptake_normandy","extra":{"glean_timestamp":"1771756229137","source":"normandy/action/ConsoleLogAction","value":"success"}}
+{"timestamp":575456,"category":"uptake.remotecontent.result","name":"uptake_normandy","extra":{"glean_timestamp":"1771756229138","value":"success","source":"normandy/action/ShowHeartbeatAction"}}
+{"timestamp":575456,"category":"uptake.remotecontent.result","name":"uptake_normandy","extra":{"source":"normandy/runner","glean_timestamp":"1771756229138","value":"success"}}
+{"timestamp":575457,"category":"uptake.remotecontent.result","name":"uptake_normandy","extra":{"source":"normandy/action/PreferenceRollbackAction","glean_timestamp":"1771756229139","value":"success"}}
+{"timestamp":575458,"category":"uptake.remotecontent.result","name":"uptake_normandy","extra":{"glean_timestamp":"1771756229139","source":"normandy/action/PreferenceRolloutAction","value":"success"}}
+{"timestamp":1879605,"category":"doh","name":"state_shutdown","extra":{"glean_timestamp":"1771757531865","value":"null"}}

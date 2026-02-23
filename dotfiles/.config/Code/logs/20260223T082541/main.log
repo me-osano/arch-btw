@@ -1,0 +1,6 @@
+2026-02-23 08:25:41.800 [info] update#setState disabled
+2026-02-23 08:25:41.801 [info] update#ctor - updates are disabled by user preference
+2026-02-23 08:25:55.808 [error] [UtilityProcess id: 1, type: fileWatcher, pid: 4102]: crashed with code 15 and reason 'killed'
+2026-02-23 08:25:55.934 [info] Extension host with pid 4086 exited with code: 0, signal: unknown.
+2026-02-23 08:25:56.936 [error] Extension host with pid 4086 still exists, forcefully killing it...
+2026-02-23 08:32:29.423 [info] Extension host with pid 4293 exited with code: 0, signal: unknown.

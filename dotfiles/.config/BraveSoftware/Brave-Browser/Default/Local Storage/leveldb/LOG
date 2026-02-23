@@ -1,0 +1,12 @@
+2026/02/23-17:17:17.439 5 Reusing MANIFEST /home/enosh/.config/BraveSoftware/Brave-Browser/Default/Local Storage/leveldb/MANIFEST-000001
+2026/02/23-17:17:17.448 5 Recovering log #164
+2026/02/23-17:17:17.449 5 Reusing old log /home/enosh/.config/BraveSoftware/Brave-Browser/Default/Local Storage/leveldb/000164.log 
+2026/02/23-17:17:47.314 7 Level-0 table #169: started
+2026/02/23-17:17:47.358 7 Level-0 table #169: 15602 bytes OK
+2026/02/23-17:17:47.371 7 Delete type=0 #164
+2026/02/23-17:18:16.851 7 Level-0 table #171: started
+2026/02/23-17:18:16.858 7 Level-0 table #171: 33746 bytes OK
+2026/02/23-17:18:16.866 7 Delete type=0 #168
+2026/02/23-17:20:55.629 5 Level-0 table #173: started
+2026/02/23-17:20:55.634 5 Level-0 table #173: 13329 bytes OK
+2026/02/23-17:20:55.641 5 Delete type=0 #170

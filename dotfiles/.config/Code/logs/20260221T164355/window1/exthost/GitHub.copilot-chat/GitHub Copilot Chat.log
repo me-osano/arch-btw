@@ -1,0 +1,118 @@
+2026-02-21 16:43:59.306 [info] [GitExtensionServiceImpl] Initializing Git extension service.
+2026-02-21 16:43:59.307 [info] [GitExtensionServiceImpl] Successfully activated the vscode.git extension.
+2026-02-21 16:43:59.307 [info] [GitExtensionServiceImpl] Enablement state of the vscode.git extension: true.
+2026-02-21 16:43:59.307 [info] [GitExtensionServiceImpl] Successfully registered Git commit message provider.
+2026-02-21 16:43:59.516 [info] Logged in as me-osano
+2026-02-21 16:43:59.524 [info] Using the Electron fetcher.
+2026-02-21 16:44:01.765 [info] ConversationFeature: Waiting for copilot token to activate conversation feature
+2026-02-21 16:44:01.767 [info] Creating node-pty shim: source=/opt/visual-studio-code/resources/app/node_modules/node-pty/build/Release, dest=/home/enosh/.vscode/extensions/github.copilot-chat-0.37.5/node_modules/@github/copilot/prebuilds/linux-x64
+2026-02-21 16:44:01.767 [info] Creating ripgrep shim: source=/opt/visual-studio-code/resources/app/node_modules/@vscode/ripgrep/bin, dest=/home/enosh/.vscode/extensions/github.copilot-chat-0.37.5/node_modules/@github/copilot/sdk/ripgrep/bin/linux-x64
+2026-02-21 16:44:01.841 [info] Found 1 entries to copy: rg
+2026-02-21 16:44:01.841 [info] Found 1 entries to copy: pty.node
+2026-02-21 16:44:07.765 [info] FetcherService: electron-fetch failed with error: net::ERR_CERT_COMMON_NAME_INVALID
+2026-02-21 16:44:10.831 [info] FetcherService: node-fetch failed with error: fetch failed
+2026-02-21 16:44:12.068 [error] [CopilotCLISession] Failed to fetch models: TypeError: fetch failed
+2026-02-21 16:44:12.069 [info] FetcherService: electron-fetch failed with error: net::ERR_CERT_COMMON_NAME_INVALID
+2026-02-21 16:44:12.325 [error] Error fetching available embedding types: Error: net::ERR_CERT_COMMON_NAME_INVALID
+2026-02-21 16:44:12.576 [error] Error: net::ERR_CERT_COMMON_NAME_INVALID
+	at SimpleURLLoaderWrapper.<anonymous> (node:electron/js2c/utility_init:2:10684)
+	at SimpleURLLoaderWrapper.emit (node:events:519:28)
+  [object Object]
+  {"is_request_error":true,"network_process_crashed":false}
+2026-02-21 16:44:12.673 [info] FetcherService: node-http failed with error: Hostname/IP does not match certificate's altnames: Host: api.github.com. is not in the cert's altnames: DNS:*.uonbi.ac.ke, DNS:uonbi.ac.ke
+2026-02-21 16:44:12.674 [warning] Failed to get copilot token due to fetch throwing: net::ERR_CERT_COMMON_NAME_INVALID
+2026-02-21 16:44:12.685 [error] Error: Failed to get copilot token. reason: RequestFailed
+	at WG._authShowWarnings (/home/enosh/.vscode/extensions/github.copilot-chat-0.37.5/dist/extension.js:1596:18705)
+	at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+	at async WG.getCopilotToken (/home/enosh/.vscode/extensions/github.copilot-chat-0.37.5/dist/extension.js:1596:16226)
+	at async Zte.getCopilotToken (/home/enosh/.vscode/extensions/github.copilot-chat-0.37.5/dist/extension.js:1125:6438)
+	at async yT.waitForChatEnabled (/home/enosh/.vscode/extensions/github.copilot-chat-0.37.5/dist/extension.js:1238:2387)
+	at async yT.run (/home/enosh/.vscode/extensions/github.copilot-chat-0.37.5/dist/extension.js:1238:2275)
+	at async j7.askToUpgradeAuthPermissions (/home/enosh/.vscode/extensions/github.copilot-chat-0.37.5/dist/extension.js:1238:1754): Failed to get copilot token
+2026-02-21 16:44:12.685 [error] GitHub Copilot could not connect to server. Extension activation failed: "Failed to get copilot token. reason: RequestFailed"
+2026-02-21 16:44:12.685 [info] [context keys] Setting context key: github.copilot.offline
+2026-02-21 16:44:12.685 [warning] [LanguageModelAccess] LanguageModel/Embeddings are not available without auth token
+2026-02-21 16:44:12.685 [error] Error: Failed to get copilot token. reason: RequestFailed
+	at WG._authShowWarnings (/home/enosh/.vscode/extensions/github.copilot-chat-0.37.5/dist/extension.js:1596:18705)
+	at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+	at async WG.getCopilotToken (/home/enosh/.vscode/extensions/github.copilot-chat-0.37.5/dist/extension.js:1596:16226)
+	at async Zte.getCopilotToken (/home/enosh/.vscode/extensions/github.copilot-chat-0.37.5/dist/extension.js:1125:6438)
+	at async nz._getToken (/home/enosh/.vscode/extensions/github.copilot-chat-0.37.5/dist/extension.js:1409:7690)
+	at async r (/home/enosh/.vscode/extensions/github.copilot-chat-0.37.5/dist/extension.js:1409:7154)
+	at async nz._registerEmbeddings (/home/enosh/.vscode/extensions/github.copilot-chat-0.37.5/dist/extension.js:1409:7651)
+	at async Promise.all (index 1)
+	at async Promise.allSettled (index 1)
+	at async X2.waitForActivationBlockers (/home/enosh/.vscode/extensions/github.copilot-chat-0.37.5/dist/extension.js:971:7070)
+	at async /home/enosh/.vscode/extensions/github.copilot-chat-0.37.5/dist/extension.js:971:8069
+	at async VRt (/home/enosh/.vscode/extensions/github.copilot-chat-0.37.5/dist/extension.js:971:7937)
+	at async cA.n (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:116:13398)
+	at async cA.m (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:116:13361)
+	at async cA.l (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:116:12817)
+2026-02-21 16:44:12.686 [info] activationBlocker from 'languageModelAccess' took for 10971ms
+2026-02-21 16:44:12.686 [error] [ClaudeCodeModels] Failed to fetch models: Error: Failed to get copilot token. reason: RequestFailed
+2026-02-21 16:44:14.947 [info] FetcherService: node-fetch failed with error: fetch failed
+2026-02-21 16:44:16.064 [info] FetcherService: node-http failed with error: Hostname/IP does not match certificate's altnames: Host: api.github.com. is not in the cert's altnames: DNS:*.uonbi.ac.ke, DNS:uonbi.ac.ke
+2026-02-21 16:44:57.739 [info] Logged in as me-osano
+2026-02-21 16:44:59.112 [info] FetcherService: electron-fetch failed with error: net::ERR_CERT_COMMON_NAME_INVALID
+2026-02-21 16:44:59.516 [info] FetcherService: electron-fetch failed with error: net::ERR_CERT_COMMON_NAME_INVALID
+2026-02-21 16:45:00.837 [info] FetcherService: node-fetch failed with error: fetch failed
+2026-02-21 16:45:02.429 [info] FetcherService: node-fetch failed with error: fetch failed
+2026-02-21 16:45:02.467 [info] FetcherService: node-http failed with error: Hostname/IP does not match certificate's altnames: Host: api.github.com. is not in the cert's altnames: DNS:*.uonbi.ac.ke, DNS:uonbi.ac.ke
+2026-02-21 16:45:02.467 [warning] Failed to get copilot token due to fetch throwing: net::ERR_CERT_COMMON_NAME_INVALID
+2026-02-21 16:45:02.470 [error] GitHub Copilot could not connect to server. Extension activation failed: "Failed to get copilot token. reason: RequestFailed"
+2026-02-21 16:45:03.904 [info] FetcherService: node-http failed with error: Hostname/IP does not match certificate's altnames: Host: api.github.com. is not in the cert's altnames: DNS:*.uonbi.ac.ke, DNS:uonbi.ac.ke
+2026-02-21 16:45:22.824 [info] Logged in as me-osano
+2026-02-21 16:45:23.634 [info] FetcherService: electron-fetch failed with error: net::ERR_CERT_COMMON_NAME_INVALID
+2026-02-21 16:45:23.677 [info] FetcherService: electron-fetch failed with error: net::ERR_CERT_COMMON_NAME_INVALID
+2026-02-21 16:45:24.281 [info] FetcherService: node-fetch failed with error: fetch failed
+2026-02-21 16:45:24.335 [info] FetcherService: node-fetch failed with error: fetch failed
+2026-02-21 16:45:24.981 [info] FetcherService: node-http failed with error: Hostname/IP does not match certificate's altnames: Host: api.github.com. is not in the cert's altnames: DNS:*.uonbi.ac.ke, DNS:uonbi.ac.ke
+2026-02-21 16:45:24.981 [warning] Failed to get copilot token due to fetch throwing: net::ERR_CERT_COMMON_NAME_INVALID
+2026-02-21 16:45:24.984 [error] GitHub Copilot could not connect to server. Extension activation failed: "Failed to get copilot token. reason: RequestFailed"
+2026-02-21 16:45:24.996 [info] FetcherService: node-http failed with error: Hostname/IP does not match certificate's altnames: Host: api.github.com. is not in the cert's altnames: DNS:*.uonbi.ac.ke, DNS:uonbi.ac.ke
+2026-02-21 16:45:36.583 [info] Logged in as me-osano
+2026-02-21 16:45:41.610 [info] FetcherService: electron-fetch failed with error: net::ERR_CERT_COMMON_NAME_INVALID
+2026-02-21 16:45:42.836 [info] FetcherService: electron-fetch failed with error: net::ERR_CERT_COMMON_NAME_INVALID
+2026-02-21 16:45:44.096 [info] FetcherService: node-fetch failed with error: fetch failed
+2026-02-21 16:45:45.172 [info] FetcherService: node-fetch failed with error: fetch failed
+2026-02-21 16:45:52.973 [info] FetcherService: node-http failed with error: Hostname/IP does not match certificate's altnames: Host: api.github.com. is not in the cert's altnames: DNS:*.uonbi.ac.ke, DNS:uonbi.ac.ke
+2026-02-21 16:45:52.973 [warning] Failed to get copilot token due to fetch throwing: net::ERR_CERT_COMMON_NAME_INVALID
+2026-02-21 16:45:52.976 [error] GitHub Copilot could not connect to server. Extension activation failed: "Failed to get copilot token. reason: RequestFailed"
+2026-02-21 16:45:53.507 [info] FetcherService: node-http failed with error: Hostname/IP does not match certificate's altnames: Host: api.github.com. is not in the cert's altnames: DNS:*.uonbi.ac.ke, DNS:uonbi.ac.ke
+2026-02-21 16:45:54.847 [info] Logged in as me-osano
+2026-02-21 16:46:01.878 [info] FetcherService: electron-fetch failed with error: net::ERR_CERT_COMMON_NAME_INVALID
+2026-02-21 16:46:02.091 [info] FetcherService: electron-fetch failed with error: net::ERR_CERT_COMMON_NAME_INVALID
+2026-02-21 16:46:08.956 [info] FetcherService: node-fetch failed with error: fetch failed
+2026-02-21 16:46:09.480 [info] FetcherService: node-fetch failed with error: fetch failed
+2026-02-21 16:46:09.735 [info] FetcherService: node-http failed with error: Hostname/IP does not match certificate's altnames: Host: api.github.com. is not in the cert's altnames: DNS:*.uonbi.ac.ke, DNS:uonbi.ac.ke
+2026-02-21 16:46:09.736 [warning] Failed to get copilot token due to fetch throwing: net::ERR_CERT_COMMON_NAME_INVALID
+2026-02-21 16:46:09.739 [error] GitHub Copilot could not connect to server. Extension activation failed: "Failed to get copilot token. reason: RequestFailed"
+2026-02-21 16:46:10.273 [info] FetcherService: node-http failed with error: Hostname/IP does not match certificate's altnames: Host: api.github.com. is not in the cert's altnames: DNS:*.uonbi.ac.ke, DNS:uonbi.ac.ke
+2026-02-21 16:46:11.336 [info] Logged in as me-osano
+2026-02-21 16:46:11.832 [info] FetcherService: electron-fetch failed with error: net::ERR_CERT_COMMON_NAME_INVALID
+2026-02-21 16:46:11.905 [info] FetcherService: electron-fetch failed with error: net::ERR_CERT_COMMON_NAME_INVALID
+2026-02-21 16:46:12.248 [info] FetcherService: node-fetch failed with error: fetch failed
+2026-02-21 16:46:12.314 [info] FetcherService: node-fetch failed with error: fetch failed
+2026-02-21 16:46:12.590 [info] FetcherService: node-http failed with error: Hostname/IP does not match certificate's altnames: Host: api.github.com. is not in the cert's altnames: DNS:*.uonbi.ac.ke, DNS:uonbi.ac.ke
+2026-02-21 16:46:12.590 [warning] Failed to get copilot token due to fetch throwing: net::ERR_CERT_COMMON_NAME_INVALID
+2026-02-21 16:46:12.595 [error] GitHub Copilot could not connect to server. Extension activation failed: "Failed to get copilot token. reason: RequestFailed"
+2026-02-21 16:46:12.599 [info] FetcherService: node-http failed with error: Hostname/IP does not match certificate's altnames: Host: api.github.com. is not in the cert's altnames: DNS:*.uonbi.ac.ke, DNS:uonbi.ac.ke
+2026-02-21 16:46:47.712 [info] Logged in as me-osano
+2026-02-21 16:46:47.885 [info] FetcherService: electron-fetch failed with error: net::ERR_CERT_COMMON_NAME_INVALID
+2026-02-21 16:46:48.094 [info] FetcherService: electron-fetch failed with error: net::ERR_CERT_COMMON_NAME_INVALID
+2026-02-21 16:46:48.645 [info] FetcherService: node-fetch failed with error: fetch failed
+2026-02-21 16:46:49.106 [info] FetcherService: node-http failed with error: Hostname/IP does not match certificate's altnames: Host: api.github.com. is not in the cert's altnames: DNS:*.uonbi.ac.ke, DNS:uonbi.ac.ke
+2026-02-21 16:46:49.106 [warning] Failed to get copilot token due to fetch throwing: net::ERR_CERT_COMMON_NAME_INVALID
+2026-02-21 16:46:49.109 [error] GitHub Copilot could not connect to server. Extension activation failed: "Failed to get copilot token. reason: RequestFailed"
+2026-02-21 16:46:49.209 [info] FetcherService: node-fetch failed with error: fetch failed
+2026-02-21 16:46:49.499 [info] FetcherService: node-http failed with error: Hostname/IP does not match certificate's altnames: Host: api.github.com. is not in the cert's altnames: DNS:*.uonbi.ac.ke, DNS:uonbi.ac.ke
+2026-02-21 16:47:18.783 [info] Logged in as me-osano
+2026-02-21 16:47:19.113 [info] FetcherService: electron-fetch failed with error: net::ERR_CERT_COMMON_NAME_INVALID
+2026-02-21 16:47:19.175 [info] FetcherService: electron-fetch failed with error: net::ERR_CERT_COMMON_NAME_INVALID
+2026-02-21 16:47:19.342 [info] FetcherService: node-fetch failed with error: fetch failed
+2026-02-21 16:47:19.393 [info] FetcherService: node-fetch failed with error: fetch failed
+2026-02-21 16:47:19.557 [info] FetcherService: node-http failed with error: Hostname/IP does not match certificate's altnames: Host: api.github.com. is not in the cert's altnames: DNS:*.uonbi.ac.ke, DNS:uonbi.ac.ke
+2026-02-21 16:47:19.557 [warning] Failed to get copilot token due to fetch throwing: net::ERR_CERT_COMMON_NAME_INVALID
+2026-02-21 16:47:19.561 [error] GitHub Copilot could not connect to server. Extension activation failed: "Failed to get copilot token. reason: RequestFailed"
+2026-02-21 16:47:19.564 [info] FetcherService: node-http failed with error: Hostname/IP does not match certificate's altnames: Host: api.github.com. is not in the cert's altnames: DNS:*.uonbi.ac.ke, DNS:uonbi.ac.ke
+2026-02-21 16:51:24.578 [info] Logged in as me-osano

@@ -1,0 +1,58 @@
+2026-02-23 08:25:52.013 [info] [GitExtensionServiceImpl] Initializing Git extension service.
+2026-02-23 08:25:52.013 [info] [GitExtensionServiceImpl] Successfully activated the vscode.git extension.
+2026-02-23 08:25:52.013 [info] [GitExtensionServiceImpl] Enablement state of the vscode.git extension: true.
+2026-02-23 08:25:52.013 [info] [GitExtensionServiceImpl] Successfully registered Git commit message provider.
+2026-02-23 08:25:52.377 [info] Logged in as me-osano
+2026-02-23 08:25:52.389 [info] Using the Electron fetcher.
+2026-02-23 08:25:54.696 [info] FetcherService: electron-fetch failed with error: net::ERR_NETWORK_CHANGED
+2026-02-23 08:25:54.716 [info] FetcherService: electron-fetch failed with error: net::ERR_NETWORK_CHANGED
+2026-02-23 08:26:03.389 [info] [GitExtensionServiceImpl] Initializing Git extension service.
+2026-02-23 08:26:03.454 [info] [GitExtensionServiceImpl] Successfully activated the vscode.git extension.
+2026-02-23 08:26:03.454 [info] [GitExtensionServiceImpl] Enablement state of the vscode.git extension: true.
+2026-02-23 08:26:03.454 [info] [GitExtensionServiceImpl] Successfully registered Git commit message provider.
+2026-02-23 08:26:04.300 [info] Logged in as me-osano
+2026-02-23 08:26:04.312 [info] Using the Electron fetcher.
+2026-02-23 08:26:06.700 [info] ConversationFeature: Waiting for copilot token to activate conversation feature
+2026-02-23 08:26:06.702 [info] Creating node-pty shim: source=/opt/visual-studio-code/resources/app/node_modules/node-pty/build/Release, dest=/home/enosh/.vscode/extensions/github.copilot-chat-0.37.5/node_modules/@github/copilot/prebuilds/linux-x64
+2026-02-23 08:26:06.702 [info] Creating ripgrep shim: source=/opt/visual-studio-code/resources/app/node_modules/@vscode/ripgrep/bin, dest=/home/enosh/.vscode/extensions/github.copilot-chat-0.37.5/node_modules/@github/copilot/sdk/ripgrep/bin/linux-x64
+2026-02-23 08:26:06.719 [info] Found 1 entries to copy: rg
+2026-02-23 08:26:06.721 [info] Found 1 entries to copy: pty.node
+2026-02-23 08:26:07.384 [info] FetcherService: electron-fetch failed with error: net::ERR_NETWORK_CHANGED
+2026-02-23 08:26:07.466 [info] FetcherService: electron-fetch failed with error: net::ERR_NETWORK_CHANGED
+2026-02-23 08:26:07.535 [error] Error fetching available embedding types: Error: net::ERR_NETWORK_CHANGED
+2026-02-23 08:26:07.541 [error] Error: net::ERR_NETWORK_CHANGED
+	at SimpleURLLoaderWrapper.<anonymous> (node:electron/js2c/utility_init:2:10684)
+	at SimpleURLLoaderWrapper.emit (node:events:519:28)
+  [object Object]
+  {"is_request_error":true,"network_process_crashed":false}
+2026-02-23 08:26:07.543 [error] Error: net::ERR_NETWORK_CHANGED
+	at SimpleURLLoaderWrapper.<anonymous> (node:electron/js2c/utility_init:2:10684)
+	at SimpleURLLoaderWrapper.emit (node:events:519:28)
+  [object Object]
+  {"is_request_error":true,"network_process_crashed":false}
+2026-02-23 08:26:07.543 [error] Error checking if CCA is enabled: Error: net::ERR_NETWORK_CHANGED
+2026-02-23 08:26:12.564 [info] Got Copilot token for me-osano
+2026-02-23 08:26:12.564 [info] Copilot Chat: 0.37.5, VS Code: 1.109.2
+2026-02-23 08:26:12.593 [info] [context keys] Setting context key: github.copilot-chat.activated
+2026-02-23 08:26:12.597 [info] activationBlocker from 'languageModelAccess' took for 6003ms
+2026-02-23 08:26:12.807 [info] AuthenticationService: firing onDidAuthenticationChange from handleAuthChangeEvent. Has token: true
+2026-02-23 08:26:12.807 [info] copilot token sku: free_educational_quota
+2026-02-23 08:26:12.807 [info] ConversationFeature: Activating contributions
+2026-02-23 08:26:12.807 [info] GitHub.vscode-pull-request-github extension is not yet activated.
+2026-02-23 08:26:12.842 [info] Registering default platform agent...
+2026-02-23 08:26:12.844 [info] ConversationFeature: onDidAuthenticationChange has token: true
+2026-02-23 08:26:12.845 [info] [code-referencing] Public code references are enabled.
+2026-02-23 08:26:12.848 [info] activationBlocker from 'conversationFeature' took for 6268ms
+2026-02-23 08:26:14.333 [info] GithubAvailableEmbeddingTypesManager: Got embeddings. Primary: metis-1024-I16-Binary. Deprecated: 
+2026-02-23 08:26:14.342 [info] WorkspaceChunkSearchService: using embedding type metis-1024-I16-Binary
+2026-02-23 08:26:16.173 [error] Error: Failed to fetch custom instructions for org noctalia-dev: 
+	at IN.getOrgCustomInstructions (/home/enosh/.vscode/extensions/github.copilot-chat-0.37.5/dist/extension.js:1425:9055)
+	at async q7.pollInstructions (/home/enosh/.vscode/extensions/github.copilot-chat-0.37.5/dist/extension.js:1140:1174)
+	at async /home/enosh/.vscode/extensions/github.copilot-chat-0.37.5/dist/extension.js:1135:22307
+2026-02-23 08:26:17.354 [info] Fetched model metadata in 10715ms dedb5626-385d-486c-aa29-af126fd1bd9a
+2026-02-23 08:26:18.461 [info] BYOK: Copilot Chat known models list fetched successfully.
+2026-02-23 08:26:28.286 [info] Latest entry: ccreq:latest.copilotmd
+2026-02-23 08:26:28.288 [info] ccreq:14dc842b.copilotmd | markdown
+2026-02-23 08:26:49.596 [info] Refetch model metadata: Succeeded in 16234ms 0b9c475c-1732-4427-9fbf-966c5b14e67e (0A43:29D6BB:69D3ED:85E521:699BE50E) using node-http with status 200.
+2026-02-23 08:26:51.942 [info] Refetch model metadata: Succeeded in 2346ms a9552dd5-6f94-4ff6-acc2-0f13a233a9aa (3296:34BBB5:6A597B:866DD0:699BE51A) using node-fetch with status 200.
+2026-02-23 08:26:52.666 [info] Refetch model metadata: Succeeded in 723ms e2a979ab-bde7-4f4c-9b6d-9b0ad25cc256 (4803:31220E:6D05D8:894A39:699BE4F3) using electron-fetch with status 200.

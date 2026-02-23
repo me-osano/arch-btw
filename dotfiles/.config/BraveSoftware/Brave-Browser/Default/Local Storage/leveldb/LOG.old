@@ -1,0 +1,57 @@
+2026/02/23-08:24:12.575 5 Reusing MANIFEST /home/enosh/.config/BraveSoftware/Brave-Browser/Default/Local Storage/leveldb/MANIFEST-000001
+2026/02/23-08:24:12.585 5 Recovering log #143
+2026/02/23-08:24:12.587 5 Reusing old log /home/enosh/.config/BraveSoftware/Brave-Browser/Default/Local Storage/leveldb/000143.log 
+2026/02/23-08:24:57.868 7 Level-0 table #147: started
+2026/02/23-08:24:57.876 7 Level-0 table #147: 37893 bytes OK
+2026/02/23-08:24:57.882 7 Delete type=0 #143
+2026/02/23-08:24:57.883 7 Compacting 4@0 + 1@1 files
+2026/02/23-08:24:57.906 7 Generated table #148@0: 223 keys, 549359 bytes
+2026/02/23-08:24:57.906 7 Compacted 4@0 + 1@1 files => 549359 bytes
+2026/02/23-08:24:57.910 7 compacted to: files[ 0 1 1 0 0 0 0 ]
+2026/02/23-08:24:57.912 7 Delete type=2 #138
+2026/02/23-08:24:57.912 7 Delete type=2 #140
+2026/02/23-08:24:57.912 7 Delete type=2 #142
+2026/02/23-08:24:57.912 7 Delete type=2 #144
+2026/02/23-08:24:57.912 7 Delete type=2 #147
+2026/02/23-08:45:04.690 7 Level-0 table #150: started
+2026/02/23-08:45:04.731 7 Level-0 table #150: 13291 bytes OK
+2026/02/23-08:45:04.739 7 Delete type=0 #146
+2026/02/23-09:07:40.103 7 Level-0 table #152: started
+2026/02/23-09:07:40.111 7 Level-0 table #152: 32912 bytes OK
+2026/02/23-09:07:40.119 7 Delete type=0 #149
+2026/02/23-09:28:19.939 7 Level-0 table #154: started
+2026/02/23-09:28:19.946 7 Level-0 table #154: 31243 bytes OK
+2026/02/23-09:28:19.953 7 Delete type=0 #151
+2026/02/23-09:46:19.938 7 Level-0 table #156: started
+2026/02/23-09:46:19.946 7 Level-0 table #156: 13586 bytes OK
+2026/02/23-09:46:19.951 7 Delete type=0 #153
+2026/02/23-09:46:19.952 7 Compacting 4@0 + 1@1 files
+2026/02/23-09:46:19.969 7 Generated table #157@0: 236 keys, 550101 bytes
+2026/02/23-09:46:19.969 7 Compacted 4@0 + 1@1 files => 550101 bytes
+2026/02/23-09:46:19.973 7 compacted to: files[ 0 1 1 0 0 0 0 ]
+2026/02/23-09:46:19.974 7 Delete type=2 #148
+2026/02/23-09:46:19.974 7 Delete type=2 #150
+2026/02/23-09:46:19.974 7 Delete type=2 #152
+2026/02/23-09:46:19.974 7 Delete type=2 #154
+2026/02/23-09:46:19.974 7 Delete type=2 #156
+2026/02/23-10:10:19.938 7 Level-0 table #159: started
+2026/02/23-10:10:19.943 7 Level-0 table #159: 17030 bytes OK
+2026/02/23-10:10:19.948 7 Delete type=0 #155
+2026/02/23-10:31:19.938 7 Level-0 table #161: started
+2026/02/23-10:31:19.944 7 Level-0 table #161: 15409 bytes OK
+2026/02/23-10:31:19.949 7 Delete type=0 #158
+2026/02/23-10:57:41.699 7 Level-0 table #163: started
+2026/02/23-10:57:41.743 7 Level-0 table #163: 17743 bytes OK
+2026/02/23-10:57:41.750 7 Delete type=0 #160
+2026/02/23-11:29:19.938 7 Level-0 table #165: started
+2026/02/23-11:29:19.945 7 Level-0 table #165: 17768 bytes OK
+2026/02/23-11:29:19.950 7 Delete type=0 #162
+2026/02/23-11:29:19.951 7 Compacting 4@0 + 1@1 files
+2026/02/23-11:29:19.973 7 Generated table #166@0: 241 keys, 550560 bytes
+2026/02/23-11:29:19.974 7 Compacted 4@0 + 1@1 files => 550560 bytes
+2026/02/23-11:29:19.978 7 compacted to: files[ 0 1 1 0 0 0 0 ]
+2026/02/23-11:29:19.979 7 Delete type=2 #157
+2026/02/23-11:29:19.979 7 Delete type=2 #159
+2026/02/23-11:29:19.979 7 Delete type=2 #161
+2026/02/23-11:29:19.979 7 Delete type=2 #163
+2026/02/23-11:29:19.979 7 Delete type=2 #165

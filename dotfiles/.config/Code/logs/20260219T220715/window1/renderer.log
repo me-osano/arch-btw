@@ -1,0 +1,8 @@
+2026-02-19 22:07:17.481 [info] Started local extension host with pid 10752.
+2026-02-19 22:07:19.610 [info] MCP Registry configured: https://api.mcp.github.com
+2026-02-19 22:07:21.014 [info] Settings Sync: Account status changed from uninitialized to unavailable
+2026-02-19 22:07:21.511 [error] [Extension Host] (node:10752) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+(Use `exe --trace-deprecation ...` to show where the warning was created)
+2026-02-19 22:07:21.514 [error] [Extension Host] (node:10752) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+2026-02-19 22:07:23.451 [info] [perf] Render performance baseline is 42ms
+2026-02-19 22:49:51.371 [error] An unknown error occurred. Please consult the log for more details.

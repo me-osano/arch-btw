@@ -1,0 +1,83 @@
+2026-02-21 16:43:56.542 [info] Started local extension host with pid 2525.
+2026-02-21 16:43:57.849 [info] MCP Registry configured: https://api.mcp.github.com
+2026-02-21 16:43:57.925 [info] Settings Sync: Account status changed from uninitialized to unavailable
+2026-02-21 16:43:58.665 [error] [Extension Host] (node:2525) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+(Use `exe --trace-deprecation ...` to show where the warning was created)
+2026-02-21 16:43:58.666 [error] [Extension Host] (node:2525) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+2026-02-21 16:43:59.327 [info] [perf] Render performance baseline is 32ms
+2026-02-21 16:44:01.666 [error] [DefaultAccount] request: error TypeError: Failed to fetch https://api.github.com/copilot_internal/user
+2026-02-21 16:44:01.681 [error] [DefaultAccount] request: error TypeError: Failed to fetch https://api.github.com/copilot_internal/v2/token
+2026-02-21 16:44:01.868 [error] [DefaultAccount] request: error TypeError: Failed to fetch https://api.github.com/copilot_internal/user
+2026-02-21 16:44:08.267 [error] [DefaultAccount] request: error TypeError: Failed to fetch https://api.github.com/copilot_internal/v2/token
+2026-02-21 16:44:08.641 [warning] Failed to fetch chat participant registry Failed to fetch
+2026-02-21 16:44:10.831 [error] [DefaultAccount] request: error TypeError: Failed to fetch https://api.github.com/copilot_internal/user
+2026-02-21 16:44:12.070 [error] Error while getting the latest version for the extension arcticicestudio.nord-visual-studio-code from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Failed
+2026-02-21 16:44:12.239 [error] Error while getting the latest version for the extension catppuccin.catppuccin-vsc from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Failed
+2026-02-21 16:44:12.240 [error] Error while getting the latest version for the extension enkia.tokyo-night from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Failed
+2026-02-21 16:44:12.456 [error] Error while getting the latest version for the extension github.copilot-chat from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Failed
+2026-02-21 16:44:12.468 [error] [DefaultAccount] request: error TypeError: Failed to fetch https://api.github.com/copilot_internal/v2/token
+2026-02-21 16:44:13.693 [error] An unknown error occurred. Please consult the log for more details.
+2026-02-21 16:44:14.797 [error] Error while getting the latest version for the extension jdinhlife.gruvbox from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Failed
+2026-02-21 16:44:19.182 [error] Error while getting the latest version for the extension catppuccin.catppuccin-vsc. TypeError: Failed to fetch
+2026-02-21 16:44:19.238 [error] Error while getting the latest version for the extension arcticicestudio.nord-visual-studio-code. TypeError: Failed to fetch
+2026-02-21 16:44:20.950 [error] Error while getting the latest version for the extension github.copilot-chat. TypeError: Failed to fetch
+2026-02-21 16:44:21.039 [error] Error while getting the latest version for the extension enkia.tokyo-night. TypeError: Failed to fetch
+2026-02-21 16:44:21.140 [error] Error while getting the latest version for the extension jdinhlife.gruvbox. TypeError: Failed to fetch
+2026-02-21 16:45:00.632 [error] [DefaultAccount] request: error TypeError: Failed to fetch https://api.github.com/copilot_internal/v2/token
+2026-02-21 16:45:02.395 [error] [DefaultAccount] request: error TypeError: Failed to fetch https://api.github.com/copilot_internal/v2/token
+2026-02-21 16:45:03.906 [error] [DefaultAccount] request: error TypeError: Failed to fetch https://api.github.com/copilot_internal/v2/token
+2026-02-21 16:45:18.401 [error] [DefaultAccount] request: error TypeError: Failed to fetch https://api.github.com/copilot_internal/v2/token
+2026-02-21 16:45:19.073 [error] [DefaultAccount] request: error TypeError: Failed to fetch https://api.github.com/copilot_internal/v2/token
+2026-02-21 16:45:22.922 [error] [DefaultAccount] request: error TypeError: Failed to fetch https://api.github.com/copilot_internal/v2/token
+2026-02-21 16:45:23.635 [error] [DefaultAccount] request: error TypeError: Failed to fetch https://api.github.com/copilot_internal/v2/token
+2026-02-21 16:45:23.670 [error] [DefaultAccount] request: error TypeError: Failed to fetch https://api.github.com/copilot_internal/v2/token
+2026-02-21 16:45:24.281 [error] [DefaultAccount] request: error TypeError: Failed to fetch https://api.github.com/copilot_internal/v2/token
+2026-02-21 16:45:38.778 [error] [DefaultAccount] request: error TypeError: Failed to fetch https://api.github.com/copilot_internal/v2/token
+2026-02-21 16:45:41.438 [error] [DefaultAccount] request: error TypeError: Failed to fetch https://api.github.com/copilot_internal/v2/token
+2026-02-21 16:45:43.181 [error] [DefaultAccount] request: error TypeError: Failed to fetch https://api.github.com/copilot_internal/v2/token
+2026-02-21 16:45:45.571 [error] [DefaultAccount] request: error TypeError: Failed to fetch https://api.github.com/copilot_internal/v2/token
+2026-02-21 16:45:46.441 [error] [DefaultAccount] request: error TypeError: Failed to fetch https://api.github.com/copilot_internal/v2/token
+2026-02-21 16:45:48.149 [error] [DefaultAccount] request: error TypeError: Failed to fetch https://api.github.com/copilot_internal/v2/token
+2026-02-21 16:45:51.045 [error] [DefaultAccount] request: error TypeError: Failed to fetch https://api.github.com/copilot_internal/v2/token
+2026-02-21 16:45:51.955 [error] [DefaultAccount] request: error TypeError: Failed to fetch https://api.github.com/copilot_internal/v2/token
+2026-02-21 16:45:54.152 [error] [DefaultAccount] request: error TypeError: Failed to fetch https://api.github.com/copilot_internal/v2/token
+2026-02-21 16:45:59.440 [error] [DefaultAccount] request: error TypeError: Failed to fetch https://api.github.com/copilot_internal/v2/token
+2026-02-21 16:45:59.981 [error] [DefaultAccount] request: error TypeError: Failed to fetch https://api.github.com/copilot_internal/v2/token
+2026-02-21 16:46:01.797 [error] [DefaultAccount] request: error TypeError: Failed to fetch https://api.github.com/copilot_internal/v2/token
+2026-02-21 16:46:06.526 [error] [DefaultAccount] request: error TypeError: Failed to fetch https://api.github.com/copilot_internal/v2/token
+2026-02-21 16:46:07.481 [error] [DefaultAccount] request: error TypeError: Failed to fetch https://api.github.com/copilot_internal/v2/token
+2026-02-21 16:46:08.757 [error] [DefaultAccount] request: error TypeError: Failed to fetch https://api.github.com/copilot_internal/v2/token
+2026-02-21 16:46:11.850 [error] [DefaultAccount] request: error TypeError: Failed to fetch https://api.github.com/copilot_internal/v2/token
+2026-02-21 16:46:12.027 [error] [DefaultAccount] request: error TypeError: Failed to fetch https://api.github.com/copilot_internal/v2/token
+2026-02-21 16:46:12.271 [error] [DefaultAccount] request: error TypeError: Failed to fetch https://api.github.com/copilot_internal/v2/token
+2026-02-21 16:46:48.808 [error] [DefaultAccount] request: error TypeError: Failed to fetch https://api.github.com/copilot_internal/v2/token
+2026-02-21 16:46:49.106 [error] [DefaultAccount] request: error TypeError: Failed to fetch https://api.github.com/copilot_internal/v2/token
+2026-02-21 16:46:49.325 [error] [DefaultAccount] request: error TypeError: Failed to fetch https://api.github.com/copilot_internal/v2/token
+2026-02-21 16:46:49.577 [error] [DefaultAccount] request: error TypeError: Failed to fetch https://api.github.com/copilot_internal/v2/token
+2026-02-21 16:46:49.945 [error] [DefaultAccount] request: error TypeError: Failed to fetch https://api.github.com/copilot_internal/v2/token
+2026-02-21 16:46:50.331 [error] [DefaultAccount] request: error TypeError: Failed to fetch https://api.github.com/copilot_internal/v2/token
+2026-02-21 16:47:19.297 [error] [DefaultAccount] request: error TypeError: Failed to fetch https://api.github.com/copilot_internal/v2/token
+2026-02-21 16:47:19.405 [error] [DefaultAccount] request: error TypeError: Failed to fetch https://api.github.com/copilot_internal/v2/token
+2026-02-21 16:47:19.490 [error] [DefaultAccount] request: error TypeError: Failed to fetch https://api.github.com/copilot_internal/v2/token
+2026-02-21 16:48:21.714 [error] [DefaultAccount] request: error TypeError: Failed to fetch https://api.github.com/copilot_internal/v2/token
+2026-02-21 16:48:22.025 [error] [DefaultAccount] request: error TypeError: Failed to fetch https://api.github.com/copilot_internal/v2/token
+2026-02-21 16:48:22.680 [error] [DefaultAccount] request: error TypeError: Failed to fetch https://api.github.com/copilot_internal/v2/token
+2026-02-21 16:48:23.152 [error] [DefaultAccount] request: error TypeError: Failed to fetch https://api.github.com/copilot_internal/v2/token
+2026-02-21 16:48:24.853 [error] [DefaultAccount] request: error TypeError: Failed to fetch https://api.github.com/copilot_internal/v2/token
+2026-02-21 16:48:26.742 [error] [DefaultAccount] request: error TypeError: Failed to fetch https://api.github.com/copilot_internal/v2/token
+2026-02-21 16:49:18.395 [warning] Failed to fetch chat participant registry Failed to fetch
+2026-02-21 16:51:24.700 [warning] Failed to update in-progress status for chat session type 'claude-code': Canceled
+2026-02-21 16:51:24.700 [warning] Failed to update in-progress status for chat session type 'claude-code': Canceled
+2026-02-21 16:51:24.701 [warning] Failed to update in-progress status for chat session type 'claude-code': Canceled
+2026-02-21 16:51:24.702 [warning] Failed to update in-progress status for chat session type 'copilotcli': Canceled
+2026-02-21 16:51:24.703 [warning] Failed to update in-progress status for chat session type 'copilotcli': Canceled
+2026-02-21 16:51:24.703 [warning] Failed to update in-progress status for chat session type 'copilot-cloud-agent': Canceled
+2026-02-21 16:51:24.704 [error] Canceled: Canceled
+    at K1 (vscode-file://vscode-app/opt/visual-studio-code/resources/app/out/vs/workbench/workbench.desktop.main.js:7:1281)
+    at vscode-file://vscode-app/opt/visual-studio-code/resources/app/out/vs/workbench/workbench.desktop.main.js:4183:37887
+    at Array.forEach (<anonymous>)
+    at GOt.dispose (vscode-file://vscode-app/opt/visual-studio-code/resources/app/out/vs/workbench/workbench.desktop.main.js:4183:37827)
+    at iFe.dispose (vscode-file://vscode-app/opt/visual-studio-code/resources/app/out/vs/workbench/workbench.desktop.main.js:4183:49484)
+    at NAn.dispose (vscode-file://vscode-app/opt/visual-studio-code/resources/app/out/vs/workbench/workbench.desktop.main.js:4190:7840)
+    at PAn.stopAllInReverse (vscode-file://vscode-app/opt/visual-studio-code/resources/app/out/vs/workbench/workbench.desktop.main.js:4190:7142)
+    at async rRt.xb (vscode-file://vscode-app/opt/visual-studio-code/resources/app/out/vs/workbench/workbench.desktop.main.js:4189:16672) Failed to load custom agents

@@ -1,0 +1,105 @@
+2026-02-20 23:29:44.901 [info] Started local extension host with pid 2505.
+2026-02-20 23:29:49.393 [error] [Extension Host] (node:2505) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+(Use `exe --trace-deprecation ...` to show where the warning was created)
+2026-02-20 23:29:49.397 [error] [Extension Host] (node:2505) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+2026-02-20 23:29:49.916 [info] MCP Registry configured: https://api.mcp.github.com
+2026-02-20 23:29:50.207 [info] Settings Sync: Account status changed from uninitialized to unavailable
+2026-02-20 23:29:50.701 [error] [DefaultAccount] request: error TypeError: Failed to fetch https://api.github.com/copilot_internal/user
+2026-02-20 23:29:50.853 [error] [DefaultAccount] request: error TypeError: Failed to fetch https://api.github.com/copilot_internal/v2/token
+2026-02-20 23:29:52.076 [error] [DefaultAccount] request: error TypeError: Failed to fetch https://api.github.com/copilot_internal/user
+2026-02-20 23:29:52.273 [warning] Failed to fetch chat participant registry Failed to fetch
+2026-02-20 23:29:52.333 [info] [perf] Render performance baseline is 52ms
+2026-02-20 23:29:52.877 [error] [DefaultAccount] request: error TypeError: Failed to fetch https://api.github.com/copilot_internal/v2/token
+2026-02-20 23:29:53.109 [error] [DefaultAccount] request: error TypeError: Failed to fetch https://api.github.com/copilot_internal/user
+2026-02-20 23:29:53.728 [error] [DefaultAccount] request: error TypeError: Failed to fetch https://api.github.com/copilot_internal/v2/token
+2026-02-20 23:29:57.589 [error] Error while getting the latest version for the extension arcticicestudio.nord-visual-studio-code from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Failed
+2026-02-20 23:29:57.891 [error] Error while getting the latest version for the extension arcticicestudio.nord-visual-studio-code. TypeError: Failed to fetch
+2026-02-20 23:29:58.525 [error] Error while getting the latest version for the extension catppuccin.catppuccin-vsc from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Failed
+2026-02-20 23:29:59.128 [error] Error while getting the latest version for the extension enkia.tokyo-night from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Failed
+2026-02-20 23:29:59.152 [error] Error while getting the latest version for the extension github.copilot-chat from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Failed
+2026-02-20 23:29:59.155 [error] Error while getting the latest version for the extension jdinhlife.gruvbox from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Failed
+2026-02-20 23:29:59.628 [error] An unknown error occurred. Please consult the log for more details.
+2026-02-20 23:29:59.637 [error] Error while getting the latest version for the extension catppuccin.catppuccin-vsc. TypeError: Failed to fetch
+2026-02-20 23:30:00.125 [error] Error while getting the latest version for the extension enkia.tokyo-night. TypeError: Failed to fetch
+2026-02-20 23:30:01.050 [error] Error while getting the latest version for the extension github.copilot-chat. TypeError: Failed to fetch
+2026-02-20 23:30:08.139 [error] Error while getting the latest version for the extension jdinhlife.gruvbox. TypeError: Failed to fetch
+2026-02-20 23:30:10.610 [error] Error fetching chat session options Canceled
+2026-02-20 23:30:10.611 [warning] Failed to update in-progress status for chat session type 'claude-code': Canceled
+2026-02-20 23:30:10.612 [warning] Failed to update in-progress status for chat session type 'claude-code': Canceled
+2026-02-20 23:30:10.613 [warning] Failed to update in-progress status for chat session type 'claude-code': Canceled
+2026-02-20 23:30:10.614 [warning] Failed to update in-progress status for chat session type 'copilotcli': Canceled
+2026-02-20 23:30:10.615 [warning] Failed to update in-progress status for chat session type 'copilotcli': Canceled
+2026-02-20 23:30:10.615 [warning] Failed to update in-progress status for chat session type 'copilot-cloud-agent': Canceled
+2026-02-20 23:30:10.616 [error] Canceled: Canceled
+    at K1 (vscode-file://vscode-app/opt/visual-studio-code/resources/app/out/vs/workbench/workbench.desktop.main.js:7:1281)
+    at vscode-file://vscode-app/opt/visual-studio-code/resources/app/out/vs/workbench/workbench.desktop.main.js:4183:37887
+    at Array.forEach (<anonymous>)
+    at GOt.dispose (vscode-file://vscode-app/opt/visual-studio-code/resources/app/out/vs/workbench/workbench.desktop.main.js:4183:37827)
+    at iFe.dispose (vscode-file://vscode-app/opt/visual-studio-code/resources/app/out/vs/workbench/workbench.desktop.main.js:4183:49484)
+    at NAn.dispose (vscode-file://vscode-app/opt/visual-studio-code/resources/app/out/vs/workbench/workbench.desktop.main.js:4190:7840)
+    at PAn.stopAllInReverse (vscode-file://vscode-app/opt/visual-studio-code/resources/app/out/vs/workbench/workbench.desktop.main.js:4190:7142)
+    at async rRt.xb (vscode-file://vscode-app/opt/visual-studio-code/resources/app/out/vs/workbench/workbench.desktop.main.js:4189:16672) Failed to load custom agents
+2026-02-20 23:30:10.630 [warning] [DefaultAccount] Attempt 1 to get sessions failed: Canceled
+2026-02-20 23:30:11.752 [info] Started local extension host with pid 2938.
+2026-02-20 23:30:13.715 [info] MCP Registry configured: https://api.mcp.github.com
+2026-02-20 23:30:13.868 [info] Settings Sync: Account status changed from uninitialized to unavailable
+2026-02-20 23:30:14.601 [error] Error while getting the latest version for the extension arcticicestudio.nord-visual-studio-code from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Failed
+2026-02-20 23:30:14.635 [error] Error while getting the latest version for the extension catppuccin.catppuccin-vsc from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Failed
+2026-02-20 23:30:14.639 [info] [perf] Render performance baseline is 49ms
+2026-02-20 23:30:14.717 [warning] Failed to fetch chat participant registry Failed to fetch
+2026-02-20 23:30:14.726 [error] Error while getting the latest version for the extension arcticicestudio.nord-visual-studio-code. TypeError: Failed to fetch
+2026-02-20 23:30:15.386 [error] [Extension Host] (node:2938) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+(Use `exe --trace-deprecation ...` to show where the warning was created)
+2026-02-20 23:30:15.387 [error] [Extension Host] (node:2938) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+2026-02-20 23:30:15.912 [error] Error while getting the latest version for the extension enkia.tokyo-night from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Failed
+2026-02-20 23:30:16.524 [error] [DefaultAccount] request: error TypeError: Failed to fetch https://api.github.com/copilot_internal/user
+2026-02-20 23:30:16.554 [error] Error while getting the latest version for the extension catppuccin.catppuccin-vsc. TypeError: Failed to fetch
+2026-02-20 23:30:17.131 [error] Error while getting the latest version for the extension github.copilot-chat from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Failed
+2026-02-20 23:30:17.172 [error] Error while getting the latest version for the extension enkia.tokyo-night. TypeError: Failed to fetch
+2026-02-20 23:30:17.229 [error] Error while getting the latest version for the extension github.copilot-chat. TypeError: Failed to fetch
+2026-02-20 23:30:17.255 [error] [DefaultAccount] request: error TypeError: Failed to fetch https://api.github.com/copilot_internal/v2/token
+2026-02-20 23:30:17.446 [error] Error while getting the latest version for the extension jdinhlife.gruvbox from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Failed
+2026-02-20 23:30:17.618 [error] [DefaultAccount] request: error TypeError: Failed to fetch https://api.github.com/copilot_internal/user
+2026-02-20 23:30:17.704 [error] [DefaultAccount] request: error TypeError: Failed to fetch https://api.github.com/copilot_internal/v2/token
+2026-02-20 23:30:17.851 [error] [DefaultAccount] request: error TypeError: Failed to fetch https://api.github.com/copilot_internal/user
+2026-02-20 23:30:18.121 [error] [DefaultAccount] request: error TypeError: Failed to fetch https://api.github.com/copilot_internal/v2/token
+2026-02-20 23:30:19.084 [error] Error while getting the latest version for the extension jdinhlife.gruvbox. TypeError: Failed to fetch
+2026-02-20 23:30:38.583 [error] An unknown error occurred. Please consult the log for more details.
+2026-02-20 23:35:17.278 [warning] Failed to fetch chat participant registry Failed to fetch
+2026-02-20 23:35:56.009 [error] [DefaultAccount] request: error TypeError: Failed to fetch https://api.github.com/copilot_internal/v2/token
+2026-02-20 23:35:56.201 [error] [DefaultAccount] request: error TypeError: Failed to fetch https://api.github.com/copilot_internal/v2/token
+2026-02-20 23:35:56.923 [error] [DefaultAccount] request: error TypeError: Failed to fetch https://api.github.com/copilot_internal/v2/token
+2026-02-20 23:36:51.634 [error] [DefaultAccount] request: error TypeError: Failed to fetch https://api.github.com/copilot_internal/v2/token
+2026-02-20 23:36:52.016 [error] [DefaultAccount] request: error TypeError: Failed to fetch https://api.github.com/copilot_internal/v2/token
+2026-02-20 23:36:55.909 [error] [DefaultAccount] request: error TypeError: Failed to fetch https://api.github.com/copilot_internal/v2/token
+2026-02-20 23:39:12.391 [error] [DefaultAccount] request: error TypeError: Failed to fetch https://api.github.com/copilot_internal/v2/token
+2026-02-20 23:39:12.793 [error] [DefaultAccount] request: error TypeError: Failed to fetch https://api.github.com/copilot_internal/v2/token
+2026-02-20 23:39:13.999 [error] [DefaultAccount] request: error TypeError: Failed to fetch https://api.github.com/copilot_internal/v2/token
+2026-02-20 23:39:14.304 [error] [DefaultAccount] request: error TypeError: Failed to fetch https://api.github.com/copilot_internal/v2/token
+2026-02-20 23:39:16.309 [error] [DefaultAccount] request: error TypeError: Failed to fetch https://api.github.com/copilot_internal/v2/token
+2026-02-20 23:39:17.293 [error] [DefaultAccount] request: error TypeError: Failed to fetch https://api.github.com/copilot_internal/v2/token
+2026-02-20 23:39:55.927 [error] [DefaultAccount] request: error TypeError: Failed to fetch https://api.github.com/copilot_internal/v2/token
+2026-02-20 23:39:57.137 [error] [DefaultAccount] request: error TypeError: Failed to fetch https://api.github.com/copilot_internal/v2/token
+2026-02-20 23:39:58.499 [error] [DefaultAccount] request: error TypeError: Failed to fetch https://api.github.com/copilot_internal/v2/token
+2026-02-20 23:40:06.991 [error] [DefaultAccount] request: error TypeError: Failed to fetch https://api.github.com/copilot_internal/v2/token
+2026-02-20 23:40:07.837 [error] [DefaultAccount] request: error TypeError: Failed to fetch https://api.github.com/copilot_internal/v2/token
+2026-02-20 23:40:10.154 [error] [DefaultAccount] request: error TypeError: Failed to fetch https://api.github.com/copilot_internal/v2/token
+2026-02-20 23:40:14.683 [error] [DefaultAccount] request: error TypeError: Failed to fetch https://api.github.com/copilot_internal/v2/token
+2026-02-20 23:40:15.254 [error] [DefaultAccount] request: error TypeError: Failed to fetch https://api.github.com/copilot_internal/v2/token
+2026-02-20 23:40:15.446 [error] [DefaultAccount] request: error TypeError: Failed to fetch https://api.github.com/copilot_internal/v2/token
+2026-02-20 23:40:17.740 [warning] Failed to fetch chat participant registry Failed to fetch
+2026-02-20 23:49:35.199 [warning] Failed to update in-progress status for chat session type 'claude-code': Canceled
+2026-02-20 23:49:35.200 [warning] Failed to update in-progress status for chat session type 'claude-code': Canceled
+2026-02-20 23:49:35.201 [warning] Failed to update in-progress status for chat session type 'claude-code': Canceled
+2026-02-20 23:49:35.202 [warning] Failed to update in-progress status for chat session type 'copilotcli': Canceled
+2026-02-20 23:49:35.203 [warning] Failed to update in-progress status for chat session type 'copilotcli': Canceled
+2026-02-20 23:49:35.203 [warning] Failed to update in-progress status for chat session type 'copilot-cloud-agent': Canceled
+2026-02-20 23:49:35.204 [error] Canceled: Canceled
+    at K1 (vscode-file://vscode-app/opt/visual-studio-code/resources/app/out/vs/workbench/workbench.desktop.main.js:7:1281)
+    at vscode-file://vscode-app/opt/visual-studio-code/resources/app/out/vs/workbench/workbench.desktop.main.js:4183:37887
+    at Array.forEach (<anonymous>)
+    at GOt.dispose (vscode-file://vscode-app/opt/visual-studio-code/resources/app/out/vs/workbench/workbench.desktop.main.js:4183:37827)
+    at iFe.dispose (vscode-file://vscode-app/opt/visual-studio-code/resources/app/out/vs/workbench/workbench.desktop.main.js:4183:49484)
+    at NAn.dispose (vscode-file://vscode-app/opt/visual-studio-code/resources/app/out/vs/workbench/workbench.desktop.main.js:4190:7840)
+    at PAn.stopAllInReverse (vscode-file://vscode-app/opt/visual-studio-code/resources/app/out/vs/workbench/workbench.desktop.main.js:4190:7142)
+    at async rRt.xb (vscode-file://vscode-app/opt/visual-studio-code/resources/app/out/vs/workbench/workbench.desktop.main.js:4189:16672) Failed to load custom agents

@@ -1,0 +1,296 @@
+1771167100804	Sync.SyncScheduler	DEBUG	Next sync in 600000 ms. (why=schedule)
+1771167128524	Sync.Engine.Tabs.Tracker	DEBUG	Detected a tab change: scheduling a quick-write in 5000ms
+1771167133545	Sync.Engine.Tabs	DEBUG	Updating last sync to 1771167100.02
+1771167133550	Sync.Engine.Tabs	INFO	update_local_state has 5 tab entries
+1771167133550	FirefoxAccounts	TRACE	Getting command keys: https://identity.mozilla.com/cmd/open-uri
+1771167133551	FirefoxAccounts	TRACE	Getting command keys: https://identity.mozilla.com/cmd/close-uri/v1
+1771167133551	Sync.Engine.Tabs	DEBUG	Updating last sync to 4102405200000
+1771167133558	Sync.Engine.Tabs	INFO	prepare_local_tabs_for_upload found 5 tabs
+1771167133558	Sync.Engine.Tabs	INFO	Uploading 1 outgoing records
+1771167133560	Sync.Engine.Tabs	INFO	Posting 1 records of 1899 bytes with batch=true
+1771167133560	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1771167133561	Sync.Collection	DEBUG	POST Length: 1899
+1771167133946	Sync.Collection	DEBUG	POST success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/273673113/storage/tabs?batch=true&commit=true
+1771167133947	Sync.Engine.Tabs	INFO	sync uploaded 1 records
+1771167133947	Sync.Engine.Tabs	DEBUG	Updating last sync to 1771167133.73
+1771167133951	Sync.Telemetry	INFO	Observed notification weave:engine:sync:uploaded but no current sync is being recorded.
+1771167139452	Sync.Engine.Tabs.Tracker	DEBUG	Detected a tab change: scheduling a quick-write in 5000ms
+1771167144355	Sync.Engine.Tabs.Tracker	DEBUG	Detected a tab change, but a quick-write is already scheduled
+1771167144455	Sync.Engine.Tabs	DEBUG	Updating last sync to 1771167133.73
+1771167144459	Sync.Engine.Tabs	INFO	update_local_state has 5 tab entries
+1771167144459	FirefoxAccounts	TRACE	Getting command keys: https://identity.mozilla.com/cmd/open-uri
+1771167144460	FirefoxAccounts	TRACE	Getting command keys: https://identity.mozilla.com/cmd/close-uri/v1
+1771167144460	Sync.Engine.Tabs	DEBUG	Updating last sync to 4102405200000
+1771167144472	Sync.Engine.Tabs	INFO	prepare_local_tabs_for_upload found 5 tabs
+1771167144473	Sync.Engine.Tabs	INFO	Uploading 1 outgoing records
+1771167144474	Sync.Engine.Tabs	INFO	Posting 1 records of 1879 bytes with batch=true
+1771167144474	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1771167144476	Sync.Collection	DEBUG	POST Length: 1879
+1771167145114	Sync.Collection	DEBUG	POST success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/273673113/storage/tabs?batch=true&commit=true
+1771167145114	Sync.Engine.Tabs	INFO	sync uploaded 1 records
+1771167145115	Sync.Engine.Tabs	DEBUG	Updating last sync to 1771167144.63
+1771167145120	Sync.Telemetry	INFO	Observed notification weave:engine:sync:uploaded but no current sync is being recorded.
+1771167225875	Sync.Engine.Tabs.Tracker	DEBUG	Detected a tab change: scheduling a quick-write in 5000ms
+1771167230887	Sync.Engine.Tabs	DEBUG	Updating last sync to 1771167144.63
+1771167230927	Sync.Engine.Tabs	INFO	update_local_state has 5 tab entries
+1771167230928	FirefoxAccounts	TRACE	Getting command keys: https://identity.mozilla.com/cmd/open-uri
+1771167230928	FirefoxAccounts	TRACE	Getting command keys: https://identity.mozilla.com/cmd/close-uri/v1
+1771167230928	Sync.Engine.Tabs	DEBUG	Updating last sync to 4102405200000
+1771167230934	Sync.Engine.Tabs	INFO	prepare_local_tabs_for_upload found 5 tabs
+1771167230935	Sync.Engine.Tabs	INFO	Uploading 1 outgoing records
+1771167230936	Sync.Engine.Tabs	INFO	Posting 1 records of 1899 bytes with batch=true
+1771167230936	FirefoxAccounts	DEBUG	FxAccountsProfileClient: Requested profile
+1771167230936	FirefoxAccounts	DEBUG	getOAuthToken enter
+1771167230936	FirefoxAccounts	TRACE	getCachedToken returning cached token
+1771167230936	FirefoxAccounts	DEBUG	getOAuthToken returning a cached token
+1771167230937	Services.Common.RESTRequest	DEBUG	GET request to https://profile.accounts.firefox.com/v1/profile
+1771167230938	Sync.Collection	DEBUG	POST Length: 1899
+1771167231267	Services.Common.RESTRequest	DEBUG	GET https://profile.accounts.firefox.com/v1/profile 304
+1771167231306	Sync.Collection	DEBUG	POST success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/273673113/storage/tabs?batch=true&commit=true
+1771167231306	Sync.Engine.Tabs	INFO	sync uploaded 1 records
+1771167231307	Sync.Engine.Tabs	DEBUG	Updating last sync to 1771167231.1
+1771167231311	Sync.Telemetry	INFO	Observed notification weave:engine:sync:uploaded but no current sync is being recorded.
+1771167271172	Sync.Engine.Tabs.Tracker	DEBUG	Detected a tab change: scheduling a quick-write in 5000ms
+1771167276356	Sync.Engine.Tabs	DEBUG	Updating last sync to 1771167231.1
+1771167276359	Sync.Engine.Tabs	INFO	update_local_state has 5 tab entries
+1771167276359	FirefoxAccounts	TRACE	Getting command keys: https://identity.mozilla.com/cmd/open-uri
+1771167276359	FirefoxAccounts	TRACE	Getting command keys: https://identity.mozilla.com/cmd/close-uri/v1
+1771167276360	Sync.Engine.Tabs	DEBUG	Updating last sync to 4102405200000
+1771167276368	Sync.Engine.Tabs	INFO	prepare_local_tabs_for_upload found 5 tabs
+1771167276369	Sync.Engine.Tabs	INFO	Uploading 1 outgoing records
+1771167276371	Sync.Engine.Tabs	INFO	Posting 1 records of 1899 bytes with batch=true
+1771167276372	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1771167276372	Sync.Collection	DEBUG	POST Length: 1899
+1771167276886	Sync.Collection	DEBUG	POST success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/273673113/storage/tabs?batch=true&commit=true
+1771167276887	Sync.Engine.Tabs	INFO	sync uploaded 1 records
+1771167276887	Sync.Engine.Tabs	DEBUG	Updating last sync to 1771167276.53
+1771167276892	Sync.Telemetry	INFO	Observed notification weave:engine:sync:uploaded but no current sync is being recorded.
+1771167400684	Sync.Engine.Tabs.Tracker	DEBUG	Detected a tab change: scheduling a quick-write in 5000ms
+1771167405835	Sync.Engine.Tabs	DEBUG	Updating last sync to 1771167276.53
+1771167405873	Sync.Engine.Tabs	INFO	update_local_state has 5 tab entries
+1771167405875	FirefoxAccounts	TRACE	Getting command keys: https://identity.mozilla.com/cmd/open-uri
+1771167405876	FirefoxAccounts	TRACE	Getting command keys: https://identity.mozilla.com/cmd/close-uri/v1
+1771167405877	Sync.Engine.Tabs	DEBUG	Updating last sync to 4102405200000
+1771167405887	Sync.Engine.Tabs	INFO	prepare_local_tabs_for_upload found 5 tabs
+1771167405887	Sync.Engine.Tabs	INFO	Uploading 1 outgoing records
+1771167405891	Sync.Engine.Tabs	INFO	Posting 1 records of 1899 bytes with batch=true
+1771167405892	FirefoxAccounts	DEBUG	FxAccountsProfileClient: Requested profile
+1771167405892	FirefoxAccounts	DEBUG	getOAuthToken enter
+1771167405893	FirefoxAccounts	TRACE	getCachedToken returning cached token
+1771167405893	FirefoxAccounts	DEBUG	getOAuthToken returning a cached token
+1771167405893	Services.Common.RESTRequest	DEBUG	GET request to https://profile.accounts.firefox.com/v1/profile
+1771167405897	Sync.Collection	DEBUG	POST Length: 1899
+1771167406594	Sync.Collection	DEBUG	POST success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/273673113/storage/tabs?batch=true&commit=true
+1771167406595	Sync.Engine.Tabs	INFO	sync uploaded 1 records
+1771167406595	Sync.Engine.Tabs	DEBUG	Updating last sync to 1771167406.05
+1771167406598	Sync.Telemetry	INFO	Observed notification weave:engine:sync:uploaded but no current sync is being recorded.
+1771167410577	Sync.Engine.Tabs.Tracker	DEBUG	Detected a tab change: scheduling a quick-write in 5000ms
+1771167415962	Sync.Engine.Tabs	DEBUG	Updating last sync to 1771167406.05
+1771167415965	Sync.Engine.Tabs	INFO	update_local_state has 5 tab entries
+1771167415966	FirefoxAccounts	TRACE	Getting command keys: https://identity.mozilla.com/cmd/open-uri
+1771167415966	FirefoxAccounts	TRACE	Getting command keys: https://identity.mozilla.com/cmd/close-uri/v1
+1771167415967	Sync.Engine.Tabs	DEBUG	Updating last sync to 4102405200000
+1771167415975	Sync.Engine.Tabs	INFO	prepare_local_tabs_for_upload found 5 tabs
+1771167415975	Sync.Engine.Tabs	INFO	Uploading 1 outgoing records
+1771167415978	Sync.Engine.Tabs	INFO	Posting 1 records of 1923 bytes with batch=true
+1771167415979	Sync.Collection	DEBUG	POST Length: 1923
+1771167416370	Services.Common.RESTRequest	DEBUG	GET https://profile.accounts.firefox.com/v1/profile failed: 2152398861 - NS_ERROR_CONNECTION_REFUSED
+1771167416371	FirefoxAccounts	ERROR	Background refresh of profile failed: {"name":"FxAccountsProfileClientError","code":null,"errno":998,"error":"NETWORK_ERROR","message":"[Exception... \"NS_ERROR_CONNECTION_REFUSED\"  nsresult: \"0x804b000d (NS_ERROR_CONNECTION_REFUSED)\"  location: \"JS frame :: resource://services-common/rest.sys.mjs :: onStopRequest :: line 478\"  data: no]"}
+1771167416371	FirefoxAccounts	ERROR	Background refresh of profile failed: {"name":"FxAccountsProfileClientError","code":null,"errno":998,"error":"NETWORK_ERROR","message":"[Exception... \"NS_ERROR_CONNECTION_REFUSED\"  nsresult: \"0x804b000d (NS_ERROR_CONNECTION_REFUSED)\"  location: \"JS frame :: resource://services-common/rest.sys.mjs :: onStopRequest :: line 478\"  data: no]"}
+1771167417062	Sync.Collection	DEBUG	POST success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/273673113/storage/tabs?batch=true&commit=true
+1771167417063	Sync.Engine.Tabs	INFO	sync uploaded 1 records
+1771167417063	Sync.Engine.Tabs	DEBUG	Updating last sync to 1771167416.14
+1771167417068	Sync.Telemetry	INFO	Observed notification weave:engine:sync:uploaded but no current sync is being recorded.
+1771167472863	Sync.Engine.Tabs.Tracker	DEBUG	Detected a tab change: scheduling a quick-write in 5000ms
+1771167477921	Sync.Engine.Tabs	DEBUG	Updating last sync to 1771167416.14
+1771167477924	Sync.Engine.Tabs	INFO	update_local_state has 5 tab entries
+1771167477925	FirefoxAccounts	TRACE	Getting command keys: https://identity.mozilla.com/cmd/open-uri
+1771167477925	FirefoxAccounts	TRACE	Getting command keys: https://identity.mozilla.com/cmd/close-uri/v1
+1771167477926	Sync.Engine.Tabs	DEBUG	Updating last sync to 4102405200000
+1771167477935	Sync.Engine.Tabs	INFO	prepare_local_tabs_for_upload found 5 tabs
+1771167477936	Sync.Engine.Tabs	INFO	Uploading 1 outgoing records
+1771167477939	Sync.Engine.Tabs	INFO	Posting 1 records of 1923 bytes with batch=true
+1771167477940	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1771167477941	Sync.Collection	DEBUG	POST Length: 1923
+1771167480038	Sync.Collection	DEBUG	POST success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/273673113/storage/tabs?batch=true&commit=true
+1771167480039	Sync.Engine.Tabs	INFO	sync uploaded 1 records
+1771167480040	Sync.Engine.Tabs	DEBUG	Updating last sync to 1771167478.11
+1771167480043	Sync.Telemetry	INFO	Observed notification weave:engine:sync:uploaded but no current sync is being recorded.
+1771167589184	Sync.Engine.Tabs.Tracker	DEBUG	Detected a tab change: scheduling a quick-write in 5000ms
+1771167594252	Sync.Engine.Tabs	DEBUG	Updating last sync to 1771167478.11
+1771167594255	Sync.Engine.Tabs	INFO	update_local_state has 5 tab entries
+1771167594256	FirefoxAccounts	TRACE	Getting command keys: https://identity.mozilla.com/cmd/open-uri
+1771167594256	FirefoxAccounts	TRACE	Getting command keys: https://identity.mozilla.com/cmd/close-uri/v1
+1771167594257	Sync.Engine.Tabs	DEBUG	Updating last sync to 4102405200000
+1771167594264	Sync.Engine.Tabs	INFO	prepare_local_tabs_for_upload found 5 tabs
+1771167594264	Sync.Engine.Tabs	INFO	Uploading 1 outgoing records
+1771167594266	Sync.Engine.Tabs	INFO	Posting 1 records of 1923 bytes with batch=true
+1771167594267	FirefoxAccounts	DEBUG	FxAccountsProfileClient: Requested profile
+1771167594267	FirefoxAccounts	DEBUG	getOAuthToken enter
+1771167594268	FirefoxAccounts	TRACE	getCachedToken returning cached token
+1771167594268	FirefoxAccounts	DEBUG	getOAuthToken returning a cached token
+1771167594268	Services.Common.RESTRequest	DEBUG	GET request to https://profile.accounts.firefox.com/v1/profile
+1771167594270	Sync.Collection	DEBUG	POST Length: 1923
+1771167594928	Services.Common.RESTRequest	DEBUG	GET https://profile.accounts.firefox.com/v1/profile 304
+1771167595219	Sync.Collection	DEBUG	POST success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/273673113/storage/tabs?batch=true&commit=true
+1771167595220	Sync.Engine.Tabs	INFO	sync uploaded 1 records
+1771167595220	Sync.Engine.Tabs	DEBUG	Updating last sync to 1771167594.45
+1771167595225	Sync.Telemetry	INFO	Observed notification weave:engine:sync:uploaded but no current sync is being recorded.
+1771167689713	Sync.Engine.Tabs.Tracker	DEBUG	Detected a tab change: scheduling a quick-write in 5000ms
+1771167694778	Sync.Engine.Tabs	DEBUG	Updating last sync to 1771167594.45
+1771167694821	Sync.Engine.Tabs	INFO	update_local_state has 5 tab entries
+1771167694821	FirefoxAccounts	TRACE	Getting command keys: https://identity.mozilla.com/cmd/open-uri
+1771167694821	FirefoxAccounts	TRACE	Getting command keys: https://identity.mozilla.com/cmd/close-uri/v1
+1771167694822	Sync.Engine.Tabs	DEBUG	Updating last sync to 4102405200000
+1771167694829	Sync.Engine.Tabs	INFO	prepare_local_tabs_for_upload found 5 tabs
+1771167694830	Sync.Engine.Tabs	INFO	Uploading 1 outgoing records
+1771167694833	Sync.Engine.Tabs	INFO	Posting 1 records of 1923 bytes with batch=true
+1771167694833	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1771167694834	Sync.Collection	DEBUG	POST Length: 1923
+1771167695779	Sync.Collection	DEBUG	POST success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/273673113/storage/tabs?batch=true&commit=true
+1771167695780	Sync.Engine.Tabs	INFO	sync uploaded 1 records
+1771167695780	Sync.Engine.Tabs	DEBUG	Updating last sync to 1771167695
+1771167695785	Sync.Telemetry	INFO	Observed notification weave:engine:sync:uploaded but no current sync is being recorded.
+1771167700955	Sync.Service	DEBUG	User-Agent: Firefox/147.0.3 (Linux x86_64) FxSync/1.149.0.20260210080434.desktop
+1771167700955	Sync.Service	INFO	Starting sync at 2026-02-15 18:01:40 in browser session 1NjZLVwTBYKf
+1771167700956	Sync.SyncScheduler	DEBUG	Clearing sync triggers and the global score.
+1771167700959	Sync.Status	INFO	Resetting Status.
+1771167700959	Sync.Status	DEBUG	Status.service: success.status_ok => success.status_ok
+1771167700961	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1771167701656	Sync.Resource	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/273673113/info/collections
+1771167701657	Sync.Service	DEBUG	Fetching server configuration: https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/273673113/info/configuration
+1771167701657	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1771167701995	Sync.Resource	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/273673113/info/configuration
+1771167701995	Sync.Service	DEBUG	Fetching global metadata record
+1771167701995	Sync.Service	DEBUG	Weave Version: 1.149.0 Local Storage: 5 Remote Storage: 5
+1771167701995	Sync.Service	DEBUG	Fetching and verifying -- or generating -- symmetric keys.
+1771167701995	Sync.Service	INFO	Testing info/collections: {"tabs":1771167695,"history":1771167100.57,"forms":1771160025.42,"prefs":1771111509.21,"clients":1771160016.23,"bookmarks":1771111475.79,"passwords":1765103339.84,"extension-storage":1763840258.1,"crypto":1756603654.81,"addons":1771111509.99,"meta":1756637654.14}
+1771167701995	Sync.CollectionKeyManager	INFO	Testing for updateNeeded. Last modified: 1756603654.81
+1771167701995	Sync.Synchronizer	DEBUG	Refreshing client list.
+1771167701996	Sync.Engine.Clients	DEBUG	Resetting clients last sync time
+1771167701998	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1771167702916	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/273673113/storage/clients?full=1&limit=1000
+1771167702931	Sync.Engine.Clients	INFO	Records: 0 applied, 0 successfully, 0 failed to apply, 0 newly failed to apply, 20 reconciled.
+1771167702931	FirefoxAccounts	INFO	fetching updated device list
+1771167702934	Services.Common.RESTRequest	DEBUG	GET request to https://api.accounts.firefox.com/v1/account/devices?filterIdleDevicesTimestamp=1769353302932
+1771167704791	Services.Common.RESTRequest	DEBUG	GET https://api.accounts.firefox.com/v1/account/devices?filterIdleDevicesTimestamp=1769353302932 200
+1771167704791	Hawk	DEBUG	(Response) /account/devices?filterIdleDevicesTimestamp=1769353302932: code: 200 - Status text: 
+1771167704791	Hawk	DEBUG	Clock offset vs https://api.accounts.firefox.com/v1: -1791
+1771167704792	FirefoxAccounts	INFO	Got new device list: 26443fdebbc00124895c224ef75c4ed0, c38833e476b1a4a2df31397a55b03857, d562bcaa9948a00a141894abec9b3c9e, e3c3dab391e2bd3c4b4d32c7c9c5f13a
+1771167704794	FirefoxAccounts	TRACE	Getting command keys: https://identity.mozilla.com/cmd/open-uri
+1771167704795	FirefoxAccounts	TRACE	Getting command keys: https://identity.mozilla.com/cmd/close-uri/v1
+1771167704795	FirefoxAccounts	TRACE	Our push subscription looks OK
+1771167704795	FirefoxAccounts	INFO	updating the cache
+1771167704795	Sync.Engine.Clients	DEBUG	Refreshing the known stale clients list
+1771167704795	FirefoxAccounts	TRACE	Getting command keys: https://identity.mozilla.com/cmd/open-uri
+1771167704795	FirefoxAccounts	TRACE	Getting command keys: https://identity.mozilla.com/cmd/close-uri/v1
+1771167704796	Sync.Engine.Clients	INFO	Hiding stale client HcXwAO5JL0me - in known stale clients list
+1771167704796	Sync.Engine.Clients	INFO	Hiding stale client 8Izx3PL2E2UX - in known stale clients list
+1771167704796	Sync.Engine.Clients	INFO	Hiding stale client PFNtYdAyacan - in known stale clients list
+1771167704796	Sync.Engine.Clients	INFO	Hiding stale client PFNtYdAyacan with age 5549647.270000219
+1771167704796	Sync.Engine.Clients	INFO	Hiding stale client 2tpvP7p4eNC- - in known stale clients list
+1771167704796	Sync.Engine.Clients	INFO	Hiding stale client 2tpvP7p4eNC- with age 6290481.960000038
+1771167704796	Sync.Engine.Clients	INFO	Hiding stale client 3b6Vw6IKOy9m - in known stale clients list
+1771167704796	Sync.Engine.Clients	INFO	Hiding stale client 3b6Vw6IKOy9m with age 6290481.960000038
+1771167704796	Sync.Engine.Clients	INFO	Hiding stale client 5hBPUwJmGvLJ - in known stale clients list
+1771167704796	Sync.Engine.Clients	INFO	Hiding stale client 7QRZiTy_g-aX - in known stale clients list
+1771167704796	Sync.Engine.Clients	INFO	Hiding stale client 7QRZiTy_g-aX with age 6290481.960000038
+1771167704796	Sync.Engine.Clients	INFO	Hiding stale client 9VoPayn1ywgY - in known stale clients list
+1771167704796	Sync.Engine.Clients	INFO	Hiding stale client 9VoPayn1ywgY with age 6290481.960000038
+1771167704796	Sync.Engine.Clients	INFO	Hiding stale client CpAULlvjECiI - in known stale clients list
+1771167704796	Sync.Engine.Clients	INFO	Hiding stale client CpAULlvjECiI with age 6290481.960000038
+1771167704796	Sync.Engine.Clients	INFO	Hiding stale client DyHZnlzNH9HT - in known stale clients list
+1771167704796	Sync.Engine.Clients	INFO	Hiding stale client Wu6jArBBom3m - in known stale clients list
+1771167704796	Sync.Engine.Clients	INFO	Hiding stale client Wu6jArBBom3m with age 6290481.960000038
+1771167704796	Sync.Engine.Clients	INFO	Hiding stale client Z35UpBJWSdqW - in known stale clients list
+1771167704796	Sync.Engine.Clients	INFO	Hiding stale client eCcnK-GlVSiX - in known stale clients list
+1771167704796	Sync.Engine.Clients	INFO	Hiding stale client eCcnK-GlVSiX with age 6290481.960000038
+1771167704796	Sync.Engine.Clients	INFO	Hiding stale client hR9brlEET25o - in known stale clients list
+1771167704796	Sync.Engine.Clients	INFO	Hiding stale client hR9brlEET25o with age 6290481.960000038
+1771167704796	Sync.Engine.Clients	INFO	Hiding stale client n9GKUmfT-Ulh - in known stale clients list
+1771167704796	Sync.Engine.Clients	INFO	Hiding stale client n9GKUmfT-Ulh with age 6290481.960000038
+1771167704796	Sync.Engine.Clients	INFO	Hiding stale client upwCnSYthzoa - in known stale clients list
+1771167704797	Sync.Engine.Clients	INFO	Uploading 0 outgoing records
+1771167704798	Sync.Synchronizer	INFO	Updating enabled engines: 4 clients.
+1771167704799	Sync.Synchronizer	INFO	Syncing all enabled engines.
+1771167704800	Sync.Engine.Prefs	INFO	Records: 0 applied, 0 successfully, 0 failed to apply, 0 newly failed to apply, 0 reconciled.
+1771167704800	Sync.Engine.Prefs	INFO	Uploading 0 outgoing records
+1771167704831	Sync.Engine.Passwords	INFO	Records: 0 applied, 0 successfully, 0 failed to apply, 0 newly failed to apply, 0 reconciled.
+1771167704831	Sync.Engine.Passwords	INFO	Uploading 0 outgoing records
+1771167704834	Sync.Engine.Tabs	INFO	update_local_state has 5 tab entries
+1771167704834	FirefoxAccounts	TRACE	Getting command keys: https://identity.mozilla.com/cmd/open-uri
+1771167704834	FirefoxAccounts	TRACE	Getting command keys: https://identity.mozilla.com/cmd/close-uri/v1
+1771167704840	Sync.Engine.Tabs	INFO	Records: 0 applied, 0 successfully, 0 failed to apply, 0 newly failed to apply, 0 reconciled.
+1771167704841	Sync.Engine.Tabs	INFO	prepare_local_tabs_for_upload found 5 tabs
+1771167704842	Sync.Engine.Tabs	INFO	Uploading 1 outgoing records
+1771167704843	Sync.Engine.Tabs	INFO	Posting 1 records of 1923 bytes with batch=true
+1771167704843	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1771167704844	Sync.Collection	DEBUG	POST Length: 1923
+1771167705204	Sync.Collection	DEBUG	POST success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/273673113/storage/tabs?batch=true&commit=true
+1771167705205	Sync.Engine.Tabs	INFO	sync uploaded 1 records
+1771167705205	Sync.Engine.Tabs	DEBUG	Updating last sync to 1771167705
+1771167705211	Sync.Engine.Tabs	DEBUG	Updating last sync to 1771167705
+1771167705217	Sync.Engine.Bookmarks	DEBUG	Checking if server sync ID W55dSGhYl3iO matches existing
+1771167705220	Sync.Engine.Bookmarks	INFO	Records: 0 applied, 0 successfully, 0 failed to apply, 0 newly failed to apply, 0 reconciled.
+1771167705220	Sync.Engine.Bookmarks.Mirror	DEBUG	Merging bookmarks in Rust
+1771167705223	Sync.Engine.Bookmarks.Mirror	DEBUG	Merging bookmarks in Rust took 3.098ms
+1771167705223	Sync.Engine.Bookmarks.Mirror	DEBUG	No changes detected in both mirror and Places
+1771167705224	Sync.Engine.Bookmarks	INFO	Uploading 0 outgoing records
+1771167705224	Sync.Engine.Bookmarks.BookmarkSyncUtils	DEBUG	pushChanges: Processed change records: {"weak":0,"skipped":0,"updated":0}
+1771167705225	Sync.Engine.Addons	DEBUG	Refreshing reconciler state
+1771167705225	Sync.AddonsReconciler	INFO	Refreshing global state from AddonManager.
+1771167705226	Sync.AddonsReconciler	DEBUG	Rectifying state for addon Data Leak Blocker (version=144.0.0, id=data-leak-blocker@mozilla.com)
+1771167705226	Sync.AddonsReconciler	DEBUG	Rectifying state for addon Form Autofill (version=1.0.1, id=formautofill@mozilla.org)
+1771167705226	Sync.AddonsReconciler	DEBUG	Rectifying state for addon IPP Activator (version=0.1, id=ipp-activator@mozilla.com)
+1771167705226	Sync.AddonsReconciler	DEBUG	Rectifying state for addon New Tab (version=147.1.0, id=newtab@mozilla.org)
+1771167705226	Sync.AddonsReconciler	DEBUG	Rectifying state for addon Picture-In-Picture (version=1.0.0, id=pictureinpicture@mozilla.org)
+1771167705226	Sync.AddonsReconciler	DEBUG	Rectifying state for addon Add-ons Search Detection (version=3.0.0, id=addons-search-detection@mozilla.com)
+1771167705226	Sync.AddonsReconciler	DEBUG	Rectifying state for addon Web Compatibility Interventions (version=147.11.0, id=webcompat@mozilla.org)
+1771167705226	Sync.AddonsReconciler	DEBUG	Rectifying state for addon System theme — auto (version=1.4.2, id=default-theme@mozilla.org)
+1771167705226	Sync.AddonsReconciler	DEBUG	Rectifying state for addon Light (version=1.3.4, id=firefox-compact-light@mozilla.org)
+1771167705227	Sync.AddonsReconciler	DEBUG	Rectifying state for addon Dark (version=1.3.4, id=firefox-compact-dark@mozilla.org)
+1771167705227	Sync.AddonsReconciler	DEBUG	Rectifying state for addon Firefox Alpenglow (version=1.5.1, id=firefox-alpenglow@mozilla.org)
+1771167705227	Sync.AddonsReconciler	DEBUG	Rectifying state for addon Bitwarden Password Manager (version=2025.12.1, id={446900e4-71c2-419f-a6a7-df9c091e268b})
+1771167705227	Sync.AddonsReconciler	DEBUG	Rectifying state for addon AdGuard AdBlocker (version=5.2.800.2, id=adguardadblocker@adguard.com)
+1771167705227	Sync.AddonsReconciler	DEBUG	Rectifying state for addon Privacy Badger (version=2025.12.9, id=jid1-MnnxcxisBPnSXQ@jetpack)
+1771167705227	Sync.AddonsReconciler	DEBUG	Rectifying state for addon KeePassXC-Browser (version=1.9.11, id=keepassxc-browser@keepassxc.org)
+1771167705227	Sync.AddonsReconciler	DEBUG	Rectifying state for addon OpenH264 Video Codec provided by Cisco Systems, Inc. (version=2.6.0, id=gmp-gmpopenh264)
+1771167705227	Sync.AddonsReconciler	DEBUG	Rectifying state for addon Widevine Content Decryption Module provided by Google Inc. (version=4.10.2934.0, id=gmp-widevinecdm)
+1771167705228	Sync.AddonsReconciler	INFO	Saving reconciler state to file: addonsreconciler
+1771167705230	Sync.Engine.Addons	INFO	Records: 0 applied, 0 successfully, 0 failed to apply, 0 newly failed to apply, 0 reconciled.
+1771167705231	Sync.Engine.Addons	INFO	Uploading 0 outgoing records
+1771167705231	Sync.Engine.CreditCards	DEBUG	First sync, uploading all items
+1771167705232	Sync.Engine.CreditCards	INFO	Records: 0 applied, 0 successfully, 0 failed to apply, 0 newly failed to apply, 0 reconciled.
+1771167705232	Sync.Engine.CreditCards	INFO	Uploading 0 outgoing records
+1771167705233	Sync.Engine.Forms	INFO	Records: 0 applied, 0 successfully, 0 failed to apply, 0 newly failed to apply, 0 reconciled.
+1771167705233	Sync.Engine.Forms	INFO	Uploading 0 outgoing records
+1771167705233	Sync.Engine.History	DEBUG	Checking if server sync ID SsXXfy-EKlbA matches existing
+1771167705235	Sync.Engine.History	INFO	Records: 0 applied, 0 successfully, 0 failed to apply, 0 newly failed to apply, 0 reconciled.
+1771167705236	Sync.Engine.History	INFO	Uploading 6 outgoing records
+1771167705244	Sync.Engine.History	INFO	Posting 6 records of 3293 bytes with batch=true
+1771167705245	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1771167705246	Sync.Collection	DEBUG	POST Length: 3293
+1771167706174	Sync.Collection	DEBUG	POST success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/273673113/storage/history?batch=true&commit=true
+1771167706176	Sync.Engine.Extension-Storage	DEBUG	Initializing sync temp tables
+1771167706177	Sync.Engine.Extension-Storage	INFO	Records: 0 applied, 0 successfully, 0 failed to apply, 0 newly failed to apply, 0 reconciled.
+1771167706178	Sync.Engine.Extension-Storage	DEBUG	get_outgoing found 0 items
+1771167706178	Sync.Engine.Extension-Storage	INFO	Uploading 0 outgoing records
+1771167706178	Sync.Engine.Extension-Storage	DEBUG	Initializing sync temp tables
+1771167706179	Sync.Doctor	INFO	Skipping check of prefs - disabled via preferences
+1771167706179	Sync.Doctor	INFO	Skipping check of passwords - disabled via preferences
+1771167706179	Sync.Doctor	INFO	Skipping check of tabs - disabled via preferences
+1771167706179	Sync.Doctor	INFO	Skipping check of bookmarks - disabled via preferences
+1771167706179	Sync.Doctor	INFO	Skipping check of addons - disabled via preferences
+1771167706179	Sync.Doctor	INFO	Skipping check of creditcards - disabled via preferences
+1771167706179	Sync.Doctor	INFO	Skipping check of forms - disabled via preferences
+1771167706179	Sync.Doctor	INFO	Skipping check of history - disabled via preferences
+1771167706179	Sync.Doctor	INFO	Skipping check of extension-storage - disabled via preferences
+1771167706179	Sync.Doctor	INFO	Skipping validation: no engines qualify
+1771167706179	Sync.Status	DEBUG	Status.sync: success.sync => success.sync
+1771167706179	Sync.Status	DEBUG	Status.service: success.status_ok => success.status_ok
+1771167706180	Sync.Synchronizer	INFO	Sync completed at 2026-02-15 18:01:46 after 5.22 secs.
+1771167706181	Sync.Declined	DEBUG	Handling remote declined: []
+1771167706181	Sync.Declined	DEBUG	Handling local declined: []
+1771167706181	Sync.Declined	DEBUG	Declined changed? false
+1771167706181	Sync.Service	INFO	No change to declined engines. Not reuploading meta/global.
+1771167706181	Sync.SyncScheduler	DEBUG	Next sync in 600000 ms. (why=schedule)

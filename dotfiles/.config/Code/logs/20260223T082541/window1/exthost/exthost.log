@@ -1,0 +1,37 @@
+2026-02-23 08:25:46.744 [info] Extension host with pid 4086 started
+2026-02-23 08:25:46.744 [info] Skipping acquiring lock for /home/enosh/.config/Code/User/workspaceStorage/17a3ee77b0ab84f1ec3520ae3cfef50e.
+2026-02-23 08:25:46.954 [info] ExtensionService#_doActivateExtension vscode.github-authentication, startup: false, activationEvent: 'onAuthenticationRequest:github'
+2026-02-23 08:25:47.063 [info] ExtensionService#_doActivateExtension vscode.emmet, startup: false, activationEvent: 'onLanguage'
+2026-02-23 08:25:47.133 [info] ExtensionService#_doActivateExtension GitHub.copilot-chat, startup: false, activationEvent: 'onChatSession:claude-code'
+2026-02-23 08:25:50.627 [info] ExtensionService#_doActivateExtension vscode.git-base, startup: true, activationEvent: '*', root cause: vscode.git
+2026-02-23 08:25:51.198 [info] ExtensionService#_doActivateExtension vscode.microsoft-authentication, startup: false, activationEvent: 'onAuthenticationRequest:microsoft'
+2026-02-23 08:25:51.405 [info] ExtensionService#_doActivateExtension vscode.git, startup: true, activationEvent: '*'
+2026-02-23 08:25:51.637 [info] ExtensionService#_doActivateExtension vscode.github, startup: true, activationEvent: '*'
+2026-02-23 08:25:52.227 [info] Eager extensions activated
+2026-02-23 08:25:52.236 [info] ExtensionService#_doActivateExtension vscode.debug-auto-launch, startup: false, activationEvent: 'onStartupFinished'
+2026-02-23 08:25:52.241 [info] ExtensionService#_doActivateExtension vscode.merge-conflict, startup: false, activationEvent: 'onStartupFinished'
+2026-02-23 08:25:52.290 [info] ExtensionService#_doActivateExtension Catppuccin.catppuccin-vsc, startup: false, activationEvent: 'onStartupFinished'
+2026-02-23 08:25:55.888 [info] Extension host terminating: renderer closed the MessagePort
+2026-02-23 08:25:55.928 [info] Extension host with pid 4086 exiting with code 0
+2026-02-23 08:25:59.351 [info] Extension host with pid 4293 started
+2026-02-23 08:25:59.351 [info] Skipping acquiring lock for /home/enosh/.config/Code/User/workspaceStorage/1f3e4bd3400738b7c8ea2bfd07a8724a.
+2026-02-23 08:25:59.448 [info] ExtensionService#_doActivateExtension vscode.github-authentication, startup: false, activationEvent: 'onAuthenticationRequest:github'
+2026-02-23 08:25:59.547 [info] ExtensionService#_doActivateExtension vscode.emmet, startup: false, activationEvent: 'onLanguage'
+2026-02-23 08:25:59.616 [info] ExtensionService#_doActivateExtension GitHub.copilot-chat, startup: false, activationEvent: 'onChatParticipant:github.copilot.editsAgent'
+2026-02-23 08:26:02.668 [info] ExtensionService#_doActivateExtension vscode.git-base, startup: true, activationEvent: '*', root cause: vscode.git
+2026-02-23 08:26:03.035 [info] ExtensionService#_doActivateExtension vscode.microsoft-authentication, startup: false, activationEvent: 'onAuthenticationRequest:microsoft'
+2026-02-23 08:26:03.153 [info] ExtensionService#_doActivateExtension vscode.git, startup: true, activationEvent: '*'
+2026-02-23 08:26:03.267 [info] ExtensionService#_doActivateExtension vscode.github, startup: true, activationEvent: '*'
+2026-02-23 08:26:03.767 [info] Eager extensions activated
+2026-02-23 08:26:03.850 [info] ExtensionService#_doActivateExtension vscode.debug-auto-launch, startup: false, activationEvent: 'onStartupFinished'
+2026-02-23 08:26:03.858 [info] ExtensionService#_doActivateExtension vscode.merge-conflict, startup: false, activationEvent: 'onStartupFinished'
+2026-02-23 08:26:03.931 [info] ExtensionService#_doActivateExtension Catppuccin.catppuccin-vsc, startup: false, activationEvent: 'onStartupFinished'
+2026-02-23 08:27:25.858 [info] ExtensionService#_doActivateExtension vscode.media-preview, startup: false, activationEvent: 'onCustomEditor:imagePreview.previewEditor'
+2026-02-23 08:30:36.357 [info] ExtensionService#_doActivateExtension vscode.extension-editing, startup: false, activationEvent: 'onLanguage:markdown'
+2026-02-23 08:30:36.414 [info] ExtensionService#_doActivateExtension vscode.markdown-language-features, startup: false, activationEvent: 'onLanguage:markdown'
+2026-02-23 08:30:37.881 [info] ExtensionService#_doActivateExtension vscode.markdown-math, startup: false, activationEvent: 'api', root cause: vscode.markdown-language-features
+2026-02-23 08:30:42.033 [info] ExtensionService#_doActivateExtension vscode.configuration-editing, startup: false, activationEvent: 'onLanguage:json'
+2026-02-23 08:30:42.061 [info] ExtensionService#_doActivateExtension vscode.json-language-features, startup: false, activationEvent: 'onLanguage:json'
+2026-02-23 08:30:42.229 [info] ExtensionService#_doActivateExtension vscode.npm, startup: false, activationEvent: 'onLanguage:json'
+2026-02-23 08:32:29.302 [info] Extension host terminating: renderer closed the MessagePort
+2026-02-23 08:32:29.417 [info] Extension host with pid 4293 exiting with code 0

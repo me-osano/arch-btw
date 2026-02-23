@@ -1,0 +1,1 @@
+{"timestamp":537042,"category":"perf","name":"page_load","extra":{"glean_timestamp":"1771756190724","load_time":"3424","lcp_time":"3420","using_webdriver":"false","js_exec_time":"81","cache_disposition":"1","http_ver":"2","load_type":"HISTORY"},"execution_counter":13}

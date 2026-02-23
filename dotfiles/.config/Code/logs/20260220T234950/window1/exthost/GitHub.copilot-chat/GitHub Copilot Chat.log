@@ -1,0 +1,30 @@
+2026-02-20 23:49:56.611 [info] [GitExtensionServiceImpl] Initializing Git extension service.
+2026-02-20 23:49:56.611 [info] [GitExtensionServiceImpl] Successfully activated the vscode.git extension.
+2026-02-20 23:49:56.611 [info] [GitExtensionServiceImpl] Enablement state of the vscode.git extension: true.
+2026-02-20 23:49:56.611 [info] [GitExtensionServiceImpl] Successfully registered Git commit message provider.
+2026-02-20 23:49:56.909 [info] Logged in as me-osano
+2026-02-20 23:49:56.922 [info] Using the Electron fetcher.
+2026-02-20 23:50:05.990 [info] ConversationFeature: Waiting for copilot token to activate conversation feature
+2026-02-20 23:50:05.994 [info] Creating node-pty shim: source=/opt/visual-studio-code/resources/app/node_modules/node-pty/build/Release, dest=/home/enosh/.vscode/extensions/github.copilot-chat-0.37.5/node_modules/@github/copilot/prebuilds/linux-x64
+2026-02-20 23:50:05.994 [info] Creating ripgrep shim: source=/opt/visual-studio-code/resources/app/node_modules/@vscode/ripgrep/bin, dest=/home/enosh/.vscode/extensions/github.copilot-chat-0.37.5/node_modules/@github/copilot/sdk/ripgrep/bin/linux-x64
+2026-02-20 23:50:06.122 [info] Found 1 entries to copy: rg
+2026-02-20 23:50:06.122 [info] Found 1 entries to copy: pty.node
+2026-02-20 23:50:16.059 [info] Got Copilot token for me-osano
+2026-02-20 23:50:16.059 [info] Copilot Chat: 0.37.5, VS Code: 1.109.2
+2026-02-20 23:50:16.079 [info] [context keys] Setting context key: github.copilot-chat.activated
+2026-02-20 23:50:16.083 [info] activationBlocker from 'languageModelAccess' took for 10239ms
+2026-02-20 23:50:16.226 [info] AuthenticationService: firing onDidAuthenticationChange from handleAuthChangeEvent. Has token: true
+2026-02-20 23:50:16.226 [info] copilot token sku: free_educational_quota
+2026-02-20 23:50:16.226 [info] ConversationFeature: Activating contributions
+2026-02-20 23:50:16.226 [info] GitHub.vscode-pull-request-github extension is not yet activated.
+2026-02-20 23:50:16.255 [info] Registering default platform agent...
+2026-02-20 23:50:16.256 [info] ConversationFeature: onDidAuthenticationChange has token: true
+2026-02-20 23:50:16.257 [info] [code-referencing] Public code references are enabled.
+2026-02-20 23:50:16.257 [info] activationBlocker from 'conversationFeature' took for 10439ms
+2026-02-20 23:50:16.262 [info] GithubAvailableEmbeddingTypesManager: Got embeddings. Primary: metis-1024-I16-Binary. Deprecated: 
+2026-02-20 23:50:16.268 [info] WorkspaceChunkSearchService: using embedding type metis-1024-I16-Binary
+2026-02-20 23:50:25.195 [info] Fetched model metadata in 19252ms 62087fd8-b622-437b-b83f-a02c7a8c19f3
+2026-02-20 23:50:26.283 [info] Latest entry: ccreq:latest.copilotmd
+2026-02-20 23:50:26.285 [info] ccreq:e26b5e28.copilotmd | markdown
+2026-02-20 23:50:28.004 [info] BYOK: Copilot Chat known models list fetched successfully.
+2026-02-20 23:50:38.946 [error] [CopilotCLISession] Failed to fetch models: Error: Failed to list models

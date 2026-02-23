@@ -1,0 +1,28 @@
+1771756804851	Sync.LogManager	DEBUG	Flushing file log
+1771756804852	Services.Common.RESTRequest	DEBUG	GET https://profile.accounts.firefox.com/v1/profile failed: 2152398861 - NS_ERROR_CONNECTION_REFUSED
+1771756804853	FirefoxAccounts	ERROR	Background refresh of profile failed: {"name":"FxAccountsProfileClientError","code":null,"errno":998,"error":"NETWORK_ERROR","message":"[Exception... \"NS_ERROR_CONNECTION_REFUSED\"  nsresult: \"0x804b000d (NS_ERROR_CONNECTION_REFUSED)\"  location: \"JS frame :: resource://services-common/rest.sys.mjs :: onStopRequest :: line 478\"  data: no]"}
+1771756804855	Sync.LogManager	DEBUG	Log cleanup threshold time: 1770892804855
+1771756804878	Sync.LogManager	DEBUG	Done deleting files.
+1771756825832	Services.Common.RESTRequest	DEBUG	GET https://api.accounts.firefox.com/v1/account/device/commands?index=0 200
+1771756825832	Hawk	DEBUG	(Response) /account/device/commands?index=0: code: 200 - Status text: 
+1771756825833	Hawk	DEBUG	Clock offset vs https://api.accounts.firefox.com/v1: -7833
+1771756953685	Sync.SyncScheduler	DEBUG	Network link status changed to "changed". Offline?: false
+1771756974354	Sync.SyncScheduler	DEBUG	Network link status changed to "changed". Offline?: false
+1771757286708	Sync.SyncScheduler	DEBUG	Network link status changed to "changed". Offline?: false
+1771757305904	Sync.SyncScheduler	DEBUG	Network link status changed to "changed". Offline?: false
+1771757531237	Sync.SyncScheduler	DEBUG	Network link status changed to "changed". Offline?: false
+1771757531544	Sync.Service	DEBUG	User-Agent: Firefox/147.0.3 (Linux x86_64) FxSync/1.149.0.20260210080434.desktop
+1771757531544	Sync.Service	INFO	Starting sync at 2026-02-22 13:52:11 in browser session _IgdTEXnbDo-
+1771757531545	Sync.SyncScheduler	DEBUG	Clearing sync triggers and the global score.
+1771757531548	Sync.Status	INFO	Resetting Status.
+1771757531548	Sync.Status	DEBUG	Status.service: error.sync.failed => success.status_ok
+1771757531548	FirefoxAccounts	DEBUG	FxAccountsProfileClient: Requested profile
+1771757531548	FirefoxAccounts	DEBUG	getOAuthToken enter
+1771757531548	FirefoxAccounts	TRACE	getCachedToken returning cached token
+1771757531549	FirefoxAccounts	DEBUG	getOAuthToken returning a cached token
+1771757531549	Services.Common.RESTRequest	DEBUG	GET request to https://profile.accounts.firefox.com/v1/profile
+1771757531695	FirefoxAccounts	DEBUG	CommandQueue shutdown is flushing the queue with a timer=false
+1771757531814	Sync.Resource	WARN	GET request to https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/273673113/info/collections failed: [Exception... "Abort"  nsresult: "0x80004004 (NS_ERROR_ABORT)"  location: "<unknown>"  data: no] No traceback available
+1771757531815	Sync.ErrorHandler	ERROR	Sync encountered an error: [Exception... "Abort"  nsresult: "0x80004004 (NS_ERROR_ABORT)"  location: "<unknown>"  data: no] No traceback available
+1771757531816	Sync.SyncScheduler	DEBUG	Next sync in 600000 ms. (why=reschedule)
+1771757531819	Sync.Service	DEBUG	Exception calling anonymous function: [Exception... "Abort"  nsresult: "0x80004004 (NS_ERROR_ABORT)"  location: "<unknown>"  data: no] No traceback available

@@ -1,0 +1,10 @@
+#!/usr/bin/env bash
+
+chosen=$(printf "󰐥 Shutdown\n󰜉 Reboot\n󰤄 Suspend\n󰍃 Logout" | rofi -dmenu -p "Power" -theme ~/.config/rofi/themes/menu.rasi)
+
+case "$chosen" in
+"󰐥 Shutdown") systemctl poweroff ;;
+"󰜉 Reboot") systemctl reboot ;;
+"󰤄 Suspend") systemctl suspend ;;
+"󰍃 Logout") hyprctl dispatch exit ;;
+esac

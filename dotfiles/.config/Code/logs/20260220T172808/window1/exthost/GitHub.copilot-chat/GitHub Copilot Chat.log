@@ -1,0 +1,37 @@
+2026-02-20 17:28:16.352 [info] [GitExtensionServiceImpl] Initializing Git extension service.
+2026-02-20 17:28:16.352 [info] [GitExtensionServiceImpl] Successfully activated the vscode.git extension.
+2026-02-20 17:28:16.352 [info] [GitExtensionServiceImpl] Enablement state of the vscode.git extension: true.
+2026-02-20 17:28:16.352 [info] [GitExtensionServiceImpl] Successfully registered Git commit message provider.
+2026-02-20 17:28:17.003 [info] ConversationFeature: Waiting for copilot token to activate conversation feature
+2026-02-20 17:28:17.006 [info] Creating node-pty shim: source=/opt/visual-studio-code/resources/app/node_modules/node-pty/build/Release, dest=/home/enosh/.vscode/extensions/github.copilot-chat-0.37.5/node_modules/@github/copilot/prebuilds/linux-x64
+2026-02-20 17:28:17.006 [info] Creating ripgrep shim: source=/opt/visual-studio-code/resources/app/node_modules/@vscode/ripgrep/bin, dest=/home/enosh/.vscode/extensions/github.copilot-chat-0.37.5/node_modules/@github/copilot/sdk/ripgrep/bin/linux-x64
+2026-02-20 17:28:17.232 [info] Found 1 entries to copy: rg
+2026-02-20 17:28:17.233 [info] Found 1 entries to copy: pty.node
+2026-02-20 17:28:17.467 [info] Logged in as me-osano
+2026-02-20 17:28:17.473 [info] Using the Electron fetcher.
+2026-02-20 17:28:18.545 [info] Got Copilot token for me-osano
+2026-02-20 17:28:18.545 [info] Copilot Chat: 0.37.5, VS Code: 1.109.2
+2026-02-20 17:28:18.561 [info] [context keys] Setting context key: github.copilot-chat.activated
+2026-02-20 17:28:18.564 [info] activationBlocker from 'languageModelAccess' took for 1626ms
+2026-02-20 17:28:18.830 [info] AuthenticationService: firing onDidAuthenticationChange from handleAuthChangeEvent. Has token: true
+2026-02-20 17:28:18.830 [info] copilot token sku: free_educational_quota
+2026-02-20 17:28:18.830 [info] ConversationFeature: Activating contributions
+2026-02-20 17:28:18.830 [info] GitHub.vscode-pull-request-github extension is not yet activated.
+2026-02-20 17:28:18.860 [info] Registering default platform agent...
+2026-02-20 17:28:18.861 [info] ConversationFeature: onDidAuthenticationChange has token: true
+2026-02-20 17:28:18.861 [info] [code-referencing] Public code references are enabled.
+2026-02-20 17:28:18.863 [info] activationBlocker from 'conversationFeature' took for 1935ms
+2026-02-20 17:28:18.895 [info] GithubAvailableEmbeddingTypesManager: Got embeddings. Primary: metis-1024-I16-Binary. Deprecated: 
+2026-02-20 17:28:18.904 [info] WorkspaceChunkSearchService: using embedding type metis-1024-I16-Binary
+2026-02-20 17:28:18.970 [info] BYOK: Copilot Chat known models list fetched successfully.
+2026-02-20 17:28:19.664 [info] Fetched model metadata in 2694ms 02022a45-e788-45f5-b48f-72f850a5d081
+2026-02-20 17:28:19.930 [info] Latest entry: ccreq:latest.copilotmd
+2026-02-20 17:28:19.931 [info] ccreq:b8218b10.copilotmd | markdown
+2026-02-20 17:28:20.035 [error] [GitHubAPI] GET https://api.github.com/orgs/me-osano/repos?per_page=1&sort=updated - Status: 404
+2026-02-20 17:28:20.045 [error] Error: Failed to fetch custom instructions for org me-osano: 
+	at IN.getOrgCustomInstructions (/home/enosh/.vscode/extensions/github.copilot-chat-0.37.5/dist/extension.js:1425:9055)
+	at async q7.pollInstructions (/home/enosh/.vscode/extensions/github.copilot-chat-0.37.5/dist/extension.js:1140:1174)
+	at async /home/enosh/.vscode/extensions/github.copilot-chat-0.37.5/dist/extension.js:1135:22307
+2026-02-20 17:28:26.560 [info] Refetch model metadata: Succeeded in 1591ms a8dedad6-2381-48f2-8d8b-b5c5974189cd (912E:33D7F7:B43264:CAA7BF:69986F89) using node-fetch with status 200.
+2026-02-20 17:28:27.085 [info] Refetch model metadata: Succeeded in 524ms e5293a34-3323-417d-bc41-9b5e8e2b17b3 (E22E:1AC1B7:1CDB275:20BD504:69986F83) using electron-fetch with status 200.
+2026-02-20 17:28:28.675 [info] Refetch model metadata: Succeeded in 1589ms e4823db5-4a25-493b-a785-05ac77069ce2 (9134:29AD8:BAE96F:D13F9B:69986F8B) using node-http with status 200.

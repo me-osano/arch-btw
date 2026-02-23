@@ -1,0 +1,13 @@
+2026-02-20 23:49:56.724 [info] [aebc6443-996d-45c2-90f0-388ff96faa56] Native Broker enabled: false
+2026-02-20 23:49:56.862 [info] [getSessions] [all] starting
+2026-02-20 23:49:56.862 [info] [getSessions] [all] returned 0 session(s)
+2026-02-20 23:49:56.862 [info] [getSessions] [all] starting
+2026-02-20 23:49:56.862 [info] [getSessions] [all] returned 0 session(s)
+2026-02-20 23:49:56.863 [info] [getSessions] [all] starting
+2026-02-20 23:49:56.863 [info] [getSessions] [all] returned 0 session(s)
+2026-02-20 23:49:56.879 [info] [getSessions] [499b84ac-1321-427f-aa17-267ca6975798/.default offline_access] starting
+2026-02-20 23:49:56.879 [info] [aebc6443-996d-45c2-90f0-388ff96faa56] Native Broker enabled: false
+2026-02-20 23:49:56.892 [info] [getSessions] [499b84ac-1321-427f-aa17-267ca6975798/.default offline_access] returned 0 session(s)
+2026-02-20 23:50:16.148 [info] [getSessions] [499b84ac-1321-427f-aa17-267ca6975798/.default offline_access] starting
+2026-02-20 23:50:16.149 [info] [getSessions] [499b84ac-1321-427f-aa17-267ca6975798/.default offline_access] returned 0 session(s)
+2026-02-20 23:53:14.194 [info] Microsoft Authentication is deactivating...

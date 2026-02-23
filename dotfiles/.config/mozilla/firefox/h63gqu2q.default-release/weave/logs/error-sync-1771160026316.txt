@@ -1,0 +1,479 @@
+1771159968319	FirefoxAccounts	TRACE	initializing new storage manager
+1771159968319	FirefoxAccounts	TRACE	starting fetch of json user data
+1771159968351	FirefoxAccounts	TRACE	finished fetch of json user data - took: 31
+1771159968352	FirefoxAccounts	DEBUG	reading secure storage with existing: []
+1771159968352	FirefoxAccounts	TRACE	starting fetch of user data from the login manager
+1771159968396	FirefoxAccounts	DEBUG	secure read fetched items: ["scopedKeys"]
+1771159968396	FirefoxAccounts	TRACE	initializing of new storage manager done
+1771159968397	FirefoxAccounts	DEBUG	FxAccountsProfileClient: Initialized
+1771159968398	FirefoxAccounts	DEBUG	FxAccountsProfileClient: Requested profile
+1771159968398	FirefoxAccounts	DEBUG	getOAuthToken enter
+1771159968398	FirefoxAccounts	TRACE	getCachedToken returning cached token
+1771159968398	FirefoxAccounts	DEBUG	getOAuthToken returning a cached token
+1771159968398	Services.Common.RESTRequest	DEBUG	GET request to https://profile.accounts.firefox.com/v1/profile
+1771159968787	Services.Common.RESTRequest	DEBUG	GET https://profile.accounts.firefox.com/v1/profile failed: 2153390067 - 
+1771159968787	FirefoxAccounts	ERROR	Background refresh of profile failed: {"name":"FxAccountsProfileClientError","code":null,"errno":998,"error":"NETWORK_ERROR","message":"[Exception... \"<no message>\"  nsresult: \"0x805a1ff3 (<unknown>)\"  location: \"JS frame :: resource://services-common/rest.sys.mjs :: onStopRequest :: line 478\"  data: no]"}
+1771159968856	Sync.Status	INFO	Resetting Status.
+1771159968856	Sync.Status	DEBUG	Status.service: undefined => success.status_ok
+1771159968857	Sync.SyncScheduler	TRACE	Setting SyncScheduler policy values to defaults.
+1771159968857	Sync.SyncScheduler	DEBUG	Clearing sync triggers and the global score.
+1771159968858	Sync.Service	INFO	Loading Weave 1.149.0
+1771159968859	Sync.Engine.Clients	DEBUG	Engine constructed
+1771159968860	Sync.Engine.Clients	DEBUG	Resetting clients last sync time
+1771159968864	Sync.Engine.Addons	DEBUG	Engine constructed
+1771159968872	Sync.Engine.Addons	DEBUG	SyncEngine initialized: addons
+1771159968875	Sync.Engine.Passwords	DEBUG	Engine constructed
+1771159968878	Sync.Engine.Passwords	DEBUG	SyncEngine initialized: passwords
+1771159968879	Sync.Engine.Prefs	DEBUG	Engine constructed
+1771159968881	Sync.Engine.Prefs	DEBUG	SyncEngine initialized: prefs
+1771159968883	Sync.Engine.Bookmarks	DEBUG	Engine constructed
+1771159968891	Sync.Engine.Bookmarks	DEBUG	SyncEngine initialized: bookmarks
+1771159968894	Sync.Engine.Forms	DEBUG	Engine constructed
+1771159968900	Sync.Engine.Forms	DEBUG	SyncEngine initialized: forms
+1771159968905	Sync.Engine.History	DEBUG	Engine constructed
+1771159968908	Sync.Engine.History	DEBUG	SyncEngine initialized: history
+1771159968911	Sync.Engine.Tabs	DEBUG	Engine constructed
+1771159968914	Sync.Engine.Tabs	DEBUG	SyncEngine initialized: tabs
+1771159968919	Sync.Engine.Tabs	INFO	Got a bridged engine!
+1771159968922	Sync.Engine.CreditCards	DEBUG	Engine constructed
+1771159968932	Sync.Engine.CreditCards	DEBUG	SyncEngine initialized: creditcards
+1771159968934	Sync.Engine.Extension-Storage	DEBUG	Engine constructed
+1771159968937	Sync.Engine.Extension-Storage	DEBUG	SyncEngine initialized: extension-storage
+1771159968948	Sync.Engine.Tabs	DEBUG	webext storage db: opening database
+1771159968952	Sync.Engine.Tabs	DEBUG	webext storage db: checking if initialization is necessary
+1771159968952	Sync.Engine.Tabs	DEBUG	webext storage db: preparing
+1771159968953	Sync.Engine.Tabs	DEBUG	webext storage db: finishing writable database open
+1771159968957	Sync.Engine.Tabs	DEBUG	webext storage db: database open successful
+1771159968957	Sync.Engine.Extension-Storage	INFO	Got a bridged engine!
+1771159968958	Sync.Service	INFO	Mozilla/5.0 (X11; Linux x86_64; rv:147.0) Gecko/20100101 Firefox/147.0
+1771159968959	Sync.AddonsReconciler	INFO	Registering as Add-on Manager listener.
+1771159968959	Sync.AddonsReconciler	DEBUG	Adding change listener.
+1771159968960	Sync.Engine.History.Tracker	INFO	Adding Places observer.
+1771159968969	FirefoxAccounts	TRACE	Command queue observer created
+1771159968969	FirefoxAccounts	TRACE	Getting command keys: https://identity.mozilla.com/cmd/open-uri
+1771159968970	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1771159968970	FirefoxAccounts	TRACE	Getting command keys: https://identity.mozilla.com/cmd/close-uri/v1
+1771159969133	FirefoxAccounts	DEBUG	FxAccountsWebChannel registered: account_updates with origin https://accounts.firefox.com
+1771159969212	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1771159969231	FirefoxAccounts	INFO	fetching updated device list
+1771159969243	Services.Common.RESTRequest	DEBUG	GET request to https://api.accounts.firefox.com/v1/account/attached_clients
+1771159969245	Services.Common.RESTRequest	DEBUG	GET request to https://api.accounts.firefox.com/v1/account/devices?filterIdleDevicesTimestamp=1769345569236
+1771159969517	Sync.Engine.Tabs.Tracker	DEBUG	Detected a tab change: scheduling a quick-write in 5000ms
+1771159970570	Sync.Engine.Tabs.Tracker	DEBUG	Detected a tab change, but a quick-write is already scheduled
+1771159970842	Sync.Engine.Tabs.Tracker	DEBUG	Detected a tab change, but a quick-write is already scheduled
+1771159970884	Sync.Engine.Tabs.Tracker	DEBUG	Detected a tab change, but a quick-write is already scheduled
+1771159970891	Sync.Engine.Tabs.Tracker	DEBUG	Detected a tab change, but a quick-write is already scheduled
+1771159973607	Sync.Engine.Tabs.Tracker	DEBUG	Detected a tab change, but a quick-write is already scheduled
+1771159973625	Sync.Engine.Tabs.Tracker	DEBUG	Detected a tab change, but a quick-write is already scheduled
+1771159974049	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1771159974058	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1771159974429	Services.Common.RESTRequest	DEBUG	GET https://api.accounts.firefox.com/v1/account/attached_clients failed: 2153390067 - 
+1771159974429	Hawk	WARN	hawk request error: [Exception... "<no message>"  nsresult: "0x805a1ff3 (<unknown>)"  location: "JS frame :: resource://services-common/rest.sys.mjs :: onStopRequest :: line 478"  data: no] Stack trace: onStopRequest()@resource://services-common/rest.sys.mjs:478
+1771159974430	Services.Common.RESTResponse	DEBUG	Caught exception fetching HTTP status code: [Exception... "Component returned failure code: 0x80040111 (NS_ERROR_NOT_AVAILABLE) [nsIHttpChannel.responseStatus]"  nsresult: "0x80040111 (NS_ERROR_NOT_AVAILABLE)"  location: "JS frame :: resource://services-common/rest.sys.mjs :: get status :: line 615"  data: no] Stack trace: get status()@resource://services-common/rest.sys.mjs:615
+request()@resource://services-common/hawkclient.sys.mjs:231
+1771159974430	Services.Common.RESTResponse	DEBUG	Caught exception fetching HTTP status text: [Exception... "Component returned failure code: 0x80040111 (NS_ERROR_NOT_AVAILABLE) [nsIHttpChannel.responseStatusText]"  nsresult: "0x80040111 (NS_ERROR_NOT_AVAILABLE)"  location: "JS frame :: resource://services-common/rest.sys.mjs :: get statusText :: line 630"  data: no] Stack trace: get statusText()@resource://services-common/rest.sys.mjs:630
+request()@resource://services-common/hawkclient.sys.mjs:239
+1771159974430	Hawk	DEBUG	(Response) /account/attached_clients: code: null - Status text: null
+1771159974430	Services.Common.RESTResponse	DEBUG	Caught exception processing response headers: [Exception... "Component returned failure code: 0x80040111 (NS_ERROR_NOT_AVAILABLE) [nsIHttpChannel.visitResponseHeaders]"  nsresult: "0x80040111 (NS_ERROR_NOT_AVAILABLE)"  location: "JS frame :: resource://services-common/rest.sys.mjs :: get headers :: line 662"  data: no] Stack trace: get headers()@resource://services-common/rest.sys.mjs:662
+_maybeNotifyBackoff()@resource://services-common/hawkclient.sys.mjs:308
+request()@resource://services-common/hawkclient.sys.mjs:247
+1771159974430	Services.Common.RESTResponse	DEBUG	Caught exception processing response headers: [Exception... "Component returned failure code: 0x80040111 (NS_ERROR_NOT_AVAILABLE) [nsIHttpChannel.visitResponseHeaders]"  nsresult: "0x80040111 (NS_ERROR_NOT_AVAILABLE)"  location: "JS frame :: resource://services-common/rest.sys.mjs :: get headers :: line 662"  data: no] Stack trace: get headers()@resource://services-common/rest.sys.mjs:662
+_maybeNotifyBackoff()@resource://services-common/hawkclient.sys.mjs:308
+request()@resource://services-common/hawkclient.sys.mjs:248
+1771159974430	Services.Common.RESTResponse	DEBUG	Caught exception fetching HTTP status text: [Exception... "Component returned failure code: 0x80040111 (NS_ERROR_NOT_AVAILABLE) [nsIHttpChannel.responseStatusText]"  nsresult: "0x80040111 (NS_ERROR_NOT_AVAILABLE)"  location: "JS frame :: resource://services-common/rest.sys.mjs :: get statusText :: line 630"  data: no] Stack trace: get statusText()@resource://services-common/rest.sys.mjs:630
+_constructError()@resource://services-common/hawkclient.sys.mjs:113
+request()@resource://services-common/hawkclient.sys.mjs:253
+1771159974430	Services.Common.RESTResponse	DEBUG	Caught exception fetching HTTP status code: [Exception... "Component returned failure code: 0x80040111 (NS_ERROR_NOT_AVAILABLE) [nsIHttpChannel.responseStatus]"  nsresult: "0x80040111 (NS_ERROR_NOT_AVAILABLE)"  location: "JS frame :: resource://services-common/rest.sys.mjs :: get status :: line 615"  data: no] Stack trace: get status()@resource://services-common/rest.sys.mjs:615
+_constructError()@resource://services-common/hawkclient.sys.mjs:114
+request()@resource://services-common/hawkclient.sys.mjs:253
+1771159974431	Services.Common.RESTResponse	DEBUG	Caught exception fetching HTTP status code: [Exception... "Component returned failure code: 0x80040111 (NS_ERROR_NOT_AVAILABLE) [nsIHttpChannel.responseStatus]"  nsresult: "0x80040111 (NS_ERROR_NOT_AVAILABLE)"  location: "JS frame :: resource://services-common/rest.sys.mjs :: get status :: line 615"  data: no] Stack trace: get status()@resource://services-common/rest.sys.mjs:615
+_constructError()@resource://services-common/hawkclient.sys.mjs:115
+request()@resource://services-common/hawkclient.sys.mjs:253
+1771159974431	Services.Common.RESTResponse	DEBUG	Caught exception processing response headers: [Exception... "Component returned failure code: 0x80040111 (NS_ERROR_NOT_AVAILABLE) [nsIHttpChannel.visitResponseHeaders]"  nsresult: "0x80040111 (NS_ERROR_NOT_AVAILABLE)"  location: "JS frame :: resource://services-common/rest.sys.mjs :: get headers :: line 662"  data: no] Stack trace: get headers()@resource://services-common/rest.sys.mjs:662
+_constructError()@resource://services-common/hawkclient.sys.mjs:121
+request()@resource://services-common/hawkclient.sys.mjs:253
+1771159974431	FirefoxAccounts	ERROR	error GETing /account/attached_clients: {"error":{},"errorString":"[Exception... \"<no message>\"  nsresult: \"0x805a1ff3 (<unknown>)\"  location: \"JS frame :: resource://services-common/rest.sys.mjs :: onStopRequest :: line 478\"  data: no]","message":null,"code":null,"errno":null}
+1771159974431	FirefoxAccounts	ERROR	Could not update attached clients list : {"error":{},"errorString":"[Exception... \"<no message>\"  nsresult: \"0x805a1ff3 (<unknown>)\"  location: \"JS frame :: resource://services-common/rest.sys.mjs :: onStopRequest :: line 478\"  data: no]","message":null,"code":null,"errno":null}
+1771159974432	Services.Common.RESTRequest	DEBUG	GET https://api.accounts.firefox.com/v1/account/devices?filterIdleDevicesTimestamp=1769345569236 failed: 2153390067 - 
+1771159974432	Hawk	WARN	hawk request error: [Exception... "<no message>"  nsresult: "0x805a1ff3 (<unknown>)"  location: "JS frame :: resource://services-common/rest.sys.mjs :: onStopRequest :: line 478"  data: no] Stack trace: onStopRequest()@resource://services-common/rest.sys.mjs:478
+1771159974432	Services.Common.RESTResponse	DEBUG	Caught exception fetching HTTP status code: [Exception... "Component returned failure code: 0x80040111 (NS_ERROR_NOT_AVAILABLE) [nsIHttpChannel.responseStatus]"  nsresult: "0x80040111 (NS_ERROR_NOT_AVAILABLE)"  location: "JS frame :: resource://services-common/rest.sys.mjs :: get status :: line 615"  data: no] Stack trace: get status()@resource://services-common/rest.sys.mjs:615
+request()@resource://services-common/hawkclient.sys.mjs:231
+1771159974432	Services.Common.RESTResponse	DEBUG	Caught exception fetching HTTP status text: [Exception... "Component returned failure code: 0x80040111 (NS_ERROR_NOT_AVAILABLE) [nsIHttpChannel.responseStatusText]"  nsresult: "0x80040111 (NS_ERROR_NOT_AVAILABLE)"  location: "JS frame :: resource://services-common/rest.sys.mjs :: get statusText :: line 630"  data: no] Stack trace: get statusText()@resource://services-common/rest.sys.mjs:630
+request()@resource://services-common/hawkclient.sys.mjs:239
+1771159974432	Hawk	DEBUG	(Response) /account/devices?filterIdleDevicesTimestamp=1769345569236: code: null - Status text: null
+1771159974432	Services.Common.RESTResponse	DEBUG	Caught exception processing response headers: [Exception... "Component returned failure code: 0x80040111 (NS_ERROR_NOT_AVAILABLE) [nsIHttpChannel.visitResponseHeaders]"  nsresult: "0x80040111 (NS_ERROR_NOT_AVAILABLE)"  location: "JS frame :: resource://services-common/rest.sys.mjs :: get headers :: line 662"  data: no] Stack trace: get headers()@resource://services-common/rest.sys.mjs:662
+_maybeNotifyBackoff()@resource://services-common/hawkclient.sys.mjs:308
+request()@resource://services-common/hawkclient.sys.mjs:247
+1771159974432	Services.Common.RESTResponse	DEBUG	Caught exception processing response headers: [Exception... "Component returned failure code: 0x80040111 (NS_ERROR_NOT_AVAILABLE) [nsIHttpChannel.visitResponseHeaders]"  nsresult: "0x80040111 (NS_ERROR_NOT_AVAILABLE)"  location: "JS frame :: resource://services-common/rest.sys.mjs :: get headers :: line 662"  data: no] Stack trace: get headers()@resource://services-common/rest.sys.mjs:662
+_maybeNotifyBackoff()@resource://services-common/hawkclient.sys.mjs:308
+request()@resource://services-common/hawkclient.sys.mjs:248
+1771159974433	Services.Common.RESTResponse	DEBUG	Caught exception fetching HTTP status text: [Exception... "Component returned failure code: 0x80040111 (NS_ERROR_NOT_AVAILABLE) [nsIHttpChannel.responseStatusText]"  nsresult: "0x80040111 (NS_ERROR_NOT_AVAILABLE)"  location: "JS frame :: resource://services-common/rest.sys.mjs :: get statusText :: line 630"  data: no] Stack trace: get statusText()@resource://services-common/rest.sys.mjs:630
+_constructError()@resource://services-common/hawkclient.sys.mjs:113
+request()@resource://services-common/hawkclient.sys.mjs:253
+1771159974433	Services.Common.RESTResponse	DEBUG	Caught exception fetching HTTP status code: [Exception... "Component returned failure code: 0x80040111 (NS_ERROR_NOT_AVAILABLE) [nsIHttpChannel.responseStatus]"  nsresult: "0x80040111 (NS_ERROR_NOT_AVAILABLE)"  location: "JS frame :: resource://services-common/rest.sys.mjs :: get status :: line 615"  data: no] Stack trace: get status()@resource://services-common/rest.sys.mjs:615
+_constructError()@resource://services-common/hawkclient.sys.mjs:114
+request()@resource://services-common/hawkclient.sys.mjs:253
+1771159974433	Services.Common.RESTResponse	DEBUG	Caught exception fetching HTTP status code: [Exception... "Component returned failure code: 0x80040111 (NS_ERROR_NOT_AVAILABLE) [nsIHttpChannel.responseStatus]"  nsresult: "0x80040111 (NS_ERROR_NOT_AVAILABLE)"  location: "JS frame :: resource://services-common/rest.sys.mjs :: get status :: line 615"  data: no] Stack trace: get status()@resource://services-common/rest.sys.mjs:615
+_constructError()@resource://services-common/hawkclient.sys.mjs:115
+request()@resource://services-common/hawkclient.sys.mjs:253
+1771159974433	Services.Common.RESTResponse	DEBUG	Caught exception processing response headers: [Exception... "Component returned failure code: 0x80040111 (NS_ERROR_NOT_AVAILABLE) [nsIHttpChannel.visitResponseHeaders]"  nsresult: "0x80040111 (NS_ERROR_NOT_AVAILABLE)"  location: "JS frame :: resource://services-common/rest.sys.mjs :: get headers :: line 662"  data: no] Stack trace: get headers()@resource://services-common/rest.sys.mjs:662
+_constructError()@resource://services-common/hawkclient.sys.mjs:121
+request()@resource://services-common/hawkclient.sys.mjs:253
+1771159974433	FirefoxAccounts	ERROR	error GETing /account/devices?filterIdleDevicesTimestamp=1769345569236: {"error":{},"errorString":"[Exception... \"<no message>\"  nsresult: \"0x805a1ff3 (<unknown>)\"  location: \"JS frame :: resource://services-common/rest.sys.mjs :: onStopRequest :: line 478\"  data: no]","message":null,"code":null,"errno":null}
+1771159974434	Sync.Browser	ERROR	Refreshing device list failed.: {"error":{},"errorString":"[Exception... \"<no message>\"  nsresult: \"0x805a1ff3 (<unknown>)\"  location: \"JS frame :: resource://services-common/rest.sys.mjs :: onStopRequest :: line 478\"  data: no]","message":null,"code":null,"errno":null}
+1771159974524	Sync.Engine.Tabs	INFO	Can't do a quick sync before the first full sync
+1771159978683	Sync.Engine.Tabs.Tracker	DEBUG	Detected a tab change: scheduling a quick-write in 5000ms
+1771159978851	Sync.SyncScheduler	DEBUG	Clearing sync triggers and the global score.
+1771159979216	Sync.Engine.Tabs.Tracker	DEBUG	Detected a tab change, but a quick-write is already scheduled
+1771159979306	Sync.SyncScheduler	DEBUG	Clearing sync triggers and the global score.
+1771159983685	Sync.Engine.Tabs	INFO	Can't do a quick sync before the first full sync
+1771159988645	Sync.Engine.Tabs.Tracker	DEBUG	Detected a tab change: scheduling a quick-write in 5000ms
+1771159988725	Sync.SyncScheduler	DEBUG	Clearing sync triggers and the global score.
+1771159989012	Sync.Engine.Tabs.Tracker	DEBUG	Detected a tab change, but a quick-write is already scheduled
+1771159989042	Sync.Engine.Tabs.Tracker	DEBUG	Detected a tab change, but a quick-write is already scheduled
+1771159989081	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1771159989084	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1771159989760	Sync.SyncScheduler	DEBUG	Captive portal login success. Scheduling a sync.
+1771159989763	Sync.Engine.Tabs.Tracker	DEBUG	Detected a tab change, but a quick-write is already scheduled
+1771159989781	Sync.SyncScheduler	DEBUG	Next sync in 3000 ms. (why=captive-portal-login-success)
+1771159991992	Sync.RemoteTabs	INFO	Generating tab list with filter
+1771159992003	Sync.Engine.Tabs	DEBUG	tabs storage db: opening database
+1771159992003	Sync.Engine.Tabs	DEBUG	tabs storage db: checking if initialization is necessary
+1771159992003	Sync.Engine.Tabs	DEBUG	tabs storage db: preparing
+1771159992004	Sync.Engine.Tabs	DEBUG	tabs storage db: finishing writable database open
+1771159992004	Sync.Engine.Tabs	DEBUG	tabs storage db: database open successful
+1771159992004	Sync.Engine.Tabs	INFO	tabs storage is opening an existing database
+1771159992006	Sync.Engine.Tabs	INFO	Storing tabs from a client that doesn't appear in the devices list: 2tpvP7p4eNC-
+1771159992006	Sync.Engine.Tabs	INFO	Storing tabs from a client that doesn't appear in the devices list: 3b6Vw6IKOy9m
+1771159992006	Sync.Engine.Tabs	INFO	Storing tabs from a client that doesn't appear in the devices list: 5hBPUwJmGvLJ
+1771159992007	Sync.Engine.Tabs	INFO	Storing tabs from a client that doesn't appear in the devices list: 7QRZiTy_g-aX
+1771159992007	Sync.Engine.Tabs	INFO	Storing tabs from a client that doesn't appear in the devices list: 8Izx3PL2E2UX
+1771159992007	Sync.Engine.Tabs	INFO	Storing tabs from a client that doesn't appear in the devices list: 9VoPayn1ywgY
+1771159992007	Sync.Engine.Tabs	INFO	Storing tabs from a client that doesn't appear in the devices list: CpAULlvjECiI
+1771159992007	Sync.Engine.Tabs	INFO	Storing tabs from a client that doesn't appear in the devices list: DyHZnlzNH9HT
+1771159992007	Sync.Engine.Tabs	INFO	Storing tabs from a client that doesn't appear in the devices list: HcXwAO5JL0me
+1771159992007	Sync.Engine.Tabs	INFO	Storing tabs from a client that doesn't appear in the devices list: PFNtYdAyacan
+1771159992007	Sync.Engine.Tabs	INFO	Storing tabs from a client that doesn't appear in the devices list: Wu6jArBBom3m
+1771159992007	Sync.Engine.Tabs	INFO	Storing tabs from a client that doesn't appear in the devices list: Z35UpBJWSdqW
+1771159992007	Sync.Engine.Tabs	INFO	Storing tabs from a client that doesn't appear in the devices list: eCcnK-GlVSiX
+1771159992007	Sync.Engine.Tabs	INFO	Storing tabs from a client that doesn't appear in the devices list: hR9brlEET25o
+1771159992007	Sync.Engine.Tabs	INFO	Storing tabs from a client that doesn't appear in the devices list: n9GKUmfT-Ulh
+1771159992007	Sync.Engine.Tabs	INFO	Storing tabs from a client that doesn't appear in the devices list: upwCnSYthzoa
+1771159992011	Sync.RemoteTabs	INFO	Final tab list has 0 clients with 0 tabs.
+1771159992812	Sync.Service	DEBUG	User-Agent: Firefox/147.0.3 (Linux x86_64) FxSync/1.149.0.20260210080434.desktop
+1771159992813	Sync.Service	INFO	Starting sync at 2026-02-15 15:53:12 in browser session 1NjZLVwTBYKf
+1771159992813	Sync.Service	DEBUG	In sync: should login.
+1771159992813	Sync.Service	INFO	User logged in successfully - verifying login.
+1771159992813	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1771159992813	Sync.SyncAuthManager	DEBUG	unlockAndVerifyAuthState already has (or can fetch) sync keys
+1771159992813	Sync.Status	DEBUG	Status.login: success.login => success.status_ok
+1771159992813	Sync.Status	DEBUG	Status.service: success.status_ok => error.login.failed
+1771159992813	Sync.Service	DEBUG	Fetching unlocked auth state returned success.status_ok
+1771159992814	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1771159992814	Sync.SyncAuthManager	INFO	Getting sync key
+1771159992814	FirefoxAccounts	DEBUG	getOAuthToken enter
+1771159992814	FirefoxAccounts	TRACE	getCachedToken returning cached token
+1771159992814	FirefoxAccounts	DEBUG	getOAuthToken returning a cached token
+1771159992814	Sync.SyncAuthManager	INFO	Getting a sync token from: https://token.services.mozilla.com/1.0/sync/1.5
+1771159992814	Sync.SyncAuthManager	DEBUG	Getting a token using OAuth
+1771159992814	Services.Common.TokenServerClient	DEBUG	Beginning OAuth token exchange: https://token.services.mozilla.com/1.0/sync/1.5
+1771159992815	Services.Common.RESTRequest	DEBUG	GET request to https://token.services.mozilla.com/1.0/sync/1.5
+1771159993717	Sync.Status	DEBUG	Status.service: error.login.failed => success.status_ok
+1771159993717	Sync.Engine.Tabs	INFO	Can't do a quick sync before the first full sync
+1771159999259	Sync.Engine.Tabs.Tracker	DEBUG	Detected a tab change: scheduling a quick-write in 5000ms
+1771159999801	Sync.Engine.Tabs.Tracker	DEBUG	Detected a tab change, but a quick-write is already scheduled
+1771159999837	Sync.Engine.Tabs.Tracker	DEBUG	Detected a tab change, but a quick-write is already scheduled
+1771159999845	Sync.Engine.Tabs.Tracker	DEBUG	Detected a tab change, but a quick-write is already scheduled
+1771159999918	Services.Common.RESTRequest	DEBUG	GET https://token.services.mozilla.com/1.0/sync/1.5 401
+1771159999919	Services.Common.TokenServerClient	DEBUG	Got token response: 401
+1771159999919	Services.Common.TokenServerClient	INFO	Server-reported error: {"location":"body","name":"","description":"Unauthorized"}
+1771159999919	Services.Common.RESTRequest	DEBUG	POST request to https://api.accounts.firefox.com/v1/oauth/destroy
+1771159999919	Services.Common.RESTRequest	DEBUG	POST Length: 969
+1771159999921	FirefoxAccounts	DEBUG	_updateAccountData with items: ["oauthTokens"]
+1771159999921	FirefoxAccounts	DEBUG	writing plain storage: ["email","sessionToken","uid","verified","device","encryptedSendTabKeys","encryptedCloseTabKeys","oauthTokens","profileCache"]
+1771159999921	FirefoxAccounts	TRACE	starting write of json user data: ["email","sessionToken","uid","verified","device","encryptedSendTabKeys","encryptedCloseTabKeys","oauthTokens","profileCache"]
+1771159999921	Sync.SyncAuthManager	WARN	Token server returned 401, retrying token fetch with fresh credentials
+1771159999921	FirefoxAccounts	DEBUG	getOAuthToken enter
+1771159999925	FirefoxAccounts	TRACE	finished write of json user data - took: 3
+1771159999925	FirefoxAccounts	DEBUG	writing secure storage: ["scopedKeys"]
+1771159999925	FirefoxAccounts	TRACE	starting write of user data to the login manager
+1771159999930	FirefoxAccounts	TRACE	finished write of user data to the login manager
+1771159999933	Services.Common.RESTRequest	DEBUG	POST request to https://api.accounts.firefox.com/v1/oauth/token
+1771159999933	Services.Common.RESTRequest	DEBUG	POST Length: 127
+1771160000724	Services.Common.RESTRequest	DEBUG	POST https://api.accounts.firefox.com/v1/oauth/destroy 200
+1771160000724	Hawk	DEBUG	(Response) /oauth/destroy: code: 200 - Status text: 
+1771160000725	Hawk	DEBUG	Clock offset vs https://api.accounts.firefox.com/v1: -725
+1771160000726	Services.Common.RESTRequest	DEBUG	POST https://api.accounts.firefox.com/v1/oauth/token 200
+1771160000726	Hawk	DEBUG	(Response) /oauth/token: code: 200 - Status text: 
+1771160000726	Hawk	DEBUG	Clock offset vs https://api.accounts.firefox.com/v1: -726
+1771160000727	FirefoxAccounts	DEBUG	_updateAccountData with items: ["oauthTokens"]
+1771160000727	FirefoxAccounts	DEBUG	writing plain storage: ["email","sessionToken","uid","verified","device","encryptedSendTabKeys","encryptedCloseTabKeys","oauthTokens","profileCache"]
+1771160000727	FirefoxAccounts	TRACE	starting write of json user data: ["email","sessionToken","uid","verified","device","encryptedSendTabKeys","encryptedCloseTabKeys","oauthTokens","profileCache"]
+1771160000727	Sync.SyncAuthManager	INFO	Getting a sync token from: https://token.services.mozilla.com/1.0/sync/1.5
+1771160000727	Sync.SyncAuthManager	DEBUG	Getting a token using OAuth
+1771160000727	Services.Common.TokenServerClient	DEBUG	Beginning OAuth token exchange: https://token.services.mozilla.com/1.0/sync/1.5
+1771160000727	Services.Common.RESTRequest	DEBUG	GET request to https://token.services.mozilla.com/1.0/sync/1.5
+1771160000731	FirefoxAccounts	TRACE	finished write of json user data - took: 4
+1771160000732	FirefoxAccounts	DEBUG	writing secure storage: ["scopedKeys"]
+1771160000732	FirefoxAccounts	TRACE	starting write of user data to the login manager
+1771160000737	FirefoxAccounts	TRACE	finished write of user data to the login manager
+1771160001134	Services.Common.RESTRequest	DEBUG	GET https://token.services.mozilla.com/1.0/sync/1.5 200
+1771160001134	Services.Common.TokenServerClient	DEBUG	Got token response: 200
+1771160001134	Services.Common.TokenServerClient	DEBUG	Successful token response
+1771160001135	Sync.BulkKeyBundle	INFO	BulkKeyBundle being created for undefined
+1771160001135	Sync.Status	DEBUG	Status.login: success.status_ok => success.login
+1771160001135	Sync.Status	DEBUG	Status.service: success.status_ok => success.status_ok
+1771160001135	FirefoxAccounts	TRACE	Getting command keys: https://identity.mozilla.com/cmd/open-uri
+1771160001136	Sync.SyncAuthManager	DEBUG	_findCluster returning https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/273673113/
+1771160001136	Sync.SyncAuthManager	DEBUG	Cluster value = https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/273673113/
+1771160001136	Sync.SyncAuthManager	DEBUG	Setting cluster to https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/273673113/
+1771160001136	Sync.Service	DEBUG	Caching URLs under storage user base: https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/273673113/
+1771160001136	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1771160001136	FirefoxAccounts	TRACE	Getting command keys: https://identity.mozilla.com/cmd/close-uri/v1
+1771160001136	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1771160001139	FirefoxAccounts	INFO	fetching updated device list
+1771160001148	Services.Common.RESTRequest	DEBUG	GET request to https://api.accounts.firefox.com/v1/account/attached_clients
+1771160001150	Services.Common.RESTRequest	DEBUG	GET request to https://api.accounts.firefox.com/v1/account/devices?filterIdleDevicesTimestamp=1769345601141
+1771160001751	Services.Common.RESTRequest	DEBUG	GET https://api.accounts.firefox.com/v1/account/attached_clients 200
+1771160001751	Hawk	DEBUG	(Response) /account/attached_clients: code: 200 - Status text: 
+1771160001751	Hawk	DEBUG	Clock offset vs https://api.accounts.firefox.com/v1: -751
+1771160001753	Services.Common.RESTRequest	DEBUG	GET https://api.accounts.firefox.com/v1/account/devices?filterIdleDevicesTimestamp=1769345601141 200
+1771160001753	Hawk	DEBUG	(Response) /account/devices?filterIdleDevicesTimestamp=1769345601141: code: 200 - Status text: 
+1771160001754	Hawk	DEBUG	Clock offset vs https://api.accounts.firefox.com/v1: -754
+1771160001754	FirefoxAccounts	INFO	Got new device list: 26443fdebbc00124895c224ef75c4ed0, c38833e476b1a4a2df31397a55b03857, d562bcaa9948a00a141894abec9b3c9e, e3c3dab391e2bd3c4b4d32c7c9c5f13a
+1771160001754	FirefoxAccounts	DEBUG	FxAccountsPush loading service
+1771160001755	FirefoxAccounts	DEBUG	FxAccountsPush initialized
+1771160001763	FirefoxAccounts	TRACE	Getting command keys: https://identity.mozilla.com/cmd/open-uri
+1771160001763	FirefoxAccounts	TRACE	Getting command keys: https://identity.mozilla.com/cmd/close-uri/v1
+1771160001763	FirefoxAccounts	TRACE	Our push subscription looks OK
+1771160001764	FirefoxAccounts	INFO	updating the cache
+1771160002189	Sync.Engine.Tabs.Tracker	DEBUG	Detected a tab change, but a quick-write is already scheduled
+1771160002219	Sync.Engine.Tabs.Tracker	DEBUG	Detected a tab change, but a quick-write is already scheduled
+1771160002316	Sync.SyncScheduler	DEBUG	Next sync in 600000 ms. (why=schedule)
+1771160003829	Sync.Engine.Tabs.Tracker	DEBUG	Detected a tab change, but a quick-write is already scheduled
+1771160004313	Sync.Engine.Tabs	INFO	Can't do a quick sync before the first full sync
+1771160005292	Sync.Engine.Tabs.Tracker	DEBUG	Detected a tab change: scheduling a quick-write in 5000ms
+1771160006978	Sync.Engine.Tabs.Tracker	DEBUG	Detected a tab change, but a quick-write is already scheduled
+1771160007077	Sync.Resource	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/273673113/info/collections
+1771160007077	Sync.Service	DEBUG	Fetching server configuration: https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/273673113/info/configuration
+1771160007078	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1771160007518	Sync.Resource	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/273673113/info/configuration
+1771160007518	Sync.Service	DEBUG	Fetching global metadata record
+1771160007518	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1771160007637	Sync.Engine.Tabs.Tracker	DEBUG	Detected a tab change, but a quick-write is already scheduled
+1771160010313	Sync.Engine.Tabs	DEBUG	Updating last sync to 1771120112.51
+1771160010315	Sync.Engine.Tabs	INFO	update_local_state has 7 tab entries
+1771160010315	FirefoxAccounts	TRACE	Getting command keys: https://identity.mozilla.com/cmd/open-uri
+1771160010316	FirefoxAccounts	TRACE	Getting command keys: https://identity.mozilla.com/cmd/close-uri/v1
+1771160010316	Sync.Engine.Tabs	DEBUG	Updating last sync to 4102405200000
+1771160010321	Sync.Engine.Tabs	INFO	prepare_local_tabs_for_upload found 7 tabs
+1771160010321	Sync.Engine.Tabs	INFO	Uploading 1 outgoing records
+1771160010323	Sync.Engine.Tabs	WARN	Error creating record: Error: A key bundle must be supplied to encrypt.(resource://services-sync/record.sys.mjs:232:13) JS Stack trace: encrypt@record.sys.mjs:232:13
+_uploadOutgoing@engines.sys.mjs:1905:21
+1771160010324	Sync.Telemetry	INFO	Observed notification weave:engine:sync:uploaded but no current sync is being recorded.
+1771160011276	Sync.Resource	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/273673113/storage/meta/global
+1771160011276	Sync.Service	DEBUG	Clearing cached meta record. metaModified is undefined, setting to 1756637654.14
+1771160011277	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1771160011625	Sync.Resource	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/273673113/storage/meta/global
+1771160011625	Sync.Service	DEBUG	Weave Version: 1.149.0 Local Storage: 5 Remote Storage: 5
+1771160011625	Sync.Service	DEBUG	Fetching and verifying -- or generating -- symmetric keys.
+1771160011625	Sync.Service	INFO	Testing info/collections: {"tabs":1771120112.51,"passwords":1765103339.84,"addons":1771111509.99,"extension-storage":1763840258.1,"crypto":1756603654.81,"prefs":1771111509.21,"clients":1771120109.76,"bookmarks":1771111475.79,"meta":1756637654.14,"history":1771120110.78,"forms":1771117050.45}
+1771160011625	Sync.CollectionKeyManager	INFO	Testing for updateNeeded. Last modified: 0
+1771160011625	Sync.Service	INFO	collection keys reports that a key update is needed.
+1771160011626	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1771160011973	Sync.Resource	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/273673113/storage/crypto/keys
+1771160011974	Sync.CollectionKeyManager	INFO	Updating collection keys...
+1771160011976	Sync.CollectionKeyManager	INFO	Setting collection keys contents. Our last modified: 0, input modified: 1756603654.81.
+1771160011976	Sync.BulkKeyBundle	INFO	BulkKeyBundle being created for [default]
+1771160011976	Sync.CollectionKeyManager	INFO	Processing downloaded per-collection keys.
+1771160011976	Sync.CollectionKeyManager	INFO	Clearing collection keys...
+1771160011976	Sync.CollectionKeyManager	INFO	Saving downloaded keys.
+1771160011976	Sync.CollectionKeyManager	INFO	Bumping last modified to 1756603654.81
+1771160011976	Sync.CollectionKeyManager	INFO	Collection keys updated.
+1771160011976	Sync.Status	DEBUG	Status.login: success.login => success.login
+1771160011976	Sync.Status	DEBUG	Status.service: success.status_ok => success.status_ok
+1771160011976	Sync.Service	DEBUG	Caching URLs under storage user base: https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/273673113/
+1771160011976	Sync.SyncScheduler	DEBUG	Clearing sync triggers and the global score.
+1771160011980	Sync.Status	INFO	Resetting Status.
+1771160011980	Sync.Status	DEBUG	Status.service: success.status_ok => success.status_ok
+1771160011981	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1771160012342	Sync.Resource	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/273673113/info/collections
+1771160012342	Sync.Service	DEBUG	Fetching server configuration: https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/273673113/info/configuration
+1771160012343	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1771160013190	Sync.Resource	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/273673113/info/configuration
+1771160013190	Sync.Service	DEBUG	Fetching global metadata record
+1771160013190	Sync.Service	DEBUG	Weave Version: 1.149.0 Local Storage: 5 Remote Storage: 5
+1771160013190	Sync.Service	DEBUG	Fetching and verifying -- or generating -- symmetric keys.
+1771160013190	Sync.Service	INFO	Testing info/collections: {"crypto":1756603654.81,"forms":1771117050.45,"clients":1771120109.76,"extension-storage":1763840258.1,"meta":1756637654.14,"history":1771120110.78,"tabs":1771120112.51,"addons":1771111509.99,"bookmarks":1771111475.79,"prefs":1771111509.21,"passwords":1765103339.84}
+1771160013190	Sync.CollectionKeyManager	INFO	Testing for updateNeeded. Last modified: 1756603654.81
+1771160013190	Sync.Synchronizer	DEBUG	Refreshing client list.
+1771160013190	Sync.Engine.Clients	DEBUG	First sync, uploading all items
+1771160013191	Sync.Engine.Clients	DEBUG	Resetting clients last sync time
+1771160013191	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1771160015990	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/273673113/storage/clients?full=1&limit=1000
+1771160016008	Sync.Engine.Clients	INFO	Records: 19 applied, 19 successfully, 0 failed to apply, 0 newly failed to apply, 1 reconciled.
+1771160016009	FirefoxAccounts	INFO	Device list cache is fresh, re-using it
+1771160016009	Sync.Engine.Clients	DEBUG	Refreshing the known stale clients list
+1771160016009	FirefoxAccounts	TRACE	Getting command keys: https://identity.mozilla.com/cmd/open-uri
+1771160016009	FirefoxAccounts	TRACE	Getting command keys: https://identity.mozilla.com/cmd/close-uri/v1
+1771160016010	Sync.Engine.Clients	INFO	Hiding stale client HcXwAO5JL0me - in known stale clients list
+1771160016010	Sync.Engine.Clients	INFO	Hiding stale client 8Izx3PL2E2UX - in known stale clients list
+1771160016010	Sync.Engine.Clients	INFO	Hiding stale client PFNtYdAyacan - in known stale clients list
+1771160016010	Sync.Engine.Clients	INFO	Hiding stale client PFNtYdAyacan with age 5541958.53000021
+1771160016010	Sync.Engine.Clients	INFO	Hiding stale client 2tpvP7p4eNC- - in known stale clients list
+1771160016010	Sync.Engine.Clients	INFO	Hiding stale client 2tpvP7p4eNC- with age 6282793.220000029
+1771160016010	Sync.Engine.Clients	INFO	Hiding stale client 3b6Vw6IKOy9m - in known stale clients list
+1771160016010	Sync.Engine.Clients	INFO	Hiding stale client 3b6Vw6IKOy9m with age 6282793.220000029
+1771160016010	Sync.Engine.Clients	INFO	Hiding stale client 5hBPUwJmGvLJ - in known stale clients list
+1771160016010	Sync.Engine.Clients	INFO	Hiding stale client 7QRZiTy_g-aX - in known stale clients list
+1771160016010	Sync.Engine.Clients	INFO	Hiding stale client 7QRZiTy_g-aX with age 6282793.220000029
+1771160016010	Sync.Engine.Clients	INFO	Hiding stale client 9VoPayn1ywgY - in known stale clients list
+1771160016010	Sync.Engine.Clients	INFO	Hiding stale client 9VoPayn1ywgY with age 6282793.220000029
+1771160016010	Sync.Engine.Clients	INFO	Hiding stale client CpAULlvjECiI - in known stale clients list
+1771160016010	Sync.Engine.Clients	INFO	Hiding stale client CpAULlvjECiI with age 6282793.220000029
+1771160016010	Sync.Engine.Clients	INFO	Hiding stale client DyHZnlzNH9HT - in known stale clients list
+1771160016010	Sync.Engine.Clients	INFO	Hiding stale client Wu6jArBBom3m - in known stale clients list
+1771160016010	Sync.Engine.Clients	INFO	Hiding stale client Wu6jArBBom3m with age 6282793.220000029
+1771160016010	Sync.Engine.Clients	INFO	Hiding stale client Z35UpBJWSdqW - in known stale clients list
+1771160016010	Sync.Engine.Clients	INFO	Hiding stale client eCcnK-GlVSiX - in known stale clients list
+1771160016010	Sync.Engine.Clients	INFO	Hiding stale client eCcnK-GlVSiX with age 6282793.220000029
+1771160016010	Sync.Engine.Clients	INFO	Hiding stale client hR9brlEET25o - in known stale clients list
+1771160016010	Sync.Engine.Clients	INFO	Hiding stale client hR9brlEET25o with age 6282793.220000029
+1771160016010	Sync.Engine.Clients	INFO	Hiding stale client n9GKUmfT-Ulh - in known stale clients list
+1771160016010	Sync.Engine.Clients	INFO	Hiding stale client n9GKUmfT-Ulh with age 6282793.220000029
+1771160016010	Sync.Engine.Clients	INFO	Hiding stale client upwCnSYthzoa - in known stale clients list
+1771160016011	Sync.Engine.Clients	INFO	Uploading 1 outgoing records
+1771160016011	FirefoxAccounts	TRACE	Getting command keys: https://identity.mozilla.com/cmd/open-uri
+1771160016011	FirefoxAccounts	TRACE	Getting command keys: https://identity.mozilla.com/cmd/close-uri/v1
+1771160016012	Sync.Engine.Clients	INFO	Posting 1 records of 530 bytes with batch=true
+1771160016013	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1771160016014	Sync.Collection	DEBUG	POST Length: 530
+1771160016370	Sync.Collection	DEBUG	POST success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/273673113/storage/clients?batch=true&commit=true
+1771160016373	FirefoxAccounts	TRACE	CommandQueue observed topic=weave:engine:sync:finish, data=clients, subject=null
+1771160016373	Sync.SyncScheduler	DEBUG	Client count: 0 -> 4
+1771160016374	Sync.Synchronizer	INFO	Updating enabled engines: 4 clients.
+1771160016376	Sync.Synchronizer	INFO	Syncing all enabled engines.
+1771160016377	Sync.Engine.Prefs	INFO	Records: 0 applied, 0 successfully, 0 failed to apply, 0 newly failed to apply, 0 reconciled.
+1771160016377	Sync.Engine.Prefs	INFO	Uploading 0 outgoing records
+1771160016378	FirefoxAccounts	TRACE	CommandQueue observed topic=weave:engine:sync:finish, data=prefs, subject=null
+1771160016412	Sync.Engine.Passwords	INFO	Records: 0 applied, 0 successfully, 0 failed to apply, 0 newly failed to apply, 0 reconciled.
+1771160016413	Sync.Engine.Passwords	INFO	Uploading 0 outgoing records
+1771160016413	FirefoxAccounts	TRACE	CommandQueue observed topic=weave:engine:sync:finish, data=passwords, subject=null
+1771160016418	Sync.Engine.Tabs	INFO	update_local_state has 7 tab entries
+1771160016418	FirefoxAccounts	TRACE	Getting command keys: https://identity.mozilla.com/cmd/open-uri
+1771160016418	FirefoxAccounts	TRACE	Getting command keys: https://identity.mozilla.com/cmd/close-uri/v1
+1771160016419	Sync.Engine.Tabs	DEBUG	Updating last sync to 0
+1771160016426	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1771160017784	Sync.Engine.Tabs.Tracker	DEBUG	Detected a tab change: scheduling a quick-write in 5000ms
+1771160017952	Sync.SyncScheduler	DEBUG	Next sync in 90000 ms. (why=schedule)
+1771160018153	Sync.Engine.Tabs.Tracker	DEBUG	Detected a tab change, but a quick-write is already scheduled
+1771160018162	Sync.Engine.Tabs.Tracker	DEBUG	Detected a tab change, but a quick-write is already scheduled
+1771160018172	Sync.Engine.Tabs.Tracker	DEBUG	Detected a tab change, but a quick-write is already scheduled
+1771160022800	Sync.Engine.Tabs	INFO	Can't do a quick-write as another tab sync is in progress
+1771160022942	Sync.Engine.Tabs.Tracker	DEBUG	Detected a tab change: scheduling a quick-write in 5000ms
+1771160024202	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/273673113/storage/tabs?full=1&limit=1000
+1771160024218	Sync.Engine.Tabs	INFO	inserting tab for device 2tpvP7p4eNC-, last modified at 1760189568960
+1771160024218	Sync.Engine.Tabs	INFO	inserting tab for device 3b6Vw6IKOy9m, last modified at 1763034799030
+1771160024218	Sync.Engine.Tabs	INFO	inserting tab for device 5hBPUwJmGvLJ, last modified at 1758971996420
+1771160024218	Sync.Engine.Tabs	INFO	inserting tab for device 7QRZiTy_g-aX, last modified at 1760490105110
+1771160024219	Sync.Engine.Tabs	INFO	inserting tab for device 8Izx3PL2E2UX, last modified at 1765636245520
+1771160024219	Sync.Engine.Tabs	INFO	inserting tab for device 9VoPayn1ywgY, last modified at 1760874173330
+1771160024219	Sync.Engine.Tabs	INFO	inserting tab for device CpAULlvjECiI, last modified at 1759244321440
+1771160024219	Sync.Engine.Tabs	INFO	inserting tab for device DyHZnlzNH9HT, last modified at 1757515602840
+1771160024219	Sync.Engine.Tabs	INFO	inserting tab for device HcXwAO5JL0me, last modified at 1765638756460
+1771160024220	Sync.Engine.Tabs	INFO	inserting tab for device PFNtYdAyacan, last modified at 1765618275640
+1771160024220	Sync.Engine.Tabs	INFO	inserting tab for device Wu6jArBBom3m, last modified at 1759255489220
+1771160024220	Sync.Engine.Tabs	INFO	inserting tab for device Yp9haWqYL2Af, last modified at 1770305521290
+1771160024220	Sync.Engine.Tabs	INFO	inserting tab for device Z35UpBJWSdqW, last modified at 1757502156720
+1771160024220	Sync.Engine.Tabs	INFO	inserting tab for device c38833e476b1a4a2df31397a55b03857, last modified at 1769758385250
+1771160024220	Sync.Engine.Tabs	INFO	inserting tab for device eCcnK-GlVSiX, last modified at 1758889999200
+1771160024220	Sync.Engine.Tabs	INFO	inserting tab for device hR9brlEET25o, last modified at 1759307719650
+1771160024221	Sync.Engine.Tabs	INFO	inserting tab for device n9GKUmfT-Ulh, last modified at 1759229425590
+1771160024221	Sync.Engine.Tabs	INFO	inserting tab for device upwCnSYthzoa, last modified at 1758958978060
+1771160024221	Sync.Engine.Tabs	INFO	inserting tab for device wHjIvOUOhF9H, last modified at 1771099802240
+1771160024224	Sync.Engine.Tabs	INFO	deleted 0 pending tab closures because they were not in the new tabs
+1771160024224	Sync.Engine.Tabs	INFO	deleted 0 records because they timed out
+1771160024225	Sync.Engine.Tabs	DEBUG	Updating last sync to 1771120112.51
+1771160024227	Sync.Engine.Tabs	INFO	Records: 20 applied, 20 successfully, 0 failed to apply, 0 newly failed to apply, 0 reconciled.
+1771160024228	Sync.Engine.Tabs	INFO	prepare_local_tabs_for_upload found 7 tabs
+1771160024229	Sync.Engine.Tabs	INFO	Uploading 1 outgoing records
+1771160024231	Sync.Engine.Tabs	INFO	Posting 1 records of 3415 bytes with batch=true
+1771160024232	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1771160024233	Sync.Collection	DEBUG	POST Length: 3415
+1771160025116	Sync.Collection	DEBUG	POST success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/273673113/storage/tabs?batch=true&commit=true
+1771160025116	Sync.Engine.Tabs	INFO	sync uploaded 1 records
+1771160025117	Sync.Engine.Tabs	DEBUG	Updating last sync to 1771160024.45
+1771160025123	Sync.Engine.Tabs	DEBUG	Updating last sync to 1771160024.45
+1771160025127	FirefoxAccounts	TRACE	CommandQueue observed topic=weave:engine:sync:finish, data=tabs, subject=null
+1771160025132	Sync.Engine.Bookmarks	DEBUG	Checking if server sync ID W55dSGhYl3iO matches existing
+1771160025160	Sync.Engine.Bookmarks	INFO	Records: 0 applied, 0 successfully, 0 failed to apply, 0 newly failed to apply, 0 reconciled.
+1771160025161	Sync.Engine.Bookmarks.Mirror	DEBUG	Merging bookmarks in Rust
+1771160025165	Sync.Engine.Bookmarks.Mirror	DEBUG	Merging bookmarks in Rust took 3.835ms
+1771160025165	Sync.Engine.Bookmarks.Mirror	DEBUG	No changes detected in both mirror and Places
+1771160025165	Sync.Engine.Bookmarks	INFO	Uploading 0 outgoing records
+1771160025167	Sync.Engine.Bookmarks.BookmarkSyncUtils	DEBUG	pushChanges: Processed change records: {"weak":0,"skipped":0,"updated":0}
+1771160025167	Sync.Engine.Addons	DEBUG	Refreshing reconciler state
+1771160025167	Sync.AddonsReconciler	INFO	Refreshing global state from AddonManager.
+1771160025168	Sync.AddonsReconciler	DEBUG	Rectifying state for addon Data Leak Blocker (version=144.0.0, id=data-leak-blocker@mozilla.com)
+1771160025168	Sync.AddonsReconciler	DEBUG	Rectifying state for addon Form Autofill (version=1.0.1, id=formautofill@mozilla.org)
+1771160025168	Sync.AddonsReconciler	DEBUG	Rectifying state for addon IPP Activator (version=0.1, id=ipp-activator@mozilla.com)
+1771160025169	Sync.AddonsReconciler	DEBUG	Rectifying state for addon New Tab (version=147.1.0, id=newtab@mozilla.org)
+1771160025169	Sync.AddonsReconciler	DEBUG	Rectifying state for addon Picture-In-Picture (version=1.0.0, id=pictureinpicture@mozilla.org)
+1771160025169	Sync.AddonsReconciler	DEBUG	Rectifying state for addon Add-ons Search Detection (version=3.0.0, id=addons-search-detection@mozilla.com)
+1771160025169	Sync.AddonsReconciler	DEBUG	Rectifying state for addon Web Compatibility Interventions (version=147.11.0, id=webcompat@mozilla.org)
+1771160025169	Sync.AddonsReconciler	DEBUG	Rectifying state for addon System theme — auto (version=1.4.2, id=default-theme@mozilla.org)
+1771160025169	Sync.AddonsReconciler	DEBUG	Rectifying state for addon Light (version=1.3.4, id=firefox-compact-light@mozilla.org)
+1771160025169	Sync.AddonsReconciler	DEBUG	Rectifying state for addon Dark (version=1.3.4, id=firefox-compact-dark@mozilla.org)
+1771160025169	Sync.AddonsReconciler	DEBUG	Rectifying state for addon Firefox Alpenglow (version=1.5.1, id=firefox-alpenglow@mozilla.org)
+1771160025170	Sync.AddonsReconciler	DEBUG	Rectifying state for addon Bitwarden Password Manager (version=2025.12.1, id={446900e4-71c2-419f-a6a7-df9c091e268b})
+1771160025170	Sync.AddonsReconciler	DEBUG	Rectifying state for addon AdGuard AdBlocker (version=5.2.800.2, id=adguardadblocker@adguard.com)
+1771160025170	Sync.AddonsReconciler	DEBUG	Rectifying state for addon Privacy Badger (version=2025.12.9, id=jid1-MnnxcxisBPnSXQ@jetpack)
+1771160025170	Sync.AddonsReconciler	DEBUG	Rectifying state for addon KeePassXC-Browser (version=1.9.11, id=keepassxc-browser@keepassxc.org)
+1771160025170	Sync.AddonsReconciler	DEBUG	Rectifying state for addon OpenH264 Video Codec provided by Cisco Systems, Inc. (version=2.6.0, id=gmp-gmpopenh264)
+1771160025170	Sync.AddonsReconciler	DEBUG	Rectifying state for addon Widevine Content Decryption Module provided by Google Inc. (version=4.10.2934.0, id=gmp-widevinecdm)
+1771160025188	Sync.AddonsReconciler	INFO	Saving reconciler state to file: addonsreconciler
+1771160025192	Sync.Engine.Addons	INFO	Records: 0 applied, 0 successfully, 0 failed to apply, 0 newly failed to apply, 0 reconciled.
+1771160025192	Sync.Engine.Addons	INFO	Uploading 0 outgoing records
+1771160025193	Sync.Engine.CreditCards	DEBUG	First sync, uploading all items
+1771160025193	Sync.Engine.CreditCards	INFO	Records: 0 applied, 0 successfully, 0 failed to apply, 0 newly failed to apply, 0 reconciled.
+1771160025193	Sync.Engine.CreditCards	INFO	Uploading 0 outgoing records
+1771160025194	Sync.Engine.Forms	INFO	Records: 0 applied, 0 successfully, 0 failed to apply, 0 newly failed to apply, 0 reconciled.
+1771160025194	Sync.Engine.Forms	INFO	Uploading 1 outgoing records
+1771160025197	Sync.Engine.Forms	INFO	Posting 1 records of 298 bytes with batch=true
+1771160025197	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1771160025198	Sync.Collection	DEBUG	POST Length: 298
+1771160025560	Sync.Collection	DEBUG	POST success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/273673113/storage/forms?batch=true&commit=true
+1771160025562	Sync.Engine.History	DEBUG	Checking if server sync ID SsXXfy-EKlbA matches existing
+1771160025566	Sync.Engine.History	INFO	Records: 0 applied, 0 successfully, 0 failed to apply, 0 newly failed to apply, 0 reconciled.
+1771160025567	Sync.Engine.History	INFO	Uploading 7 outgoing records
+1771160025580	Sync.Engine.History	INFO	Posting 7 records of 4427 bytes with batch=true
+1771160025580	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1771160025581	Sync.Collection	DEBUG	POST Length: 4427
+1771160025947	FirefoxAccounts	INFO	checking if the command queue is empty now we are idle
+1771160025947	FirefoxAccounts	TRACE	flushQueue total queued items: 0
+1771160025948	FirefoxAccounts	INFO	No new close-tab timer needed
+1771160025948	FirefoxAccounts	INFO	pending command check had no commands
+1771160026301	Sync.Collection	DEBUG	POST success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/273673113/storage/history?batch=true&commit=true
+1771160026304	Sync.Engine.Extension-Storage	DEBUG	Initializing sync temp tables
+1771160026306	Sync.Engine.Extension-Storage	INFO	Records: 0 applied, 0 successfully, 0 failed to apply, 0 newly failed to apply, 0 reconciled.
+1771160026307	Sync.Engine.Extension-Storage	DEBUG	get_outgoing found 0 items
+1771160026307	Sync.Engine.Extension-Storage	INFO	Uploading 0 outgoing records
+1771160026307	Sync.Engine.Extension-Storage	DEBUG	Initializing sync temp tables
+1771160026308	Sync.Doctor	INFO	Skipping check of prefs - disabled via preferences
+1771160026308	Sync.Doctor	INFO	Skipping check of passwords - disabled via preferences
+1771160026308	Sync.Doctor	INFO	Skipping check of tabs - disabled via preferences
+1771160026308	Sync.Doctor	INFO	Skipping check of bookmarks - disabled via preferences
+1771160026309	Sync.Doctor	INFO	Skipping check of addons - disabled via preferences
+1771160026309	Sync.Doctor	INFO	Skipping check of creditcards - disabled via preferences
+1771160026309	Sync.Doctor	INFO	Skipping check of forms - disabled via preferences
+1771160026309	Sync.Doctor	INFO	Skipping check of history - disabled via preferences
+1771160026309	Sync.Doctor	INFO	Skipping check of extension-storage - disabled via preferences
+1771160026309	Sync.Doctor	INFO	Skipping validation: no engines qualify
+1771160026309	Sync.Status	DEBUG	Status.sync: success.sync => success.sync
+1771160026309	Sync.Status	DEBUG	Status.service: success.status_ok => success.status_ok
+1771160026310	Sync.Synchronizer	INFO	Sync completed at 2026-02-15 15:53:46 after 14.33 secs.
+1771160026310	Sync.Declined	DEBUG	Handling remote declined: []
+1771160026310	Sync.Declined	DEBUG	Handling local declined: []
+1771160026310	Sync.Declined	DEBUG	Declined changed? false
+1771160026311	Sync.Service	INFO	No change to declined engines. Not reuploading meta/global.
+1771160026312	Sync.SyncScheduler	DEBUG	Next sync in 600000 ms. (why=schedule)

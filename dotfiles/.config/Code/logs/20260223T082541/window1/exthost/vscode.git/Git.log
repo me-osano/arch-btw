@@ -1,0 +1,149 @@
+2026-02-23 08:25:52.353 [info] [main] Log level: Info
+2026-02-23 08:25:52.353 [info] [main] Validating found git in: "git"
+2026-02-23 08:25:52.353 [info] [main] Using git "2.53.0" from "git"
+2026-02-23 08:25:52.353 [info] [Model][doInitialScan] Initial repository scan started
+2026-02-23 08:25:52.353 [info] > git rev-parse --show-toplevel [28ms]
+2026-02-23 08:25:52.353 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-02-23 08:25:52.353 [info] > git rev-parse --show-toplevel [11ms]
+2026-02-23 08:25:52.353 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-02-23 08:25:52.353 [info] > git rev-parse --show-toplevel [4ms]
+2026-02-23 08:25:52.353 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-02-23 08:25:52.353 [info] > git rev-parse --show-toplevel [13ms]
+2026-02-23 08:25:52.353 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-02-23 08:25:52.353 [info] > git rev-parse --show-toplevel [8ms]
+2026-02-23 08:25:52.353 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-02-23 08:25:52.353 [info] [Model][doInitialScan] Initial repository scan completed - repositories (0), closed repositories (0), parent repositories (0), unsafe repositories (0)
+2026-02-23 08:25:54.826 [info] > git rev-parse --show-toplevel [4ms]
+2026-02-23 08:25:54.826 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-02-23 08:25:54.994 [info] > git rev-parse --show-toplevel [74ms]
+2026-02-23 08:25:54.994 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-02-23 08:25:55.052 [info] > git rev-parse --show-toplevel [16ms]
+2026-02-23 08:25:55.052 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-02-23 08:25:55.087 [info] > git rev-parse --show-toplevel [4ms]
+2026-02-23 08:25:55.088 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-02-23 08:26:03.508 [info] [main] Log level: Info
+2026-02-23 08:26:03.509 [info] [main] Validating found git in: "git"
+2026-02-23 08:26:03.509 [info] [main] Using git "2.53.0" from "git"
+2026-02-23 08:26:03.509 [info] [Model][doInitialScan] Initial repository scan started
+2026-02-23 08:26:03.509 [info] > git rev-parse --show-toplevel [19ms]
+2026-02-23 08:26:03.551 [info] > git rev-parse --git-dir --git-common-dir --show-superproject-working-tree [14ms]
+2026-02-23 08:26:03.637 [info] [Model][openRepository] Opened repository (path): /home/enosh/Projects/noctalia-shell
+2026-02-23 08:26:03.637 [info] [Model][openRepository] Opened repository (real path): /home/enosh/Projects/noctalia-shell
+2026-02-23 08:26:03.637 [info] [Model][openRepository] Opened repository (kind): repository
+2026-02-23 08:26:03.772 [info] > git rev-parse --show-toplevel [85ms]
+2026-02-23 08:26:03.774 [info] > git config --get commit.template [107ms]
+2026-02-23 08:26:03.927 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [82ms]
+2026-02-23 08:26:03.928 [info] > git rev-parse --show-toplevel [108ms]
+2026-02-23 08:26:04.022 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/home/enosh/Projects/noctalia-shell/.git/refs/remotes/origin/main'
+2026-02-23 08:26:04.051 [info] > git rev-parse --show-toplevel [7ms]
+2026-02-23 08:26:04.052 [info] > git rev-parse refs/remotes/origin/main [30ms]
+2026-02-23 08:26:04.133 [info] > git rev-parse --show-toplevel [9ms]
+2026-02-23 08:26:04.134 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [37ms]
+2026-02-23 08:26:04.159 [info] > git rev-parse --show-toplevel [3ms]
+2026-02-23 08:26:04.184 [info] > git rev-parse --show-toplevel [3ms]
+2026-02-23 08:26:04.210 [info] > git rev-parse --show-toplevel [5ms]
+2026-02-23 08:26:04.233 [info] > git rev-parse --show-toplevel [4ms]
+2026-02-23 08:26:04.256 [info] > git rev-parse --show-toplevel [3ms]
+2026-02-23 08:26:04.281 [info] > git rev-parse --show-toplevel [5ms]
+2026-02-23 08:26:04.288 [info] [Model][doInitialScan] Initial repository scan completed - repositories (1), closed repositories (0), parent repositories (0), unsafe repositories (0)
+2026-02-23 08:26:04.373 [info] > git status -z -uall [301ms]
+2026-02-23 08:26:04.471 [info] > git check-ignore -v -z --stdin [19ms]
+2026-02-23 08:26:04.474 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [45ms]
+2026-02-23 08:26:04.502 [info] > git config --get commit.template [32ms]
+2026-02-23 08:26:04.505 [info] > git config --get --local branch.main.vscode-merge-base [6ms]
+2026-02-23 08:26:04.505 [warning] [Git][config] git config failed: Failed to execute git
+2026-02-23 08:26:04.542 [info] > git reflog main --grep-reflog=branch: Created from *. [20ms]
+2026-02-23 08:26:04.564 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [24ms]
+2026-02-23 08:26:04.583 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/home/enosh/Projects/noctalia-shell/.git/refs/remotes/origin/main'
+2026-02-23 08:26:04.584 [info] > git symbolic-ref --short refs/remotes/origin/HEAD [22ms]
+2026-02-23 08:26:04.604 [info] > git rev-parse refs/remotes/origin/main [21ms]
+2026-02-23 08:26:04.647 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/origin/main refs/remotes/origin/main [45ms]
+2026-02-23 08:26:04.671 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [27ms]
+2026-02-23 08:26:04.673 [info] > git config --add --local branch.main.vscode-merge-base origin/main [4ms]
+2026-02-23 08:26:04.698 [info] > git status -z -uall [76ms] (cancelled)
+2026-02-23 08:26:04.700 [info] > git config --get commit.template [3ms]
+2026-02-23 08:26:04.722 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [4ms]
+2026-02-23 08:26:04.739 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/home/enosh/Projects/noctalia-shell/.git/refs/remotes/origin/main'
+2026-02-23 08:26:04.753 [info] > git rev-parse refs/remotes/origin/main [14ms]
+2026-02-23 08:26:04.878 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [84ms]
+2026-02-23 08:26:04.905 [info] > git status -z -uall [132ms]
+2026-02-23 08:26:04.963 [info] > git merge-base refs/heads/main refs/remotes/origin/main [26ms]
+2026-02-23 08:26:04.986 [info] > git merge-base refs/heads/main refs/remotes/origin/main [25ms]
+2026-02-23 08:26:05.005 [info] > git diff --raw --numstat --diff-filter=ADMR -z --find-renames=50% c33db6b999a884000e33ec2d018ef9de394bf42a...refs/remotes/origin/main -- [21ms]
+2026-02-23 08:26:05.008 [info] > git diff --raw --numstat --diff-filter=ADMR -z --find-renames=50% c33db6b999a884000e33ec2d018ef9de394bf42a...refs/remotes/origin/main -- [4ms]
+2026-02-23 08:26:10.301 [info] > git check-ignore -v -z --stdin [12ms]
+2026-02-23 08:26:14.403 [info] > git config --get commit.template [25ms]
+2026-02-23 08:26:14.476 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [15ms]
+2026-02-23 08:26:14.499 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/home/enosh/Projects/noctalia-shell/.git/refs/remotes/origin/main'
+2026-02-23 08:26:14.542 [info] > git rev-parse refs/remotes/origin/main [44ms]
+2026-02-23 08:26:14.591 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [9ms]
+2026-02-23 08:26:14.745 [info] > git status -z -uall [183ms]
+2026-02-23 08:26:20.503 [info] > git check-ignore -v -z --stdin [10ms]
+2026-02-23 08:26:20.573 [info] > git show --textconv :Assets/Templates/niri.kdl [28ms]
+2026-02-23 08:26:20.576 [info] > git ls-files --stage -- Assets/Templates/niri.kdl [4ms]
+2026-02-23 08:26:20.602 [info] > git cat-file -s c724a7cffcbfe8563bd3c240f473ad04f8accc3e [5ms]
+2026-02-23 08:26:45.191 [info] > git check-ignore -v -z --stdin [5ms]
+2026-02-23 08:26:45.262 [info] > git show --textconv :Assets/Templates/hyprland.conf [27ms]
+2026-02-23 08:26:45.265 [info] > git ls-files --stage -- Assets/Templates/hyprland.conf [6ms]
+2026-02-23 08:26:45.298 [info] > git cat-file -s ad8d2915bf72f1230fd4e1cf70c778f8de76751b [6ms]
+2026-02-23 08:27:16.990 [info] > git check-ignore -v -z --stdin [4ms]
+2026-02-23 08:27:24.374 [info] > git check-ignore -v -z --stdin [3ms]
+2026-02-23 08:28:04.619 [info] > git check-ignore -v -z --stdin [5ms]
+2026-02-23 08:28:11.845 [info] > git check-ignore -v -z --stdin [5ms]
+2026-02-23 08:28:19.889 [info] > git check-ignore -v -z --stdin [4ms]
+2026-02-23 08:28:24.959 [info] > git check-ignore -v -z --stdin [4ms]
+2026-02-23 08:28:29.058 [info] > git check-ignore -v -z --stdin [4ms]
+2026-02-23 08:28:37.165 [info] > git check-ignore -v -z --stdin [5ms]
+2026-02-23 08:28:41.319 [info] > git check-ignore -v -z --stdin [10ms]
+2026-02-23 08:28:41.412 [info] > git show --textconv :nix/home-module.nix [41ms]
+2026-02-23 08:28:41.417 [info] > git ls-files --stage -- nix/home-module.nix [9ms]
+2026-02-23 08:28:41.450 [info] > git cat-file -s bb68b43ec277d0cd41e0f4ca8825d120a09cadd6 [2ms]
+2026-02-23 08:30:33.330 [info] > git check-ignore -v -z --stdin [3ms]
+2026-02-23 08:30:36.799 [info] > git check-ignore -v -z --stdin [6ms]
+2026-02-23 08:30:37.409 [info] > git show --textconv :README.md [39ms]
+2026-02-23 08:30:37.415 [info] > git ls-files --stage -- README.md [19ms]
+2026-02-23 08:30:37.496 [info] > git cat-file -s c2a3b98b290b6981b17ee46b1f6206aa8c879a81 [54ms]
+2026-02-23 08:30:38.237 [info] > git blame --root --incremental c33db6b999a884000e33ec2d018ef9de394bf42a -- README.md [187ms]
+2026-02-23 08:30:42.344 [info] > git check-ignore -v -z --stdin [9ms]
+2026-02-23 08:30:42.490 [info] > git show --textconv :Assets/Translations/de.json [27ms]
+2026-02-23 08:30:42.494 [info] > git ls-files --stage -- Assets/Translations/de.json [7ms]
+2026-02-23 08:30:42.521 [info] > git cat-file -s 67b84bd2e14bf6eb91d9f483cc7ec2dc641891d9 [5ms]
+2026-02-23 08:30:43.121 [info] > git blame --root --incremental c33db6b999a884000e33ec2d018ef9de394bf42a -- Assets/Translations/de.json [488ms]
+2026-02-23 08:30:52.433 [info] > git check-ignore -v -z --stdin [3ms]
+2026-02-23 08:30:55.621 [info] > git check-ignore -v -z --stdin [7ms]
+2026-02-23 08:30:55.682 [info] > git show --textconv :Commons/IconsTabler.qml [34ms]
+2026-02-23 08:30:55.682 [info] > git ls-files --stage -- Commons/IconsTabler.qml [9ms]
+2026-02-23 08:30:55.709 [info] > git cat-file -s f0a9226ad3c9ed036ae73b9f308c4fbb97afe2c1 [5ms]
+2026-02-23 08:30:55.915 [info] > git blame --root --incremental c33db6b999a884000e33ec2d018ef9de394bf42a -- Commons/IconsTabler.qml [136ms]
+2026-02-23 08:31:11.469 [info] > git check-ignore -v -z --stdin [2ms]
+2026-02-23 08:31:11.529 [info] > git show --textconv :Commons/Migrations/Migration40.qml [32ms]
+2026-02-23 08:31:11.529 [info] > git ls-files --stage -- Commons/Migrations/Migration40.qml [8ms]
+2026-02-23 08:31:11.558 [info] > git cat-file -s 7cb23995aaaaec9a5badf2998851133203a21c67 [6ms]
+2026-02-23 08:31:11.613 [info] > git blame --root --incremental c33db6b999a884000e33ec2d018ef9de394bf42a -- Commons/Migrations/Migration40.qml [23ms]
+2026-02-23 08:31:20.554 [info] > git check-ignore -v -z --stdin [4ms]
+2026-02-23 08:31:20.627 [info] > git show --textconv :Modules/Background/Overview.qml [33ms]
+2026-02-23 08:31:20.627 [info] > git ls-files --stage -- Modules/Background/Overview.qml [8ms]
+2026-02-23 08:31:20.652 [info] > git cat-file -s 24090afb9d1c6ad720e5c834da6c406782fb9650 [5ms]
+2026-02-23 08:31:20.799 [info] > git check-ignore -v -z --stdin [3ms]
+2026-02-23 08:31:20.896 [info] > git blame --root --incremental c33db6b999a884000e33ec2d018ef9de394bf42a -- Modules/Background/Overview.qml [142ms]
+2026-02-23 08:31:45.810 [info] > git check-ignore -v -z --stdin [7ms]
+2026-02-23 08:31:45.861 [info] > git show --textconv :Services/Compositor/CompositorService.qml [24ms]
+2026-02-23 08:31:45.864 [info] > git ls-files --stage -- Services/Compositor/CompositorService.qml [6ms]
+2026-02-23 08:31:45.889 [info] > git cat-file -s 441d58aa574f7c854a9a2f487153f8fb440f1778 [4ms]
+2026-02-23 08:31:46.137 [info] > git blame --root --incremental c33db6b999a884000e33ec2d018ef9de394bf42a -- Services/Compositor/CompositorService.qml [112ms]
+2026-02-23 08:31:48.034 [info] > git check-ignore -v -z --stdin [3ms]
+2026-02-23 08:31:55.645 [info] > git check-ignore -v -z --stdin [4ms]
+2026-02-23 08:31:55.722 [info] > git show --textconv :Services/Compositor/NiriService.qml [38ms]
+2026-02-23 08:31:55.726 [info] > git ls-files --stage -- Services/Compositor/NiriService.qml [6ms]
+2026-02-23 08:31:55.752 [info] > git cat-file -s b11a3b3d3327e1ba06215cb02e6978aa1ae43b3f [3ms]
+2026-02-23 08:31:55.967 [info] > git blame --root --incremental c33db6b999a884000e33ec2d018ef9de394bf42a -- Services/Compositor/NiriService.qml [89ms]
+2026-02-23 08:32:08.859 [info] > git check-ignore -v -z --stdin [5ms]

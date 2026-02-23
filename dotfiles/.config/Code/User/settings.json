@@ -1,0 +1,5 @@
+{ "workbench.colorTheme": "Nord",
+"update.mode": "none",
+"chat.viewSessions.orientation": "stacked",
+"files.autoSave": "afterDelay"
+}

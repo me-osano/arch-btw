@@ -1,0 +1,55 @@
+2026-02-20 23:29:46.359 [info] Extension host with pid 2505 started
+2026-02-20 23:29:46.359 [info] Skipping acquiring lock for /home/enosh/.config/Code/User/workspaceStorage/531f32711dfe9b1c087fbd0f96c64d81.
+2026-02-20 23:29:46.849 [info] ExtensionService#_doActivateExtension vscode.github-authentication, startup: false, activationEvent: 'onAuthenticationRequest:github'
+2026-02-20 23:29:46.934 [info] ExtensionService#_doActivateExtension vscode.emmet, startup: false, activationEvent: 'onLanguage'
+2026-02-20 23:29:46.977 [info] ExtensionService#_doActivateExtension GitHub.copilot-chat, startup: false, activationEvent: 'onChatSession:claude-code'
+2026-02-20 23:29:49.555 [info] ExtensionService#_doActivateExtension vscode.git-base, startup: true, activationEvent: '*', root cause: vscode.git
+2026-02-20 23:29:49.931 [info] ExtensionService#_doActivateExtension vscode.terminal-suggest, startup: false, activationEvent: 'onTerminalShellIntegration:*'
+2026-02-20 23:29:50.084 [info] ExtensionService#_doActivateExtension vscode.microsoft-authentication, startup: false, activationEvent: 'onAuthenticationRequest:microsoft'
+2026-02-20 23:29:50.208 [info] ExtensionService#_doActivateExtension vscode.git, startup: true, activationEvent: '*'
+2026-02-20 23:29:50.322 [info] ExtensionService#_doActivateExtension vscode.github, startup: true, activationEvent: '*'
+2026-02-20 23:29:50.664 [info] Eager extensions activated
+2026-02-20 23:29:50.771 [info] ExtensionService#_doActivateExtension vscode.debug-auto-launch, startup: false, activationEvent: 'onStartupFinished'
+2026-02-20 23:29:50.778 [info] ExtensionService#_doActivateExtension vscode.merge-conflict, startup: false, activationEvent: 'onStartupFinished'
+2026-02-20 23:29:50.818 [info] ExtensionService#_doActivateExtension Catppuccin.catppuccin-vsc, startup: false, activationEvent: 'onStartupFinished'
+2026-02-20 23:29:59.624 [error] Error: Failed to get copilot token. reason: RequestFailed
+	at WG._authShowWarnings (/home/enosh/.vscode/extensions/github.copilot-chat-0.37.5/dist/extension.js:1596:18705)
+	at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+	at async WG.getCopilotToken (/home/enosh/.vscode/extensions/github.copilot-chat-0.37.5/dist/extension.js:1596:16226)
+	at async Zte.getCopilotToken (/home/enosh/.vscode/extensions/github.copilot-chat-0.37.5/dist/extension.js:1125:6438)
+	at async CK.updateCachedToken (/home/enosh/.vscode/extensions/github.copilot-chat-0.37.5/dist/extension.js:2427:8713)
+2026-02-20 23:29:59.627 [error] Error: Failed to get copilot token. reason: RequestFailed
+	at WG._authShowWarnings (/home/enosh/.vscode/extensions/github.copilot-chat-0.37.5/dist/extension.js:1596:18705)
+	at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+	at async WG.getCopilotToken (/home/enosh/.vscode/extensions/github.copilot-chat-0.37.5/dist/extension.js:1596:16226)
+	at async Zte.getCopilotToken (/home/enosh/.vscode/extensions/github.copilot-chat-0.37.5/dist/extension.js:1125:6438)
+	at async VC._fetchModels (/home/enosh/.vscode/extensions/github.copilot-chat-0.37.5/dist/extension.js:6097:4429)
+2026-02-20 23:30:10.585 [info] Extension host terminating: renderer closed the MessagePort
+2026-02-20 23:30:10.631 [info] Extension host with pid 2505 exiting with code 0
+2026-02-20 23:30:12.948 [info] Extension host with pid 2938 started
+2026-02-20 23:30:12.948 [info] Skipping acquiring lock for /home/enosh/.config/Code/User/workspaceStorage/17a3ee77b0ab84f1ec3520ae3cfef50e.
+2026-02-20 23:30:13.084 [info] ExtensionService#_doActivateExtension vscode.github-authentication, startup: false, activationEvent: 'onAuthenticationRequest:github'
+2026-02-20 23:30:13.166 [info] ExtensionService#_doActivateExtension vscode.emmet, startup: false, activationEvent: 'onLanguage'
+2026-02-20 23:30:13.201 [info] ExtensionService#_doActivateExtension GitHub.copilot-chat, startup: false, activationEvent: 'onChatSession:claude-code'
+2026-02-20 23:30:15.576 [info] ExtensionService#_doActivateExtension vscode.git-base, startup: true, activationEvent: '*', root cause: vscode.git
+2026-02-20 23:30:15.848 [info] ExtensionService#_doActivateExtension vscode.microsoft-authentication, startup: false, activationEvent: 'onAuthenticationRequest:microsoft'
+2026-02-20 23:30:15.935 [info] ExtensionService#_doActivateExtension vscode.git, startup: true, activationEvent: '*'
+2026-02-20 23:30:16.026 [info] ExtensionService#_doActivateExtension vscode.github, startup: true, activationEvent: '*'
+2026-02-20 23:30:16.373 [info] Eager extensions activated
+2026-02-20 23:30:16.377 [info] ExtensionService#_doActivateExtension vscode.debug-auto-launch, startup: false, activationEvent: 'onStartupFinished'
+2026-02-20 23:30:16.381 [info] ExtensionService#_doActivateExtension vscode.merge-conflict, startup: false, activationEvent: 'onStartupFinished'
+2026-02-20 23:30:16.413 [info] ExtensionService#_doActivateExtension Catppuccin.catppuccin-vsc, startup: false, activationEvent: 'onStartupFinished'
+2026-02-20 23:30:38.580 [error] Error: Failed to get copilot token. reason: RequestFailed
+	at WG._authShowWarnings (/home/enosh/.vscode/extensions/github.copilot-chat-0.37.5/dist/extension.js:1596:18705)
+	at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+	at async WG.getCopilotToken (/home/enosh/.vscode/extensions/github.copilot-chat-0.37.5/dist/extension.js:1596:16226)
+	at async Zte.getCopilotToken (/home/enosh/.vscode/extensions/github.copilot-chat-0.37.5/dist/extension.js:1125:6438)
+	at async CK.updateCachedToken (/home/enosh/.vscode/extensions/github.copilot-chat-0.37.5/dist/extension.js:2427:8713)
+2026-02-20 23:30:38.582 [error] Error: Failed to get copilot token. reason: RequestFailed
+	at WG._authShowWarnings (/home/enosh/.vscode/extensions/github.copilot-chat-0.37.5/dist/extension.js:1596:18705)
+	at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+	at async WG.getCopilotToken (/home/enosh/.vscode/extensions/github.copilot-chat-0.37.5/dist/extension.js:1596:16226)
+	at async Zte.getCopilotToken (/home/enosh/.vscode/extensions/github.copilot-chat-0.37.5/dist/extension.js:1125:6438)
+	at async VC._fetchModels (/home/enosh/.vscode/extensions/github.copilot-chat-0.37.5/dist/extension.js:6097:4429)
+2026-02-20 23:49:35.179 [info] Extension host terminating: renderer closed the MessagePort
+2026-02-20 23:49:35.351 [info] Extension host with pid 2938 exiting with code 0

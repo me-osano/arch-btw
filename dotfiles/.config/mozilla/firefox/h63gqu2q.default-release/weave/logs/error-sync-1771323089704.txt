@@ -1,0 +1,15 @@
+1771322488978	Sync.SyncScheduler	DEBUG	Next sync in 600000 ms. (why=schedule)
+1771323089430	Sync.Service	DEBUG	User-Agent: Firefox/147.0.3 (Linux x86_64) FxSync/1.149.0.20260210080434.desktop
+1771323089430	Sync.Service	INFO	Starting sync at 2026-02-17 13:11:29 in browser session mDOvv-Yhntm-
+1771323089430	Sync.SyncScheduler	DEBUG	Clearing sync triggers and the global score.
+1771323089433	Sync.Status	INFO	Resetting Status.
+1771323089433	Sync.Status	DEBUG	Status.service: success.status_ok => success.status_ok
+1771323089434	FirefoxAccounts	DEBUG	FxAccountsProfileClient: Requested profile
+1771323089434	FirefoxAccounts	DEBUG	getOAuthToken enter
+1771323089434	FirefoxAccounts	TRACE	getCachedToken returning cached token
+1771323089434	FirefoxAccounts	DEBUG	getOAuthToken returning a cached token
+1771323089434	Services.Common.RESTRequest	DEBUG	GET request to https://profile.accounts.firefox.com/v1/profile
+1771323089698	Sync.Resource	WARN	GET request to https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/273673113/info/collections failed: [Exception... "<no message>"  nsresult: "0x805a1ff3 (<unknown>)"  location: "<unknown>"  data: no] No traceback available
+1771323089698	Sync.ErrorHandler	ERROR	Sync encountered an error: [Exception... "<no message>"  nsresult: "0x805a1ff3 (<unknown>)"  location: "<unknown>"  data: no] No traceback available
+1771323089699	Sync.SyncScheduler	DEBUG	Next sync in 600000 ms. (why=reschedule)
+1771323089703	Sync.Service	DEBUG	Exception calling anonymous function: [Exception... "<no message>"  nsresult: "0x805a1ff3 (<unknown>)"  location: "<unknown>"  data: no] No traceback available

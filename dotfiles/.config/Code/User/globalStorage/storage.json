@@ -1,0 +1,94 @@
+{
+    "telemetry.sqmId": "",
+    "telemetry.machineId": "58a6c5aba3642d5416f09cd05a11d43ce6065f51aff887a69e39ae2428ea9d27",
+    "telemetry.devDeviceId": "76cbe825-9620-4680-8fac-5a0ead42402e",
+    "backupWorkspaces": {
+        "workspaces": [],
+        "folders": [
+            {
+                "folderUri": "file:///home/enosh/Projects/nixos-btw"
+            },
+            {
+                "folderUri": "file:///home/enosh/Projects/noctalia-shell"
+            }
+        ],
+        "emptyWindows": []
+    },
+    "windowControlHeight": 35,
+    "profileAssociations": {
+        "workspaces": {
+            "file:///home/enosh/Projects/misty": "__default__profile__",
+            "file:///home/enosh/Projects/nixos-btw": "__default__profile__",
+            "file:///home/enosh/Projects/mistletoe-mini": "__default__profile__",
+            "file:///home/enosh/Projects/noctalia-shell": "__default__profile__"
+        },
+        "emptyWindows": {}
+    },
+    "windowsState": {
+        "lastActiveWindow": {
+            "folder": "file:///home/enosh/Projects/noctalia-shell",
+            "backupPath": "/home/enosh/.config/Code/Backups/5a35a4e51ca54d92580958d3cf7ce98e",
+            "uiState": {
+                "mode": 1,
+                "x": 0,
+                "y": 0,
+                "width": 1912,
+                "height": 1046
+            }
+        },
+        "openedWindows": []
+    },
+    "theme": "vs-dark",
+    "themeBackground": "#2e3440",
+    "windowSplash": {
+        "zoomLevel": 0,
+        "baseTheme": "vs-dark",
+        "colorInfo": {
+            "foreground": "#d8dee9",
+            "background": "#2e3440",
+            "editorBackground": "#2e3440",
+            "titleBarBackground": "#2e3440",
+            "titleBarBorder": "rgba(46, 52, 64, 0)",
+            "activityBarBackground": "#2e3440",
+            "sideBarBackground": "#2e3440",
+            "sideBarBorder": "#3b4252",
+            "statusBarBackground": "#3b4252",
+            "statusBarBorder": "rgba(59, 66, 82, 0)",
+            "statusBarNoFolderBackground": "#3b4252"
+        },
+        "layoutInfo": {
+            "sideBarSide": "left",
+            "editorPartMinWidth": 220,
+            "titleBarHeight": 35,
+            "activityBarWidth": 48,
+            "sideBarWidth": 220,
+            "auxiliaryBarWidth": 0,
+            "statusBarHeight": 22,
+            "windowBorder": false
+        }
+    },
+    "windowSplashWorkspaceOverride": {
+        "layoutInfo": {
+            "sideBarWidth": 220,
+            "auxiliaryBarWidth": 464,
+            "workspaces": {
+                "531f32711dfe9b1c087fbd0f96c64d81": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": false
+                },
+                "17a3ee77b0ab84f1ec3520ae3cfef50e": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": false
+                },
+                "8031344e90d363accfc49bc8d552c8f4": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": true
+                },
+                "1f3e4bd3400738b7c8ea2bfd07a8724a": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": false
+                }
+            }
+        }
+    }
+}

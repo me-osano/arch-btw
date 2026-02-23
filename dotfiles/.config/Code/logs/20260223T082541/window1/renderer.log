@@ -1,0 +1,50 @@
+2026-02-23 08:25:44.878 [info] Started local extension host with pid 4086.
+2026-02-23 08:25:49.783 [info] MCP Registry configured: https://api.mcp.github.com
+2026-02-23 08:25:50.042 [info] Settings Sync: Account status changed from uninitialized to unavailable
+2026-02-23 08:25:50.243 [info] Extension host (LocalProcess pid: 4086) is unresponsive.
+2026-02-23 08:25:50.347 [error] [Extension Host] (node:4086) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+(Use `exe --trace-deprecation ...` to show where the warning was created)
+2026-02-23 08:25:50.351 [error] [Extension Host] (node:4086) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+2026-02-23 08:25:50.357 [info] Extension host (LocalProcess pid: 4086) is responsive.
+2026-02-23 08:25:51.578 [info] [perf] Render performance baseline is 67ms
+2026-02-23 08:25:54.724 [warning] Failed to fetch chat participant registry Failed to fetch
+2026-02-23 08:25:54.737 [error] [DefaultAccount] request: error TypeError: Failed to fetch https://api.github.com/copilot_internal/user
+2026-02-23 08:25:54.742 [error] [DefaultAccount] request: error TypeError: Failed to fetch https://api.github.com/copilot_internal/v2/token
+2026-02-23 08:25:55.641 [warning] Failed to update in-progress status for chat session type 'claude-code': Canceled
+2026-02-23 08:25:55.642 [warning] Failed to update in-progress status for chat session type 'claude-code': Canceled
+2026-02-23 08:25:55.643 [warning] Failed to update in-progress status for chat session type 'claude-code': Canceled
+2026-02-23 08:25:55.644 [warning] Failed to update in-progress status for chat session type 'copilotcli': Canceled
+2026-02-23 08:25:55.645 [warning] Failed to update in-progress status for chat session type 'copilotcli': Canceled
+2026-02-23 08:25:55.646 [warning] Failed to update in-progress status for chat session type 'copilot-cloud-agent': Canceled
+2026-02-23 08:25:55.647 [error] Canceled: Canceled
+    at K1 (vscode-file://vscode-app/opt/visual-studio-code/resources/app/out/vs/workbench/workbench.desktop.main.js:7:1281)
+    at vscode-file://vscode-app/opt/visual-studio-code/resources/app/out/vs/workbench/workbench.desktop.main.js:4183:37887
+    at Array.forEach (<anonymous>)
+    at GOt.dispose (vscode-file://vscode-app/opt/visual-studio-code/resources/app/out/vs/workbench/workbench.desktop.main.js:4183:37827)
+    at iFe.dispose (vscode-file://vscode-app/opt/visual-studio-code/resources/app/out/vs/workbench/workbench.desktop.main.js:4183:49484)
+    at NAn.dispose (vscode-file://vscode-app/opt/visual-studio-code/resources/app/out/vs/workbench/workbench.desktop.main.js:4190:7840)
+    at PAn.stopAllInReverse (vscode-file://vscode-app/opt/visual-studio-code/resources/app/out/vs/workbench/workbench.desktop.main.js:4190:7142)
+    at async rRt.xb (vscode-file://vscode-app/opt/visual-studio-code/resources/app/out/vs/workbench/workbench.desktop.main.js:4189:16672) Failed to load custom agents
+2026-02-23 08:25:57.622 [info] Started local extension host with pid 4293.
+2026-02-23 08:26:00.009 [info] MCP Registry configured: https://api.mcp.github.com
+2026-02-23 08:26:00.225 [info] Settings Sync: Account status changed from uninitialized to unavailable
+2026-02-23 08:26:02.275 [info] [perf] Render performance baseline is 46ms
+2026-02-23 08:26:02.451 [error] [Extension Host] (node:4293) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+(Use `exe --trace-deprecation ...` to show where the warning was created)
+2026-02-23 08:26:02.452 [error] [Extension Host] (node:4293) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+2026-02-23 08:26:06.824 [error] [DefaultAccount] request: error TypeError: Failed to fetch https://api.github.com/copilot_internal/v2/token
+2026-02-23 08:26:06.833 [error] [DefaultAccount] request: error TypeError: Failed to fetch https://api.github.com/copilot_internal/user
+2026-02-23 08:26:06.855 [warning] Failed to fetch chat participant registry Failed to fetch
+2026-02-23 08:26:07.179 [error] Error while getting the latest version for the extension arcticicestudio.nord-visual-studio-code from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Failed
+2026-02-23 08:26:07.201 [error] Error while getting the latest version for the extension catppuccin.catppuccin-vsc from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Failed
+2026-02-23 08:26:07.207 [error] Error while getting the latest version for the extension enkia.tokyo-night from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Failed
+2026-02-23 08:26:07.213 [error] Error while getting the latest version for the extension github.copilot-chat from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Failed
+2026-02-23 08:26:07.215 [error] Error while getting the latest version for the extension jdinhlife.gruvbox from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Failed
+2026-02-23 08:26:07.223 [error] [DefaultAccount] request: error TypeError: Failed to fetch https://api.github.com/copilot_internal/user
+2026-02-23 08:26:07.943 [error] [DefaultAccount] request: error TypeError: Failed to fetch https://api.github.com/copilot_internal/v2/token
+2026-02-23 08:26:07.947 [error] [DefaultAccount] request: error TypeError: Failed to fetch https://api.github.com/copilot_internal/user
+2026-02-23 08:26:07.961 [error] Error while getting the latest version for the extension arcticicestudio.nord-visual-studio-code. TypeError: Failed to fetch
+2026-02-23 08:26:07.966 [error] Error while getting the latest version for the extension catppuccin.catppuccin-vsc. TypeError: Failed to fetch
+2026-02-23 08:26:07.975 [error] Error while getting the latest version for the extension enkia.tokyo-night. TypeError: Failed to fetch
+2026-02-23 08:26:07.981 [error] Error while getting the latest version for the extension github.copilot-chat. TypeError: Failed to fetch
+2026-02-23 08:26:07.986 [error] Error while getting the latest version for the extension jdinhlife.gruvbox. TypeError: Failed to fetch

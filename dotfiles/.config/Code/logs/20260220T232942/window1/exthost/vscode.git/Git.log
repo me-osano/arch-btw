@@ -1,0 +1,66 @@
+2026-02-20 23:29:50.618 [info] [main] Log level: Info
+2026-02-20 23:29:50.618 [info] [main] Validating found git in: "git"
+2026-02-20 23:29:50.618 [info] [main] Using git "2.53.0" from "git"
+2026-02-20 23:29:50.618 [info] [Model][doInitialScan] Initial repository scan started
+2026-02-20 23:29:50.618 [info] > git rev-parse --show-toplevel [9ms]
+2026-02-20 23:29:50.618 [info] > git rev-parse --git-dir --git-common-dir --show-superproject-working-tree [13ms]
+2026-02-20 23:29:50.734 [info] [Model][openRepository] Opened repository (path): /home/enosh/Projects/misty
+2026-02-20 23:29:50.734 [info] [Model][openRepository] Opened repository (real path): /home/enosh/Projects/misty
+2026-02-20 23:29:50.734 [info] [Model][openRepository] Opened repository (kind): repository
+2026-02-20 23:29:50.834 [info] > git rev-parse --show-toplevel [66ms]
+2026-02-20 23:29:50.836 [info] > git config --get commit.template [82ms]
+2026-02-20 23:29:50.925 [info] > git rev-parse --show-toplevel [25ms]
+2026-02-20 23:29:50.946 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [23ms]
+2026-02-20 23:29:50.954 [info] > git rev-parse --show-toplevel [10ms]
+2026-02-20 23:29:51.024 [info] > git status -z -uall [19ms]
+2026-02-20 23:29:51.025 [info] > git rev-parse --show-toplevel [53ms]
+2026-02-20 23:29:51.059 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [37ms]
+2026-02-20 23:29:51.139 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [34ms]
+2026-02-20 23:29:51.162 [info] > git rev-parse --show-toplevel [117ms]
+2026-02-20 23:29:51.240 [info] > git config --get --local branch.master.vscode-merge-base [78ms]
+2026-02-20 23:29:51.241 [warning] [Git][config] git config failed: Failed to execute git
+2026-02-20 23:29:51.255 [info] > git config --get commit.template [119ms]
+2026-02-20 23:29:51.259 [info] > git rev-parse --show-toplevel [52ms]
+2026-02-20 23:29:51.393 [info] > git reflog master --grep-reflog=branch: Created from *. [138ms]
+2026-02-20 23:29:51.439 [info] > git check-ignore -v -z --stdin [49ms]
+2026-02-20 23:29:51.442 [info] > git check-ignore -v -z --stdin [11ms]
+2026-02-20 23:29:51.445 [info] > git symbolic-ref --short refs/remotes/origin/HEAD [35ms]
+2026-02-20 23:29:51.445 [info] fatal: ref refs/remotes/origin/HEAD is not a symbolic ref
+2026-02-20 23:29:51.445 [warning] [Repository][getDefaultBranch] Failed to get default branch details: Failed to execute git.
+2026-02-20 23:29:51.466 [info] > git rev-parse --show-toplevel [97ms]
+2026-02-20 23:29:51.472 [info] [Model][doInitialScan] Initial repository scan completed - repositories (1), closed repositories (0), parent repositories (0), unsafe repositories (0)
+2026-02-20 23:29:51.475 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [123ms]
+2026-02-20 23:29:51.481 [info] > git merge-base refs/heads/master refs/remotes/origin/master [17ms]
+2026-02-20 23:29:51.541 [info] > git show --textconv :dotfiles/config/hypr/hyprland.conf [21ms]
+2026-02-20 23:29:51.543 [info] > git diff --raw --numstat --diff-filter=ADMR -z --find-renames=50% e5c05a9aacf888d3fc5bd0ab25bc33627f5cf14c...refs/remotes/origin/master -- [44ms]
+2026-02-20 23:29:51.573 [info] > git ls-files --stage -- dotfiles/config/hypr/hyprland.conf [35ms]
+2026-02-20 23:29:51.646 [info] > git status -z -uall [28ms]
+2026-02-20 23:29:51.647 [info] > git cat-file -s 13fe103e5c4d7c9715e2b8796f651d8eb7a7ad62 [54ms]
+2026-02-20 23:29:51.648 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [4ms]
+2026-02-20 23:29:51.919 [info] > git blame --root --incremental e5c05a9aacf888d3fc5bd0ab25bc33627f5cf14c -- dotfiles/config/hypr/hyprland.conf [10ms]
+2026-02-20 23:30:16.219 [info] [main] Log level: Info
+2026-02-20 23:30:16.219 [info] [main] Validating found git in: "git"
+2026-02-20 23:30:16.219 [info] [main] Using git "2.53.0" from "git"
+2026-02-20 23:30:16.219 [info] [Model][doInitialScan] Initial repository scan started
+2026-02-20 23:30:16.219 [info] > git rev-parse --show-toplevel [12ms]
+2026-02-20 23:30:16.219 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-02-20 23:30:16.242 [info] > git rev-parse --show-toplevel [6ms]
+2026-02-20 23:30:16.242 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-02-20 23:30:16.263 [info] > git rev-parse --show-toplevel [3ms]
+2026-02-20 23:30:16.263 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-02-20 23:30:16.284 [info] > git rev-parse --show-toplevel [3ms]
+2026-02-20 23:30:16.284 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-02-20 23:30:16.306 [info] > git rev-parse --show-toplevel [4ms]
+2026-02-20 23:30:16.306 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-02-20 23:30:16.311 [info] [Model][doInitialScan] Initial repository scan completed - repositories (0), closed repositories (0), parent repositories (0), unsafe repositories (0)
+2026-02-20 23:30:23.630 [info] > git rev-parse --show-toplevel [677ms]
+2026-02-20 23:30:23.630 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-02-20 23:30:25.974 [info] > git rev-parse --show-toplevel [2ms]
+2026-02-20 23:30:25.974 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).

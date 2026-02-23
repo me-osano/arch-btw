@@ -1,0 +1,10 @@
+2026-02-20 17:28:11.134 [info] Revived process, old id 531f32711dfe9b1c087fbd0f96c64d81-1 -> new id 1
+2026-02-20 17:28:11.135 [info] Revived process, old id 531f32711dfe9b1c087fbd0f96c64d81-2 -> new id 2
+2026-02-20 17:28:11.441 [info] Expanding terminal instance, old id 531f32711dfe9b1c087fbd0f96c64d81-2 -> new id 2
+2026-02-20 17:28:11.442 [info] Expanding terminal instance, old id 531f32711dfe9b1c087fbd0f96c64d81-1 -> new id 1
+2026-02-20 17:28:13.306 [warning] Persistent process "1": Process had no disconnect runners but was an orphan
+2026-02-20 17:28:13.306 [info] Persistent process reconnection "1"
+2026-02-20 17:28:13.307 [warning] Persistent process "2": Process had no disconnect runners but was an orphan
+2026-02-20 17:28:13.307 [info] Persistent process reconnection "2"
+2026-02-20 17:28:13.443 [info] Persistent process "1": Replaying 5236 chars and 1 size events
+2026-02-20 17:28:13.625 [info] Persistent process "2": Replaying 1738 chars and 1 size events

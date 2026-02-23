@@ -1,0 +1,30 @@
+2026-02-21 21:26:23.618 [info] [GitExtensionServiceImpl] Initializing Git extension service.
+2026-02-21 21:26:23.618 [info] [GitExtensionServiceImpl] Successfully activated the vscode.git extension.
+2026-02-21 21:26:23.618 [info] [GitExtensionServiceImpl] Enablement state of the vscode.git extension: true.
+2026-02-21 21:26:23.618 [info] [GitExtensionServiceImpl] Successfully registered Git commit message provider.
+2026-02-21 21:26:23.917 [info] Logged in as me-osano
+2026-02-21 21:26:23.926 [info] Using the Electron fetcher.
+2026-02-21 21:26:24.613 [info] Got Copilot token for me-osano
+2026-02-21 21:26:24.613 [info] Copilot Chat: 0.37.5, VS Code: 1.109.2
+2026-02-21 21:26:24.722 [info] AuthenticationService: firing onDidAuthenticationChange from handleAuthChangeEvent. Has token: true
+2026-02-21 21:26:27.661 [info] ConversationFeature: Copilot token already available
+2026-02-21 21:26:27.662 [info] ConversationFeature: Activating contributions
+2026-02-21 21:26:27.662 [info] GitHub.vscode-pull-request-github extension is not yet activated.
+2026-02-21 21:26:27.695 [info] Registering default platform agent...
+2026-02-21 21:26:27.702 [info] Creating node-pty shim: source=/opt/visual-studio-code/resources/app/node_modules/node-pty/build/Release, dest=/home/enosh/.vscode/extensions/github.copilot-chat-0.37.5/node_modules/@github/copilot/prebuilds/linux-x64
+2026-02-21 21:26:27.702 [info] Creating ripgrep shim: source=/opt/visual-studio-code/resources/app/node_modules/@vscode/ripgrep/bin, dest=/home/enosh/.vscode/extensions/github.copilot-chat-0.37.5/node_modules/@github/copilot/sdk/ripgrep/bin/linux-x64
+2026-02-21 21:26:27.702 [info] activationBlocker from 'conversationFeature' took for 145ms
+2026-02-21 21:26:27.708 [info] [context keys] Setting context key: github.copilot-chat.activated
+2026-02-21 21:26:27.788 [info] activationBlocker from 'languageModelAccess' took for 223ms
+2026-02-21 21:26:27.886 [info] Found 1 entries to copy: pty.node
+2026-02-21 21:26:27.887 [info] Found 1 entries to copy: rg
+2026-02-21 21:26:28.320 [info] GithubAvailableEmbeddingTypesManager: Got embeddings. Primary: metis-1024-I16-Binary. Deprecated: 
+2026-02-21 21:26:28.325 [info] GithubAvailableEmbeddingTypesManager: Got embeddings. Primary: metis-1024-I16-Binary. Deprecated: 
+2026-02-21 21:26:28.325 [info] WorkspaceChunkSearchService: using embedding type metis-1024-I16-Binary
+2026-02-21 21:26:28.946 [info] Fetched model metadata in 1325ms b6b77236-c176-4dc1-86fa-b4a8b4f923b3
+2026-02-21 21:26:30.345 [info] BYOK: Copilot Chat known models list fetched successfully.
+2026-02-21 21:26:32.556 [info] Latest entry: ccreq:latest.copilotmd
+2026-02-21 21:26:32.558 [info] ccreq:b2af2289.copilotmd | markdown
+2026-02-21 21:26:40.595 [info] Refetch model metadata: Succeeded in 2971ms b831d178-4036-45f7-8dd9-f498d664ad04 (C1E4:195E68:119DA26:17B5109:6999F8DE) using electron-fetch with status 200.
+2026-02-21 21:26:52.572 [info] Refetch model metadata: Succeeded in 11976ms f4140c9a-a9a9-47f6-be68-fef67fcd9d6e (D564:2D2EA:139557D:19AB516:6999F8E1) using node-http with status 200.
+2026-02-21 21:26:57.388 [info] Refetch model metadata: Succeeded in 4816ms 399b687b-b1a1-4d2d-92e6-995028cd38d5 (ECBE:2DAA2:2554E8:313AC0:6999F8EC) using node-fetch with status 200.
